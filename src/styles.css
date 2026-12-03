@@ -30,14 +30,15 @@ h1, h2, h3, p { margin: 0; }
 .page-width { width: min(1184px, calc(100% - 80px)); margin-inline: auto; }
 .skip-link { position: absolute; top: -80px; left: 1rem; z-index: 5; background: white; padding: .6rem 1rem; border-radius: 6px; }
 .skip-link:focus { top: 1rem; }
-.site-header { display: flex; align-items: center; justify-content: space-between; height: 92px; border-bottom: 1px solid var(--line); gap: 12px; }
+.site-header { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; height: 92px; border-bottom: 1px solid var(--line); }
 .brand { display: inline-flex; align-items: center; gap: 11px; font-size: 27px; font-weight: 750; letter-spacing: -1.4px; }
 .brand-symbol { display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; color: white; background: var(--green); border-radius: 11px 11px 11px 3px; font: 700 30px Georgia, serif; letter-spacing: -3px; padding-bottom: 5px; padding-right: 3px; }
 .brand-symbol span { color: #d9edbb; }
 .brand-lockup { display: grid; line-height: 1.1; gap: 5px; }
 .brand-period { color: #7fa471; }
 .brand-tagline { font-size: 11px; font-weight: 650; letter-spacing: .24em; color: var(--muted); }
-nav { display: flex; align-items: center; gap: 31px; font-size: 13px; font-weight: 600; }
+.site-header nav { display: flex; align-items: center; justify-self: end; gap: 31px; font-size: 13px; font-weight: 600; white-space: nowrap; }
+.site-header .header-account { margin-inline-start: 22px; padding: 7px 12px; min-height: 36px; white-space: nowrap; }
 .hero { position: relative; isolation: isolate; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); align-items: center; gap: clamp(22px, 5.5vw, 76px); padding-block: clamp(3.2rem, 6.8vw, 5.5rem); padding-inline: clamp(0px, 3vw - 12px, 30px); }
 .hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(ellipse at 81% 48%, #e7efdc 0%, #edf2e666 37%, transparent 70%); pointer-events: none; }
 .hero-copy { padding-inline-start: clamp(0px, 1.5vw - 10px, 16px); }
@@ -89,6 +90,8 @@ h1 { font-size: clamp(35px, 5vw, 68px); letter-spacing: -.055em; line-height: 1.
 .feature-grid p { color: var(--muted); font-size: 13px; line-height: 1.9; }
 .scope-note { color: var(--muted); font-size: 11px; text-align: center; margin-top: 34px; }
 .scope-note a { text-decoration: underline; text-underline-offset: .15em; }
+.about-links { display: flex; justify-content: center; margin-top: 14px; }
+.about-links .repository-link { gap: 8px; padding: 6px 12px; min-height: 36px; font-size: 12px; }
 .notification { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); padding: 12px 22px; background: #253e35; color: #fff; box-shadow: 0 5px 22px #18332520; border-radius: 9px; font-size: 13px; z-index: 10; max-width: calc(100vw - 32px); }
 .noscript-message { text-align: center; padding: 1rem; }
 @media (max-width: 900px) {
@@ -103,7 +106,8 @@ h1 { font-size: clamp(35px, 5vw, 68px); letter-spacing: -.055em; line-height: 1.
   .site-header { height: 76px; }
   .brand { font-size: 23px; gap: 9px; }
   .brand-symbol { width: 30px; height: 30px; font-size: 26px; }
-  nav { gap: 13px; font-size: 12px; }
+  .site-header nav { gap: 13px; font-size: 12px; }
+  .site-header .header-account { margin-inline-start: 13px; padding-inline: 9px; font-size: 12px; }
   .hero { grid-template-columns: minmax(0, 1fr); gap: 20px; text-align: center; padding: 32px 0 28px; }
   .hero::before { background: radial-gradient(ellipse at 50% 66%, #e7efdc 0%, #edf2e666 42%, transparent 70%); }
   .hero-copy { padding-inline-start: 0; }
@@ -126,6 +130,11 @@ h1 { font-size: clamp(35px, 5vw, 68px); letter-spacing: -.055em; line-height: 1.
   .feature-grid p { font-size: 12px; }
   .about-heading h2 { font-size: 23px; }
   .scope-note { font-size: 10px; line-height: 1.9; text-align: left; margin-top: 27px; }
+}
+@media (max-width: 450px) {
+  .site-header { grid-template-columns: minmax(0, 1fr) auto; height: auto; min-height: 76px; padding-block: 10px; row-gap: 6px; }
+  .site-header nav { grid-column: 1 / -1; grid-row: 2; }
+  .site-header .header-account { grid-column: 2; grid-row: 1; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }

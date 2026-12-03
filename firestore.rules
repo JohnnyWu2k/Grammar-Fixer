@@ -2,8 +2,29 @@ rules_version = '2';
 
 service cloud.firestore {
   match /databases/{database}/documents {
+    function owns(userId) {
+      return request.auth != null && request.auth.uid == userId;
+    }
+
+    match /users/{userId} {
+      allow get: if owns(userId);
+      allow create, update: if owns(userId)
+        && request.resource.data.keys().hasOnly(['mode', 'spacing'])
+        && request.resource.data.keys().hasAny(['mode', 'spacing'])
+        && (!('mode' in request.resource.data) || request.resource.data.mode in ['auto', 'english', 'zhuyin'])
+        && (!('spacing' in request.resource.data) || request.resource.data.spacing is bool);
+
+      match /candidatePreferences/{reading} {
+        allow get, list, delete: if owns(userId);
+        allow create, update: if owns(userId)
+          && reading.matches('^[ㄅ-ㄩ]{1,3}[ˊˇˋ˙]?( [ㄅ-ㄩ]{1,3}[ˊˇˋ˙]?){0,7}$')
+          && request.resource.data.keys().hasOnly(['word'])
+          && request.resource.data.word is string
+          && request.resource.data.word.matches('^\\p{Han}{1,8}$');
+      }
+    }
+
     match /{document=**} {
-      // No client database access in V1.
       allow read, write: if false;
     }
   }

@@ -18,6 +18,7 @@ export interface Suggestion extends TextRange {
   id: string;
   original: string;
   replacements: string[];
+  candidateReadings?: Record<string, string>;
   category: Category;
   confidence: "high" | "medium";
   message: string;

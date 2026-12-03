@@ -116,11 +116,14 @@ function surroundingText(text: string, start: number, end: number) {
 function asSuggestion(reading: Reading, phonetic = toPhonetic(reading.raw)): Recovery {
   const refined = reading.candidates.map((candidate) => refineChineseCandidate(candidate.text));
   const replacements = [...new Set(refined.flat())].slice(0, 5);
+  const candidateReadings = Object.fromEntries(reading.candidates
+    .filter((candidate) => replacements.includes(candidate.text))
+    .map((candidate) => [candidate.text, candidate.reading]));
   const checked = refined.some((candidates, index) =>
     candidates.length > 1 || candidates[0] !== reading.candidates[index]?.text);
   return {
     start: reading.start, end: reading.end,
-    replacements,
+    replacements, candidateReadings,
     category: "zhuyin", confidence: "medium",
     message: `標準注音：${phonetic}${checked ? "；已依中文用字規則檢查候選。" : ""}`,
   };

@@ -1,5 +1,6 @@
 import type { Suggestion } from "../core/types";
 import { placeAnnotations } from "./annotation-layout";
+import { candidateReading } from "./preferences";
 
 const confidenceName = { high: "高信心", medium: "待確認" };
 
@@ -25,6 +26,7 @@ export class EditorHighlights {
     private labels: HTMLElement,
     private menu: HTMLElement,
     private accept: (suggestion: Suggestion, replacement: string) => void,
+    private toggleCandidate: (suggestion: Suggestion, replacement: string) => void,
   ) {
     source.addEventListener("scroll", () => {
       this.closeMenu();
@@ -42,7 +44,9 @@ export class EditorHighlights {
     this.menu.addEventListener("keydown", (event) => this.handleMenuKeys(event));
   }
 
-  render(text: string, suggestions: readonly Suggestion[]): void {
+  render(text: string, suggestions: readonly Suggestion[], pins?: ReadonlyMap<string, string>): void {
+    const active = document.activeElement;
+    const focused = [...this.items].find(([, item]) => item.button === active)?.[0];
     this.closeMenu();
     this.items.clear();
     const fragment = document.createDocumentFragment();
@@ -79,7 +83,7 @@ export class EditorHighlights {
         if (event.button === 0 && document.activeElement === this.source) event.preventDefault();
       });
       button.addEventListener("click", () => {
-        if (multiple) this.toggleMenu(button, suggestion);
+        if (multiple) this.toggleMenu(button, suggestion, pins);
         else this.accept(suggestion, replacements[0]!);
       });
       button.addEventListener("focus", () => this.scrollTo(this.items.get(id)));
@@ -94,6 +98,7 @@ export class EditorHighlights {
     this.content.replaceChildren(fragment);
     this.labels.replaceChildren(buttons);
     this.layout();
+    if (focused) this.items.get(focused)?.button.focus({ preventScroll: true });
   }
 
   reveal(suggestion: Suggestion): void {
@@ -152,7 +157,7 @@ export class EditorHighlights {
     this.labels.style.transform = `translate(${-scrollLeft}px, ${-scrollTop}px)`;
   }
 
-  private toggleMenu(anchor: HTMLButtonElement, suggestion: Suggestion): void {
+  private toggleMenu(anchor: HTMLButtonElement, suggestion: Suggestion, pins?: ReadonlyMap<string, string>): void {
     if (this.menuAnchor === anchor) {
       this.closeMenu(true);
       return;
@@ -170,7 +175,25 @@ export class EditorHighlights {
         this.closeMenu();
         this.accept(suggestion, replacement);
       });
-      this.menu.append(option);
+      const reading = candidateReading(suggestion, replacement);
+      if (!reading) {
+        this.menu.append(option);
+        continue;
+      }
+      const row = document.createElement("div");
+      row.className = "inline-menu-row";
+      const pin = document.createElement("button");
+      pin.type = "button";
+      pin.className = "inline-menu-pin";
+      const pinned = pins?.get(reading) === replacement;
+      pin.textContent = pinned ? "取消置頂" : "置頂";
+      pin.setAttribute("aria-label", pinned ? `取消置頂「${replacement}」` : `將「${replacement}」置頂`);
+      pin.addEventListener("click", () => {
+        this.closeMenu(true);
+        this.toggleCandidate(suggestion, replacement);
+      });
+      row.append(option, pin);
+      this.menu.append(row);
     }
     this.menuAnchor = anchor;
     anchor.setAttribute("aria-expanded", "true");

@@ -23,6 +23,7 @@
           <a href="#workspace">文字工作台</a>
           <a href="#about">關於</a>
         </nav>
+        <button class="button secondary header-account" id="account-action" type="button" aria-describedby="account-status" disabled>Google 登入</button>
       </header>
       <main>
         <section class="hero page-width" aria-labelledby="hero-title">
@@ -96,6 +97,14 @@
               <div id="zhuyin-symbols" class="zhuyin-symbols" role="group" aria-label="注音符號與聲調"></div>
             </section>
           </div>
+          <section class="personal-preferences" id="personal-preferences" aria-label="個人偏好">
+            <p id="account-status" role="status">訪客模式：偏好儲存在此瀏覽器。</p>
+            <details>
+              <summary>已置頂的注音候選</summary>
+              <p id="candidate-preference-empty">尚未置頂候選。打開注音候選清單後，即可將常用詞置頂。</p>
+              <ul id="candidate-preference-list"></ul>
+            </details>
+          </section>
           <div class="suggestions-section">
             <div class="suggestions-heading"><div><h3>校正建議 <span id="suggestion-count">0</span></h3><p id="analysis-status" role="status">等待輸入</p></div><div class="review-actions"><span class="confidence-legend" data-confidence="high">高信心</span><span class="confidence-legend" data-confidence="medium">待確認</span><button type="button" id="recheck" class="quiet-button" disabled>重新檢查</button></div></div>
             <details id="suggestion-details" class="suggestion-details" hidden>
@@ -110,9 +119,17 @@
           <div class="feature-grid">
             <article><span class="feature-icon" aria-hidden="true">Aa</span><h3>就在同一個方框編輯</h3><p>點原字下方可看候選或直接替換。右上角「套用」每次只用排名第一的候選改一處，綠色與橘色都可以。</p></article>
             <article><span class="feature-icon keyboard-icon" aria-hidden="true">ㄅ</span><h3>切錯輸入法，也接得住</h3><p>用超過八萬筆讀音和前後文還原注音，也可直接在編輯器插入注音符號，再選擇中文候選。</p></article>
-            <article><span class="feature-icon" aria-hidden="true">⌁</span><h3>你的文字，只屬於你</h3><p>校正在本機執行，不上傳、不儲存、不用帳號，也沒有雲端 AI 費用。</p></article>
+            <article><span class="feature-icon" aria-hidden="true">⌁</span><h3>你的文字，只屬於你</h3><p>校正在瀏覽器執行，不上傳或儲存原文。Google 登入是選用功能，只同步校正設定與你主動置頂的候選。</p></article>
           </div>
           <p class="scope-note">規則與詞頻校正，非完整語意潤稿。建議需確認後才會套用。<br /><a href="/mcbopomofo-license.txt">小麥注音詞庫授權</a> · <a href="/english-dictionary-license.txt">英文詞庫授權</a></p>
+          <div class="about-links">
+            <a class="button secondary repository-link" href="https://github.com/JohnnyWu2k/Grammar-Fixer" aria-label="GitHub：查看 Grammend 原始碼">
+              <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true">
+                <path d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656"/>
+              </svg>
+              GitHub
+            </a>
+          </div>
         </section>
       </main>
       <div id="inline-candidates" class="inline-menu" popover="manual" role="dialog" aria-label="選擇替換文字" hidden></div>

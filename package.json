@@ -12,15 +12,18 @@
     "test": "bun test ./tests/unit",
     "check": "bun run typecheck && bun run test",
     "test:rules": "firebase emulators:exec --only firestore --project demo-grammar-fixer \"bun test ./tests/security\"",
+    "emulators": "firebase emulators:start --only auth,firestore --project demo-grammar-fixer",
     "data:zhuyin": "bun scripts/build-zhuyin-dictionary.ts",
     "data:english": "bun scripts/build-english-dictionary.ts",
     "deploy:hosting": "firebase deploy --only hosting:web",
     "deploy:rules": "firebase deploy --only firestore:rules"
   },
+  "dependencies": {
+    "firebase": "^13.4.0"
+  },
   "devDependencies": {
     "@firebase/rules-unit-testing": "^6.0.0",
     "@types/bun": "^1.4.4",
-    "firebase": "^13.4.0",
     "firebase-tools": "^15.36.0",
     "typescript": "^7.0.2",
     "vite": "^8.3.8"

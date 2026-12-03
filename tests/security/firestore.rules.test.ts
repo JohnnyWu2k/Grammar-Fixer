@@ -1,7 +1,8 @@
-import { afterAll, beforeAll, describe, test } from "bun:test";
+import { afterAll, beforeAll, describe, expect, test } from "bun:test";
 import { readFile } from "node:fs/promises";
 import {
   assertFails,
+  assertSucceeds,
   initializeTestEnvironment,
   type RulesTestEnvironment,
 } from "@firebase/rules-unit-testing";
@@ -82,5 +83,56 @@ describe.each(["anonymous", "authenticated"] as const)("%s client", (identity) =
     await assertFails(
       getDoc(doc(database(), "notes/existing/revisions/original")),
     );
+  });
+});
+
+describe("private preferences", () => {
+  const reading = "ㄑㄩㄢˊ ㄌㄧˋ";
+
+  test("owner can merge settings and replace or delete a candidate preference", async () => {
+    const db = environment!.authenticatedContext("owner").firestore();
+    const settings = doc(db, "users/owner");
+    const candidates = collection(settings, "candidatePreferences");
+    const candidate = doc(candidates, reading);
+    await assertSucceeds(setDoc(settings, { mode: "zhuyin" }, { merge: true }));
+    await assertSucceeds(setDoc(settings, { spacing: true }, { merge: true }));
+    expect((await assertSucceeds(getDoc(settings))).data()).toEqual({ mode: "zhuyin", spacing: true });
+    await assertSucceeds(setDoc(candidate, { word: "權利" }));
+    await assertSucceeds(setDoc(candidate, { word: "權力" }));
+    expect((await assertSucceeds(getDocs(candidates))).docs.map((item) => item.data())).toEqual([{ word: "權力" }]);
+    await assertSucceeds(deleteDoc(candidate));
+    expect((await assertSucceeds(getDocs(candidates))).empty).toBe(true);
+    await assertFails(getDocs(collection(db, "users")));
+  });
+
+  test("guests and other accounts cannot see or change another user's preferences", async () => {
+    await environment!.withSecurityRulesDisabled(async (context) => {
+      const db = context.firestore();
+      await setDoc(doc(db, "users/private-user"), { mode: "auto" });
+      await setDoc(doc(db, "users", "private-user", "candidatePreferences", reading), { word: "權利" });
+    });
+    for (const context of [environment!.unauthenticatedContext(), environment!.authenticatedContext("other")]) {
+      const settings = doc(context.firestore(), "users/private-user");
+      const candidates = collection(settings, "candidatePreferences");
+      const candidate = doc(candidates, reading);
+      await assertFails(getDoc(settings));
+      await assertFails(setDoc(settings, { mode: "english" }));
+      await assertFails(getDocs(candidates));
+      await assertFails(getDoc(candidate));
+      await assertFails(setDoc(candidate, { word: "權力" }));
+      await assertFails(deleteDoc(candidate));
+    }
+  });
+
+  test("preferences reject arbitrary fields, editor text, and invalid candidates", async () => {
+    const db = environment!.authenticatedContext("invalid-data").firestore();
+    const settings = doc(db, "users/invalid-data");
+    const candidates = collection(settings, "candidatePreferences");
+    await assertFails(setDoc(settings, { mode: "mixed" }));
+    await assertFails(setDoc(settings, { spacing: "true" }));
+    await assertFails(setDoc(settings, { mode: "auto", text: "draft" }));
+    await assertFails(setDoc(doc(candidates, "raw-keys"), { word: "權力" }));
+    await assertFails(setDoc(doc(candidates, reading), { word: "not Han" }));
+    await assertFails(setDoc(doc(candidates, reading), { word: "權力", text: "draft" }));
   });
 });

@@ -1,5 +1,5 @@
 import { ZHUYIN_LEXICON } from "../data/zhuyin";
-import { isTone, normalizeKeys, phoneticInputKeys, syllableKeys } from "./zhuyin-keys";
+import { isTone, normalizeKeys, phoneticInputKeys, syllableKeys, toPhonetic } from "./zhuyin-keys";
 
 export { toKeys, toPhonetic } from "./zhuyin-keys";
 
@@ -10,6 +10,7 @@ const CACHE_LIMIT = 384;
 
 interface Entry {
   text: string;
+  reading: string;
   tones: string;
   frequency: number;
   score: number;
@@ -33,6 +34,7 @@ export interface ZhuyinContext {
 
 export interface ZhuyinCandidate {
   text: string;
+  reading: string;
   score: number;
   syllables: number;
   wordSyllables: number;
@@ -75,7 +77,7 @@ function buildLexicon(data = ""): Lexicon {
     const score = Math.log10(1 + frequency) - 6.8
       + (keys.length - 1) * 0.62 + (curated ? 1.3 : 0);
     const index = node.entries.findIndex((entry) => entry.text === text && entry.tones === tones);
-    const entry = { text, tones, frequency, score };
+    const entry = { text, reading: keys.map(toPhonetic).join(" "), tones, frequency, score };
     const previous = node.entries[index];
     if (!previous) node.entries.push(entry);
     else if (score > previous.score) node.entries[index] = entry;
@@ -252,7 +254,7 @@ function decode(keys: string, context?: ZhuyinContext): ZhuyinCandidate[] {
   const edges = Array.from(input, (_, start) => syllablesAt(input, start, syllables));
   const states: ZhuyinCandidate[][] = [];
   states[0] = [{
-    text: "", score: 0, syllables: 0, wordSyllables: 0,
+    text: "", reading: "", score: 0, syllables: 0, wordSyllables: 0,
     trailingWordSyllables: 0, strongestWord: 0, missingTones: 0, impliedSplits: 0,
   }];
   for (let start = 0; start < input.length; start++) {
@@ -268,6 +270,7 @@ function decode(keys: string, context?: ZhuyinContext): ZhuyinCandidate[] {
         const right = match.end === input.length ? boundaryScore(phraseCounts, candidateText, after) : 0;
         insert(beam, {
           text: candidateText,
+          reading: prefix.reading ? `${prefix.reading} ${match.entry.reading}` : match.entry.reading,
           score: prefix.score + match.entry.score + left + right - 1.3 * match.missingTones - 2.2 * match.splits,
           syllables: prefix.syllables + match.length,
           wordSyllables: prefix.wordSyllables + (match.length > 1 ? match.length : 0),

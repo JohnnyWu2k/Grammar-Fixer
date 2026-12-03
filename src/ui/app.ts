@@ -4,6 +4,8 @@ import { KEYBOARD } from "../core/zhuyin-keys";
 import { AnalyzerClient } from "./analyzer-client";
 import { createExampleGenerator, type ExampleChoice } from "./examples";
 import { confidenceLabel, EditorHighlights, visibleReplacement } from "./highlights";
+import { mountPreferences } from "./preference-controls";
+import { EMPTY_PREFERENCES, candidateReading, isMode, rankCandidates, type Preferences } from "./preferences";
 import { EditorState, type EditorSelection } from "./state";
 
 const LABELS: Record<Category, string> = {
@@ -44,7 +46,7 @@ export function mountApp(): void {
   const highlights = new EditorHighlights(
     source, required("#editor-highlights"), required("#editor-highlights > div"),
     required("#inline-fixes"), required("#inline-candidates"),
-    applySuggestion,
+    applySuggestion, toggleCandidate,
   );
   const details = required<HTMLDetailsElement>("#suggestion-details");
   const grid = required("#suggestions");
@@ -61,6 +63,7 @@ export function mountApp(): void {
   const applyPreferred = required<HTMLButtonElement>("#apply-preferred");
   const notification = required("#notification");
   const options: AnalysisOptions = { mode: "auto", spacing: false };
+  let saved = EMPTY_PREFERENCES;
   const selections = new Map<string, string>();
   let suggestions: Suggestion[] = [];
   let preferred: Suggestion | undefined;
@@ -160,6 +163,13 @@ export function mountApp(): void {
     }
   }
 
+  function toggleCandidate(suggestion: Suggestion, word: string): void {
+    const reading = candidateReading(suggestion, word);
+    if (!reading || pending || composing) return;
+    selections.delete(suggestion.id);
+    preferences.setCandidate(reading, saved.candidates.get(reading) === word ? undefined : word);
+  }
+
   function suggestionCard(suggestion: Suggestion): HTMLElement {
     const card = element("article", "suggestion-card");
     card.dataset.category = suggestion.category;
@@ -171,7 +181,7 @@ export function mountApp(): void {
     original.type = "button";
     original.setAttribute("aria-label", `定位「${visibleText(suggestion.original)}」`);
     original.addEventListener("click", () => highlights.reveal(suggestion));
-    const replacement = selections.get(suggestion.id) ?? suggestion.replacements[0] ?? "";
+    let replacement = selections.get(suggestion.id) ?? suggestion.replacements[0] ?? "";
     const proposed = element("span", "suggestion-replacement", visibleText(replacement));
     const edit = element("div", "suggestion-edit");
     edit.append(original, proposed);
@@ -180,6 +190,18 @@ export function mountApp(): void {
     const context = `${contextStart > 0 ? "…" : ""}${state.text.slice(contextStart, contextEnd)}${contextEnd < state.text.length ? "…" : ""}`;
     card.append(top, edit, element("p", "suggestion-context", context),
       element("p", "suggestion-message", suggestion.message));
+    const pin = element("button", "quiet-button");
+    pin.type = "button";
+    pin.dataset.candidatePin = suggestion.id;
+    const updatePin = () => {
+      const reading = candidateReading(suggestion, replacement);
+      const pinned = reading !== undefined && saved.candidates.get(reading) === replacement;
+      pin.hidden = reading === undefined || suggestion.replacements.length < 2;
+      pin.textContent = pinned ? "取消置頂" : "置頂所選候選";
+      pin.setAttribute("aria-label", pinned ? `取消置頂「${replacement}」` : `將「${replacement}」置頂`);
+    };
+    pin.addEventListener("click", () => toggleCandidate(suggestion, replacement));
+    updatePin();
     if (suggestion.replacements.length > 1) {
       const candidates = element("div", "candidate-options");
       candidates.setAttribute("role", "group");
@@ -189,11 +211,13 @@ export function mountApp(): void {
         button.type = "button";
         button.setAttribute("aria-pressed", String(candidate === replacement));
         button.addEventListener("click", () => {
+          replacement = candidate;
           selections.set(suggestion.id, candidate);
           for (const item of candidates.querySelectorAll("button")) {
             item.setAttribute("aria-pressed", String(item === button));
           }
           proposed.textContent = visibleText(candidate);
+          updatePin();
         });
         candidates.append(button);
       }
@@ -211,9 +235,13 @@ export function mountApp(): void {
     accept.type = "button";
     accept.setAttribute("aria-label", `套用「${suggestion.original || "中英間距"}」的修正`);
     accept.addEventListener("click", () => applySuggestion(suggestion));
-    actions.append(ignore, accept);
+    actions.append(pin, ignore, accept);
     card.append(actions);
     return card;
+  }
+
+  function visibleSuggestions(): Suggestion[] {
+    return state.visible(suggestions).map((suggestion) => rankCandidates(suggestion, saved.candidates));
   }
 
   function renderSuggestions(): void {
@@ -226,10 +254,10 @@ export function mountApp(): void {
       status.textContent = composing ? "輸入法組字中" : "檢查中…";
       return;
     }
-    const visible = state.visible(suggestions);
+    const visible = visibleSuggestions();
     count.textContent = String(visible.length);
     renderPreferred(preferredSuggestion(visible));
-    highlights.render(state.text, visible);
+    highlights.render(state.text, visible, saved.candidates);
     details.hidden = !visible.length;
     renderDetails(visible);
     status.textContent = !state.text.trim() ? "等待輸入"
@@ -238,11 +266,17 @@ export function mountApp(): void {
   }
 
   function renderDetails(visible: Suggestion[]): void {
+    const active = document.activeElement;
+    const pinId = active instanceof HTMLButtonElement ? active.dataset.candidatePin : undefined;
     grid.replaceChildren(...(details.open ? visible.map(suggestionCard) : []));
+    if (pinId) {
+      [...grid.querySelectorAll<HTMLButtonElement>("[data-candidate-pin]")]
+        .find((button) => button.dataset.candidatePin === pinId && !button.hidden)?.focus({ preventScroll: true });
+    }
   }
 
   details.addEventListener("toggle", () => {
-    if (!pending && !composing) renderDetails(state.visible(suggestions));
+    if (!pending && !composing) renderDetails(visibleSuggestions());
   });
 
   function refresh(delay = 240): void {
@@ -334,6 +368,26 @@ export function mountApp(): void {
     }
   }
 
+  function updatePreferences(value: Preferences, reset = false): void {
+    const previous = saved;
+    saved = value;
+    const mode = reset || value.settings.mode !== previous.settings.mode
+      ? value.settings.mode ?? "auto" : options.mode;
+    const useSpacing = reset || value.settings.spacing !== previous.settings.spacing
+      ? value.settings.spacing ?? false : options.spacing;
+    const analysisChanged = mode !== options.mode || useSpacing !== options.spacing;
+    spacing.checked = useSpacing;
+    options.spacing = useSpacing;
+    if (mode !== options.mode) setMode(mode);
+    if (analysisChanged) {
+      state.resetIgnored();
+      refresh(0);
+    } else if (value.candidates.size !== previous.candidates.size
+      || [...value.candidates].some(([reading, word]) => previous.candidates.get(reading) !== word)) {
+      renderSuggestions();
+    }
+  }
+
   const phoneticSymbols = Object.values(KEYBOARD).filter((symbol) => /[ㄅ-ㄩ]/u.test(symbol)).sort();
   const toneSymbols = new Map([["ˉ", "一聲"], ["ˊ", "二聲"], ["ˇ", "三聲"], ["ˋ", "四聲"], ["˙", "輕聲"]]);
   for (const symbol of [...phoneticSymbols, ...toneSymbols.keys(), " "]) {
@@ -391,14 +445,16 @@ export function mountApp(): void {
   });
   spacing.addEventListener("change", () => {
     options.spacing = spacing.checked;
+    preferences.saveSettings({ spacing: spacing.checked });
     state.resetIgnored();
     refresh(0);
   });
   for (const button of document.querySelectorAll<HTMLButtonElement>("[data-mode]")) {
     button.addEventListener("click", () => {
       const mode = button.dataset.mode;
-      if (composing || !["auto", "english", "zhuyin"].includes(mode ?? "")) return;
-      setMode(mode as Mode);
+      if (composing || !isMode(mode)) return;
+      setMode(mode);
+      preferences.saveSettings({ mode });
       refresh(0);
     });
   }
@@ -436,6 +492,9 @@ export function mountApp(): void {
       }
     })();
   });
+  const preferences = mountPreferences(
+    required("#personal-preferences"), required<HTMLButtonElement>("#account-action"), updatePreferences, notify,
+  );
   // Respect browser-restored drafts without persisting any text ourselves.
   updateEditor();
   refresh();

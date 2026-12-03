@@ -4,10 +4,12 @@
   "workspaces": {
     "": {
       "name": "grammar-fixer",
+      "dependencies": {
+        "firebase": "^13.4.0",
+      },
       "devDependencies": {
         "@firebase/rules-unit-testing": "^6.0.0",
         "@types/bun": "^1.4.4",
-        "firebase": "^13.4.0",
         "firebase-tools": "^15.36.0",
         "typescript": "^7.0.2",
         "vite": "^8.3.8",
