@@ -30,6 +30,14 @@ export function toPhonetic(keys: string): string {
   return Array.from(normalizeKeys(keys).toLowerCase(), (key) => KEYBOARD[key] ?? key).join("");
 }
 
+export function phoneticInputKeys(phonetic: string): string {
+  return Array.from(phonetic, (symbol) => {
+    if (symbol === "ˉ") return "!";
+    if (symbol === "˙") return "~";
+    return reverse.get(symbol) ?? symbol;
+  }).join("");
+}
+
 export function syllableKeys(syllable: string): string | undefined {
   const normalized = syllable.replace(/^˙(.+)$/, "$1˙");
   if (!/^(?:[ㄅ-ㄙ]?[ㄧㄨㄩ]?[ㄚ-ㄦ]|[ㄅ-ㄙ]?[ㄧㄨㄩ]|[ㄓ-ㄙ])[ˊˇˋ˙]?$/.test(normalized)) return;

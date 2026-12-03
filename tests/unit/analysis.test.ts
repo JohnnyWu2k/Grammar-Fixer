@@ -1,7 +1,8 @@
 import { describe, expect, test } from "bun:test";
 import { analyze } from "../../src/core/analyze";
 import { applyEdits } from "../../src/core/edits";
-import { oneEditApart, spellingCandidates } from "../../src/core/spelling";
+import { isKnownWord, oneEditApart, spellingCandidates } from "../../src/core/spelling";
+import { FREQUENCY_WORDS } from "../../src/data/english.generated";
 import { MAX_TEXT_LENGTH, type AnalysisOptions } from "../../src/core/types";
 import { installZhuyinDictionary } from "../../src/core/zhuyin";
 import { mayNeedZhuyinDictionary } from "../../src/core/keyboard-recovery";
@@ -26,6 +27,24 @@ describe("English rules", () => {
   test("fixes independent grammar issues in one batch", () => {
     expect(applyHigh("i has a apple. They is ready. He have a idea."))
       .toBe("I have an apple. They are ready. He has an idea.");
+  });
+  test("uses the expanded English vocabulary for recognition and spelling candidates", () => {
+    expect(new Set(FREQUENCY_WORDS).size).toBe(15_000);
+    expect(FREQUENCY_WORDS.every(isKnownWord)).toBe(true);
+    expect(spellingCandidates("biodiveristy")?.replacements).toContain("biodiversity");
+  });
+  test("corrects agreement, auxiliary verb forms, and perfect and progressive forms", () => {
+    expect(applyHigh("The results is clear. She review the report. Did you went? They have went. He is go to school."))
+      .toBe("The results are clear. She reviews the report. Did you go? They have gone. He is going to school.");
+    expect(applyHigh("She can sings. We should of called. They was working. These is books."))
+      .toBe("She can sing. We should have called. They were working. These are books.");
+  });
+  test("uses explicit time cues without forcing a tense on valid clauses", () => {
+    const input = "Yesterday I go home. She walks home 2 days ago. Tomorrow she went to school. Yesterday I am tired.";
+    expect(analyze(input, english).suggestions.map(({ replacements, confidence }) => [replacements[0], confidence]))
+      .toEqual([["went", "medium"], ["walked", "medium"], ["will go", "medium"], ["was", "medium"]]);
+    const correct = "If I were you, I would wait. I suggest he go. She has got a car. They have work to do. It should of course be fine. I saw it happen. The site makes it look different. The books that are overdue.";
+    expect(analyze(correct, english).suggestions).toEqual([]);
   });
   test("capitalizes contractions without damaging them", () => {
     expect(applyHigh("i'm ready and i've finished.")).toBe("I'm ready and I've finished.");
@@ -132,6 +151,18 @@ describe("mixed-language analysis", () => {
     expect(item?.category).toBe("zhuyin");
     expect(item?.confidence).toBe("medium");
     expect(applyHigh("su3cl3", automatic)).toBe("su3cl3");
+  });
+  test("uses the surrounding Han text to rank raw symbols and keyboard input", () => {
+    const input = "🙂請ㄗㄞˋ試一次；我想ㄗㄨㄛˋ作業。請y94試一次。";
+    const result = analyze(input, automatic).suggestions;
+    expect(result.map(({ original, start, replacements }) => [original, start, replacements[0]])).toEqual([
+      ["ㄗㄞˋ", input.indexOf("ㄗ"), "再"],
+      ["ㄗㄨㄛˋ", input.lastIndexOf("ㄗ"), "做"],
+      ["y94", input.indexOf("y94"), "再"],
+    ]);
+    expect(analyze("`ㄋㄧˇ ㄏㄠˇ`", automatic).suggestions).toEqual([]);
+    expect(analyze("ㄋㄧˇ ㄏㄠˇ", english).suggestions).toEqual([]);
+    expect(mayNeedZhuyinDictionary("ㄋㄧˇ ㄏㄠˇ", "auto")).toBe(true);
   });
   test("preserves punctuation and recovers a spaced sequence", () => {
     const text = "su3 cl3，謝謝！";

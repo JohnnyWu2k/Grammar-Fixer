@@ -1,4 +1,5 @@
 import { findChineseCorrections } from "./chinese";
+import { findEnglishGrammar } from "./english-grammar";
 import { recoverKeyboard } from "./keyboard-recovery";
 import { isProtected, overlaps, protectedRanges } from "./protected";
 import { isKnownWord, matchCase, spellingCandidates } from "./spelling";
@@ -43,6 +44,7 @@ export function analyze(
     for (const correction of findChineseCorrections(text, protectedText)) add(correction);
   }
   if (options.mode !== "zhuyin") {
+    const keyboardEdits = drafts.filter((draft) => draft.category === "zhuyin");
     const spellingCache = new Map<string, ReturnType<typeof spellingCandidates>>();
     for (const match of text.matchAll(/[A-Za-z]+(?:['’][A-Za-z]+)*/g)) {
       const range = { start: match.index, end: match.index + match[0].length };
@@ -65,21 +67,7 @@ export function analyze(
         category: "grammar", confidence: "high", message: "英文第一人稱 I 使用大寫。",
       });
     }
-    for (const match of text.matchAll(/\b(i|you|we|they|he|she|it)([ \t]+)(am|is|are|has|have)\b/gi)) {
-      const subject = match[1]?.toLowerCase();
-      const verb = match[3];
-      if (!subject || !verb) continue;
-      const plural = ["you", "we", "they"].includes(subject);
-      const expected = /^(?:has|have)$/i.test(verb)
-        ? (plural || subject === "i" ? "have" : "has")
-        : (subject === "i" ? "am" : plural ? "are" : "is");
-      if (verb.toLowerCase() === expected) continue;
-      const start = match.index + match[0].length - verb.length;
-      add({
-        start, end: start + verb.length, replacements: [matchCase(verb, expected)],
-        category: "grammar", confidence: "high", message: "基本主詞與動詞一致性。",
-      });
-    }
+    for (const draft of findEnglishGrammar(text, protectedText, keyboardEdits)) add(draft);
     for (const match of text.matchAll(/\b(a|an)([ \t]+)([A-Za-z]+)\b/gi)) {
       const article = match[1];
       const word = match[3];

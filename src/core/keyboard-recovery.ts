@@ -3,7 +3,7 @@ import { isProtected } from "./protected";
 import { isKnownWord, spellingCandidates } from "./spelling";
 import type { AnalysisOptions, Suggestion, TextRange } from "./types";
 import { MAX_SUGGESTIONS } from "./types";
-import { decodeZhuyin, toPhonetic, type ZhuyinCandidate } from "./zhuyin";
+import { decodePhonetic, decodeZhuyin, toPhonetic, type ZhuyinCandidate } from "./zhuyin";
 import { normalizeKeys } from "./zhuyin-keys";
 
 type Recovery = Omit<Suggestion, "id" | "original">;
@@ -37,8 +37,13 @@ function isLiteral(raw: string): boolean {
     || /^(?:v\d+(?:\.\d+)+|[A-Z]{2,}-\d+|[A-Z0-9]+-\d+-[A-Z0-9]+)$/i.test(raw);
 }
 
-export function mayNeedZhuyinDictionary(text: string, mode: AnalysisOptions["mode"]): boolean {
+export function mayNeedZhuyinDictionary(
+  text: string, mode: AnalysisOptions["mode"], protectedText: TextRange[] = [],
+): boolean {
   if (mode === "english") return false;
+  for (const match of text.matchAll(/[ㄅ-ㄩ]+/gu)) {
+    if (!isProtected({ start: match.index, end: match.index + match[0].length }, protectedText)) return true;
+  }
   if (mode === "zhuyin") return /[A-Za-z0-9]/.test(scanKeys(text));
   for (const match of scanKeys(text).matchAll(/[A-Za-z0-9,;./-]{2,}/g)) {
     if (!isLiteral(match[0]) && !hasEnglishEvidence(match[0])) return true;
@@ -82,7 +87,8 @@ function findReading(
     if (!raw || raw.length > 320
       || (raw.length === 1 && (mode !== "zhuyin" || !/[a-z0-9]/i.test(raw)))
       || (mode === "auto" && isLiteral(raw.trim()))) return;
-    const candidates = decodeZhuyin(raw).filter((candidate) => suitable(candidate, raw, mode));
+    const candidates = decodeZhuyin(raw, surroundingText(text, from, to))
+      .filter((candidate) => suitable(candidate, raw, mode));
     const leading = candidates[0];
     if (leading) return {
       start: from, end: to, raw,
@@ -103,7 +109,11 @@ function findReading(
   return full;
 }
 
-function asSuggestion(reading: Reading): Recovery {
+function surroundingText(text: string, start: number, end: number) {
+  return { before: text.slice(Math.max(0, start - 4), start), after: text.slice(end, end + 4) };
+}
+
+function asSuggestion(reading: Reading, phonetic = toPhonetic(reading.raw)): Recovery {
   const refined = reading.candidates.map((candidate) => refineChineseCandidate(candidate.text));
   const replacements = [...new Set(refined.flat())].slice(0, 5);
   const checked = refined.some((candidates, index) =>
@@ -112,7 +122,7 @@ function asSuggestion(reading: Reading): Recovery {
     start: reading.start, end: reading.end,
     replacements,
     category: "zhuyin", confidence: "medium",
-    message: `標準注音鍵盤：${toPhonetic(reading.raw)}${checked ? "；已依中文用字規則檢查候選。" : ""}`,
+    message: `標準注音：${phonetic}${checked ? "；已依中文用字規則檢查候選。" : ""}`,
   };
 }
 
@@ -124,6 +134,15 @@ export function recoverKeyboard(
   const keys = scanKeys(text);
   const tokens = Array.from(keys.matchAll(/[A-Za-z0-9,;./-]+/g));
   const suggestions: Recovery[] = [];
+  for (const match of text.matchAll(/[ㄅ-ㄩˉˊˇˋ˙]+(?:[ \t　]+[ㄅ-ㄩˉˊˇˋ˙]+)*/gu)) {
+    const start = match.index;
+    const raw = match[0];
+    const end = start + raw.length;
+    if (isProtected({ start, end }, protectedText)) continue;
+    const candidates = decodePhonetic(raw, surroundingText(text, start, end));
+    if (candidates.length) suggestions.push(asSuggestion({ start, end, raw, candidates }, raw));
+    if (suggestions.length > MAX_SUGGESTIONS) return suggestions;
+  }
   const eligible = (token: RegExpMatchArray & { index: number }, allowNumericSyllable = false) => {
     const { index } = token;
     const raw = token[0];

@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test";
-import { decodeZhuyin, installZhuyinDictionary, toKeys, toPhonetic } from "../../src/core/zhuyin";
+import { decodePhonetic, decodeZhuyin, installZhuyinDictionary, toKeys, toPhonetic } from "../../src/core/zhuyin";
 import { ZHUYIN_LEXICON } from "../../src/data/zhuyin";
 
 const dictionary = await Bun.file(new URL("../../src/data/mcbopomofo.generated.txt", import.meta.url)).text();
@@ -39,6 +39,13 @@ describe("standard Zhuyin keyboard", () => {
     expect(decodeZhuyin("1l4fu03").map((item) => item.text)).not.toContain("抱歉");
     expect(decodeZhuyin("1l4fu 04").map((item) => item.text)).not.toContain("抱歉");
     expect(decodeZhuyin("u4t.6ai4504").map((item) => item.text)).not.toContain("一籌莫展");
+  });
+  test("supports original Zhuyin, including explicit first and neutral tones", () => {
+    expect(decodePhonetic("ㄋㄧˇ ㄏㄠˇ")[0]?.text).toBe("你好");
+    expect(decodePhonetic("ㄒㄧㄝˋ˙ㄒㄧㄝ")[0]?.text).toBe("謝謝");
+    expect(decodePhonetic("ㄒㄧㄝˋ ㄒㄧㄝ˙")[0]?.text).toBe("謝謝");
+    expect(decodePhonetic("ㄋㄧˉ ㄏㄠˇ").map(({ text }) => text)).not.toContain("你好");
+    expect(decodePhonetic("ㄋㄧˉˇ")).toEqual([]);
   });
   test("ranks curated idioms as whole words even without the extended dictionary", () => {
     installZhuyinDictionary("");
@@ -94,7 +101,7 @@ describe("standard Zhuyin keyboard", () => {
   });
   test("ships a sizeable, attributed dictionary snapshot", () => {
     const rows = dictionary.trim().split(/\r?\n/).filter((line) => !line.startsWith("#"));
-    expect(rows.length).toBeGreaterThan(50_000);
+    expect(rows.length).toBeGreaterThan(85_000);
     expect(rows).toContain("1l4 fu04|抱歉|180");
     expect(dictionary).toContain("Mengjuei Hsieh");
   });

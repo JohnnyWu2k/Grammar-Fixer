@@ -1,12 +1,13 @@
 import { preferredSuggestion } from "../core/suggestion-priority";
 import { MAX_TEXT_LENGTH, type AnalysisOptions, type Category, type Mode, type Suggestion } from "../core/types";
+import { KEYBOARD } from "../core/zhuyin-keys";
 import { AnalyzerClient } from "./analyzer-client";
 import { createExampleGenerator, type ExampleChoice } from "./examples";
 import { confidenceLabel, EditorHighlights, visibleReplacement } from "./highlights";
 import { EditorState, type EditorSelection } from "./state";
 
 const LABELS: Record<Category, string> = {
-  spelling: "英文拼字", grammar: "基本文法", chinese: "中文用字",
+  spelling: "英文拼字", grammar: "英文文法", chinese: "中文用字",
   zhuyin: "輸入法還原", spacing: "文字間距",
 };
 
@@ -53,6 +54,9 @@ export function mountApp(): void {
   const clear = required<HTMLButtonElement>("#clear");
   const copy = required<HTMLButtonElement>("#copy");
   const undo = required<HTMLButtonElement>("#undo");
+  const toggleZhuyin = required<HTMLButtonElement>("#toggle-zhuyin");
+  const zhuyinPanel = required("#zhuyin-insert");
+  const zhuyinSymbols = required("#zhuyin-symbols");
   const recheck = required<HTMLButtonElement>("#recheck");
   const applyPreferred = required<HTMLButtonElement>("#apply-preferred");
   const notification = required("#notification");
@@ -82,11 +86,11 @@ export function mountApp(): void {
     return { start: source.selectionStart, end: source.selectionEnd, direction: source.selectionDirection };
   }
 
-  function updateEditor(selection?: EditorSelection, reveal = true): void {
+  function updateEditor(selection?: EditorSelection, { focus = true, reveal = true } = {}): void {
     const { scrollTop, scrollLeft } = source;
     if (source.value !== state.text) source.value = state.text;
     if (selection) {
-      source.focus({ preventScroll: true });
+      if (focus) source.focus({ preventScroll: true });
       source.setSelectionRange(selection.start, selection.end, selection.direction);
     }
     source.scrollTop = scrollTop;
@@ -104,6 +108,27 @@ export function mountApp(): void {
     clear.disabled = !length || composing;
     undo.disabled = !state.canUndo || composing;
     recheck.disabled = !length || composing;
+    toggleZhuyin.disabled = composing;
+    zhuyinSymbols.inert = composing;
+  }
+
+  function insertZhuyin(symbol: string): void {
+    if (composing) return;
+    const selection = readSelection();
+    const { start, end } = selection;
+    if (state.text.length - (end - start) + symbol.length > MAX_TEXT_LENGTH) {
+      notify("空間不足，未插入符號。");
+      return;
+    }
+    const original = state.text.slice(start, end);
+    if (state.apply([{ start, end, original, replacement: symbol }], selection)) {
+      typing = undefined;
+      const caret = start + symbol.length;
+      updateEditor({ start: caret, end: caret }, { focus: false, reveal: false });
+      refresh();
+    } else {
+      source.setSelectionRange(end, end);
+    }
   }
 
   function renderPreferred(suggestion?: Suggestion): void {
@@ -278,7 +303,7 @@ export function mountApp(): void {
     sample = { prefix, text: example.text };
     setMode(prefix ? "auto" : example.mode);
     const end = text.length;
-    updateEditor({ start: end, end }, choice !== "random");
+    updateEditor({ start: end, end }, { reveal: choice !== "random" });
     source.scrollTop = source.scrollHeight;
     refresh(0);
     if (prefix && !previousSample) notify("範例已附加在文末。");
@@ -308,6 +333,27 @@ export function mountApp(): void {
       button.setAttribute("aria-pressed", String(button.dataset.mode === mode));
     }
   }
+
+  const phoneticSymbols = Object.values(KEYBOARD).filter((symbol) => /[ㄅ-ㄩ]/u.test(symbol)).sort();
+  const toneSymbols = new Map([["ˉ", "一聲"], ["ˊ", "二聲"], ["ˇ", "三聲"], ["ˋ", "四聲"], ["˙", "輕聲"]]);
+  for (const symbol of [...phoneticSymbols, ...toneSymbols.keys(), " "]) {
+    const button = element("button", "", symbol === " " ? "空格" : symbol);
+    button.type = "button";
+    const label = toneSymbols.get(symbol);
+    if (label) button.setAttribute("aria-label", `${label} ${symbol}`);
+    button.addEventListener("click", () => insertZhuyin(symbol));
+    zhuyinSymbols.append(button);
+  }
+  toggleZhuyin.addEventListener("click", () => {
+    zhuyinPanel.hidden = !zhuyinPanel.hidden;
+    toggleZhuyin.setAttribute("aria-expanded", String(!zhuyinPanel.hidden));
+  });
+  zhuyinPanel.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape") return;
+    zhuyinPanel.hidden = true;
+    toggleZhuyin.setAttribute("aria-expanded", "false");
+    source.focus({ preventScroll: true });
+  });
 
   source.addEventListener("beforeinput", (event) => {
     if (composing || event.isComposing) return;

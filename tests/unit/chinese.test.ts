@@ -10,8 +10,16 @@ installZhuyinDictionary(await Bun.file(new URL("../../src/data/mcbopomofo.genera
 describe("Chinese proofreading", () => {
   test("adds a larger unique phrase dictionary", () => {
     const dictionary = [...CHINESE_FIXED_TYPOS, ...CHINESE_TYPOS];
-    expect(dictionary.length).toBeGreaterThanOrEqual(80);
+    expect(dictionary.length).toBeGreaterThanOrEqual(330);
     expect(new Set(dictionary.map(([original]) => original)).size).toBe(dictionary.length);
+  });
+  test("covers everyday phrases and modern Taiwanese terminology", () => {
+    const input = "請付上擋案。網路聊線中斷，無法下載擋案，請在核對一次。";
+    expect(analyze(input).suggestions.map(({ original, replacements }) => [original, replacements[0]])).toEqual([
+      ["付上擋案", "附上檔案"], ["網路聊線", "網路連線"], ["下載擋案", "下載檔案"], ["在", "再"],
+    ]);
+    expect(analyze("請付上檔案，按圖索驥驥。").suggestions.map(({ replacements }) => replacements[0]))
+      .toEqual(["附上", "按圖索驥"]);
   });
   test("marks fixed spellings as high while grammar and ambiguous wording remain review-only", () => {
     const text = "teh 文件。進渡報告莫名奇妙，請仔細的檢查。";

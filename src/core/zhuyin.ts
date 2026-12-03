@@ -1,5 +1,5 @@
 import { ZHUYIN_LEXICON } from "../data/zhuyin";
-import { isTone, normalizeKeys, syllableKeys } from "./zhuyin-keys";
+import { isTone, normalizeKeys, phoneticInputKeys, syllableKeys } from "./zhuyin-keys";
 
 export { toKeys, toPhonetic } from "./zhuyin-keys";
 
@@ -23,6 +23,12 @@ interface Trie {
 interface Lexicon {
   root: Trie;
   syllables: Set<string>;
+  phraseCounts: Map<string, number>;
+}
+
+export interface ZhuyinContext {
+  before: string;
+  after: string;
 }
 
 export interface ZhuyinCandidate {
@@ -47,6 +53,7 @@ export function installZhuyinDictionary(data: string): void {
 function buildLexicon(data = ""): Lexicon {
   const root: Trie = { children: new Map(), entries: [] };
   const syllables = new Set<string>();
+  const phraseCounts = new Map<string, number>();
   function add(text: string, keys: string[], frequency: number, curated = false): void {
     let node = root;
     let tones = "";
@@ -72,6 +79,9 @@ function buildLexicon(data = ""): Lexicon {
     const previous = node.entries[index];
     if (!previous) node.entries.push(entry);
     else if (score > previous.score) node.entries[index] = entry;
+    if (keys.length >= 2 && keys.length <= 4) {
+      phraseCounts.set(text, Math.max(frequency, phraseCounts.get(text) ?? 0));
+    }
   }
   for (const line of data.trim().split(/\r?\n/)) {
     if (line.startsWith("#")) continue;
@@ -93,7 +103,7 @@ function buildLexicon(data = ""): Lexicon {
       if (key) add(character, [key], Math.max(5, frequency / 10));
     });
   }
-  return { root, syllables };
+  return { root, syllables, phraseCounts };
 }
 
 interface Syllable {
@@ -103,22 +113,34 @@ interface Syllable {
   impliedSplit: boolean;
 }
 
+function inputTone(key: string | undefined): string {
+  if (key === "!") return "0"; // A written ˉ explicitly requests first tone.
+  if (key === "~") return "7"; // A written dot can precede or follow a syllable.
+  return isTone(key) ? key ?? "" : "";
+}
+
 function syllablesAt(input: string, start: number, inventory: Set<string>): Syllable[] {
   const edges: Syllable[] = [];
-  let longest = start;
-  for (let end = start + 1; end <= Math.min(start + 3, input.length); end++) {
-    if (isTone(input[end - 1]) || input[end - 1] === " ") break;
-    const base = input.slice(start, end);
+  const leadingDot = input[start] === "~";
+  const from = start + Number(leadingDot);
+  let longest = from;
+  for (let end = from + 1; end <= Math.min(from + 3, input.length); end++) {
+    if (inputTone(input[end - 1]) || input[end - 1] === " ") break;
+    const base = input.slice(from, end);
     if (!inventory.has(base)) continue;
     longest = end;
-    const hasTone = isTone(input[end]);
-    const next = end + Number(hasTone);
+    const tone = inputTone(input[end]);
+    if (leadingDot && tone && input[end] !== "~") continue;
+    const next = end + Number(Boolean(tone) && !leadingDot);
     edges.push({
       base,
-      tone: hasTone ? input[end] ?? "" : "",
+      tone: leadingDot ? "7" : tone,
       end: next + Number(input[next] === " "),
       impliedSplit: false,
     });
+    if (!leadingDot && input[end] === "~") {
+      edges.push({ base, tone: "", end, impliedSplit: false });
+    }
   }
   // E.g. fu0 is ㄑㄧㄢ; reading fu + 0 without a tone/space is possible,
   // but less plausible than keeping the intact syllable.
@@ -189,17 +211,44 @@ function insert(beam: ZhuyinCandidate[], candidate: ZhuyinCandidate): void {
   if (beam.length > BEAM_WIDTH) beam.pop();
 }
 
-export function decodeZhuyin(keys: string): ZhuyinCandidate[] {
+function boundaryScore(counts: Map<string, number>, left: string, right: string): number {
+  if (!left || !right) return 0;
+  const tail = Array.from(left.slice(-4)).slice(-2);
+  const head = Array.from(right.slice(0, 4)).slice(0, 2);
+  let best = 0;
+  for (let i = 1; i <= tail.length; i++) {
+    for (let j = 1; j <= head.length; j++) {
+      const count = counts.get(tail.slice(-i).join("") + head.slice(0, j).join(""));
+      if (count) best = Math.max(best, Math.min(4, Math.log10(1 + count)) * (0.65 + 0.15 * (i + j)));
+    }
+  }
+  return best;
+}
+
+export function decodePhonetic(phonetic: string, context?: ZhuyinContext): ZhuyinCandidate[] {
+  if (!/^[ㄅ-ㄩˉˊˇˋ˙ \t　]+$/u.test(phonetic)) return [];
+  return decode(phoneticInputKeys(phonetic), context);
+}
+
+export function decodeZhuyin(keys: string, context?: ZhuyinContext): ZhuyinCandidate[] {
+  if (/[!~！～]/.test(keys)) return [];
+  return decode(keys, context);
+}
+
+function decode(keys: string, context?: ZhuyinContext): ZhuyinCandidate[] {
   const input = normalizeKeys(keys).toLowerCase().trim().replace(/[ \t]+/g, " ");
   if (!input || input.replaceAll(" ", "").length > MAX_KEYS
-    || !/^[a-z0-9,;./ -]+$/.test(input) || /[\r\n]/.test(keys)) return [];
-  const cached = cache.get(input);
+    || !/^[a-z0-9,;./!~ -]+$/.test(input) || /[\r\n]/.test(keys)) return [];
+  const before = context?.before.match(/\p{Unified_Ideograph}{1,2}$/u)?.[0] ?? "";
+  const after = context?.after.match(/^\p{Unified_Ideograph}{1,2}/u)?.[0] ?? "";
+  const cacheKey = `${before}|${input}|${after}`;
+  const cached = cache.get(cacheKey);
   if (cached) {
-    cache.delete(input);
-    cache.set(input, cached);
+    cache.delete(cacheKey);
+    cache.set(cacheKey, cached);
     return cached;
   }
-  const { root, syllables } = lexicon ??= buildLexicon();
+  const { root, syllables, phraseCounts } = lexicon ??= buildLexicon();
   const edges = Array.from(input, (_, start) => syllablesAt(input, start, syllables));
   const states: ZhuyinCandidate[][] = [];
   states[0] = [{
@@ -212,9 +261,14 @@ export function decodeZhuyin(keys: string): ZhuyinCandidate[] {
     for (const match of matchesAt(start, root, edges)) {
       const beam = states[match.end] ??= [];
       for (const prefix of prefixes) {
+        const candidateText = prefix.text + match.entry.text;
+        // Rank across the original Han/phonetic boundaries before trimming the beam.
+        const left = !prefix.text ? boundaryScore(phraseCounts, before, match.entry.text)
+          : 0.16 * boundaryScore(phraseCounts, prefix.text, match.entry.text);
+        const right = match.end === input.length ? boundaryScore(phraseCounts, candidateText, after) : 0;
         insert(beam, {
-          text: prefix.text + match.entry.text,
-          score: prefix.score + match.entry.score - 1.3 * match.missingTones - 2.2 * match.splits,
+          text: candidateText,
+          score: prefix.score + match.entry.score + left + right - 1.3 * match.missingTones - 2.2 * match.splits,
           syllables: prefix.syllables + match.length,
           wordSyllables: prefix.wordSyllables + (match.length > 1 ? match.length : 0),
           trailingWordSyllables: match.length,
@@ -230,6 +284,6 @@ export function decodeZhuyin(keys: string): ZhuyinCandidate[] {
     const first = cache.keys().next().value;
     if (first !== undefined) cache.delete(first);
   }
-  cache.set(input, result);
+  cache.set(cacheKey, result);
   return result;
 }

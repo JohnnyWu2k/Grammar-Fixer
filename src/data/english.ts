@@ -1,4 +1,4 @@
-// Original, deliberately small vocabulary. Unknown words are not automatically errors.
+// Curated vocabulary for the app's domain and common spelling candidates.
 // This project-authored data is distributed under the repository's MIT license.
 export const COMMON_WORDS = `
 the of and to a in is it you that he was for on are as with his they at be this

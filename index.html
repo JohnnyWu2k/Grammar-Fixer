@@ -86,9 +86,15 @@
                 <button type="button" data-example="english">英文範例</button>
                 <button type="button" data-example="zhuyin">注音範例</button>
                 <button type="button" data-example="mixed">中英範例</button>
+                <button type="button" id="toggle-zhuyin" aria-expanded="false" aria-controls="zhuyin-insert">插入注音</button>
               </div>
               <span id="character-count" aria-label="目前字元數">0 / 20,000</span>
             </div>
+            <section id="zhuyin-insert" class="zhuyin-insert" aria-labelledby="zhuyin-insert-title" hidden>
+              <h3 id="zhuyin-insert-title">插入注音</h3>
+              <p>按下符號即可插入游標處，或取代選取的文字。自動判斷／注音還原模式會提供中文候選。</p>
+              <div id="zhuyin-symbols" class="zhuyin-symbols" role="group" aria-label="注音符號與聲調"></div>
+            </section>
           </div>
           <div class="suggestions-section">
             <div class="suggestions-heading"><div><h3>校正建議 <span id="suggestion-count">0</span></h3><p id="analysis-status" role="status">等待輸入</p></div><div class="review-actions"><span class="confidence-legend" data-confidence="high">高信心</span><span class="confidence-legend" data-confidence="medium">待確認</span><button type="button" id="recheck" class="quiet-button" disabled>重新檢查</button></div></div>
@@ -103,10 +109,10 @@
           <div class="about-heading"><h2 id="about-title">關於</h2><p>Grammend 字在必得，免費整理文字，也找回切錯輸入法的那句話。</p></div>
           <div class="feature-grid">
             <article><span class="feature-icon" aria-hidden="true">Aa</span><h3>就在同一個方框編輯</h3><p>點原字下方可看候選或直接替換。右上角「套用」每次只用排名第一的候選改一處，綠色與橘色都可以。</p></article>
-            <article><span class="feature-icon keyboard-icon" aria-hidden="true">ㄅ</span><h3>切錯輸入法，也接得住</h3><p>結合約五萬筆讀音與詞頻還原注音，再用中文詞庫和文法規則檢查。未確認的候選不會自動改動。</p></article>
+            <article><span class="feature-icon keyboard-icon" aria-hidden="true">ㄅ</span><h3>切錯輸入法，也接得住</h3><p>用超過八萬筆讀音和前後文還原注音，也可直接在編輯器插入注音符號，再選擇中文候選。</p></article>
             <article><span class="feature-icon" aria-hidden="true">⌁</span><h3>你的文字，只屬於你</h3><p>校正在本機執行，不上傳、不儲存、不用帳號，也沒有雲端 AI 費用。</p></article>
           </div>
-          <p class="scope-note">V0.2 · 規則與詞頻校正，非完整語意潤稿。注音還原不適用於已選字成另一段中文的內容。<br /><a href="/mcbopomofo-license.txt">小麥注音詞庫資料與授權</a></p>
+          <p class="scope-note">規則與詞頻校正，非完整語意潤稿。建議需確認後才會套用。<br /><a href="/mcbopomofo-license.txt">小麥注音詞庫授權</a> · <a href="/english-dictionary-license.txt">英文詞庫授權</a></p>
         </section>
       </main>
       <div id="inline-candidates" class="inline-menu" popover="manual" role="dialog" aria-label="選擇替換文字" hidden></div>

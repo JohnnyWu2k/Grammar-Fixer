@@ -47,6 +47,14 @@ textarea:focus-visible { outline: none; box-shadow: inset 0 0 0 2px #9abb7d80; }
 .example-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; }
 .example-bar button { border: 1px solid #e4e9da; background: #fff; border-radius: 6px; padding: 5px 10px; font-size: 11px; color: #546b43; min-height: 28px; }
 .example-bar button:hover { background: #eef3e5; border-color: #d3dfc4; }
+.example-bar #toggle-zhuyin { font-weight: 650; }
+.example-bar #toggle-zhuyin[aria-expanded="true"] { background: #e8f0df; }
+.zhuyin-insert { border-top: 1px solid #e7ebdf; background: #fcfdf9; padding: 12px clamp(13px, 3vw, 22px); }
+.zhuyin-insert h3 { font-size: 13px; }
+.zhuyin-insert p { color: var(--muted); font-size: 12px; margin-block: 4px 9px; }
+.zhuyin-symbols { display: flex; flex-wrap: wrap; gap: 5px; }
+.zhuyin-symbols button { border: 1px solid #dce5d1; border-radius: 5px; padding: 3px 7px; min-width: 34px; min-height: 34px; background: #fff; color: #42634b; }
+.zhuyin-symbols button:hover { background: #e8f0df; }
 .suggestions-section { padding-top: 25px; }
 .suggestions-heading { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
 .suggestions-heading h3 { display: flex; align-items: center; gap: 7px; font-size: 13px; font-weight: 650; }

@@ -1,11 +1,13 @@
 import { COMMON_WORDS, MISSPELLINGS } from "../data/english";
+import { FREQUENCY_WORDS } from "../data/english.generated";
 
 const words = new Set(COMMON_WORDS);
 for (const replacement of Object.values(MISSPELLINGS)) {
   if (!replacement.includes(" ")) words.add(replacement);
 }
+for (const word of FREQUENCY_WORDS) words.add(word);
 const ranks = new Map(Array.from(words, (word, index) => [word, index]));
-let index: Map<string, Set<string>> | undefined;
+let index: Map<string, string[]> | undefined;
 
 function deletions(word: string): Set<string> {
   const result = new Set([word]);
@@ -16,7 +18,7 @@ function deletions(word: string): Set<string> {
 }
 
 export function isKnownWord(word: string): boolean {
-  return words.has(word.toLowerCase());
+  return words.has(word.toLowerCase().replaceAll("’", "'"));
 }
 
 export function matchCase(original: string, replacement: string): string {
@@ -58,11 +60,11 @@ export function spellingCandidates(word: string): {
   if (!index) {
     index = new Map();
     for (const known of words) {
-      if (known.includes("'") || known.length < 3) continue;
+      if (known.includes("'") || known.length < 4 || known.length > 25) continue;
       for (const key of deletions(known)) {
-        const bucket = index.get(key) ?? new Set<string>();
-        bucket.add(known);
-        index.set(key, bucket);
+        const bucket = index.get(key);
+        if (bucket) bucket.push(known);
+        else index.set(key, [known]);
       }
     }
   }

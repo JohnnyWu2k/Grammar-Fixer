@@ -13,6 +13,7 @@
     "check": "bun run typecheck && bun run test",
     "test:rules": "firebase emulators:exec --only firestore --project demo-grammar-fixer \"bun test ./tests/security\"",
     "data:zhuyin": "bun scripts/build-zhuyin-dictionary.ts",
+    "data:english": "bun scripts/build-english-dictionary.ts",
     "deploy:hosting": "firebase deploy --only hosting:web",
     "deploy:rules": "firebase deploy --only firestore:rules"
   },
