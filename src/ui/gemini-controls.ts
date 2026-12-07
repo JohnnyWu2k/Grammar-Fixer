@@ -10,6 +10,8 @@ export function mountGemini(readDraft: () => string, apply: (text: string) => vo
   const key = field<HTMLInputElement>("key");
   const model = field<HTMLSelectElement>("model");
   const run = field<HTMLButtonElement>("run");
+  const settingsButton = field<HTMLButtonElement>("settings-toggle");
+  const settings = field("settings");
   const save = field<HTMLButtonElement>("save");
   const load = field<HTMLButtonElement>("load");
   const remove = field<HTMLButtonElement>("delete");
@@ -22,6 +24,18 @@ export function mountGemini(readDraft: () => string, apply: (text: string) => vo
   let storing: AbortController | undefined;
   let driveToken: string | undefined;
   let original: string | undefined;
+
+  function setSettingsOpen(open: boolean) {
+    settings.hidden = !open;
+    settingsButton.setAttribute("aria-expanded", String(open));
+  }
+
+  settingsButton.addEventListener("click", () => setSettingsOpen(settings.hasAttribute("hidden")));
+  settings.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape") return;
+    setSettingsOpen(false);
+    settingsButton.focus();
+  });
 
   function render() {
     run.disabled = !!sending || !!storing || !readDraft().trim() || !key.value.trim();

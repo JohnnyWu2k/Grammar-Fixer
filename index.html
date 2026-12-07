@@ -97,35 +97,45 @@
               <div id="zhuyin-symbols" class="zhuyin-symbols" role="group" aria-label="注音符號與聲調"></div>
             </section>
           </div>
-          <details class="gemini-panel">
-            <summary>Gemini 文字修復</summary>
-            <p>按下「傳送全文修復」會把編輯器全文送到 Google Gemini，使用你金鑰的配額。你可以先預覽，再套用結果。</p>
-            <div class="gemini-fields">
-              <label>模型<select id="gemini-model">
-                <option value="gemini-3.5-flash-lite">Gemini 3.5 Flash-Lite（經濟型）</option>
-                <option value="gemini-3.5-flash">Gemini 3.5 Flash</option>
-              </select></label>
-              <label>Gemini API 金鑰<input id="gemini-key" type="password" maxlength="256" autocomplete="off" spellcheck="false" /></label>
-            </div>
-            <details class="gemini-storage">
-              <summary>Google Drive 金鑰備份</summary>
-              <p>金鑰會存到你的 Google Drive 應用程式資料夾。換裝置時，用同一個 Google 帳號登入並授權取回。</p>
-              <p id="gemini-storage-hint">請先登入 Google，即可儲存、取回或刪除備份。</p>
-              <div class="gemini-actions">
-                <button type="button" class="quiet-button" id="gemini-save" disabled>儲存或更新金鑰</button>
-                <button type="button" class="quiet-button" id="gemini-load" disabled>取回金鑰</button>
-                <button type="button" class="quiet-button" id="gemini-delete" disabled>刪除已存金鑰</button>
+          <section class="gemini-panel" aria-labelledby="gemini-title">
+            <div class="gemini-toolbar">
+              <div>
+                <h3 id="gemini-title">Gemini 文字修復</h3>
+                <p id="gemini-send-note">傳送時會將全文送到 Gemini，使用你的 API 配額。</p>
               </div>
-            </details>
-            <div class="gemini-actions">
-              <button type="button" class="button secondary" id="gemini-run" disabled>傳送全文修復</button>
-              <span id="gemini-status" role="status"></span>
+              <div class="gemini-actions">
+                <button type="button" class="button secondary" id="gemini-run" aria-describedby="gemini-send-note" disabled>傳送全文修復</button>
+                <button type="button" class="button secondary gemini-settings-toggle" id="gemini-settings-toggle" aria-label="Gemini 設定" title="Gemini 設定" aria-controls="gemini-settings" aria-expanded="false"><span aria-hidden="true">⚙︎</span></button>
+              </div>
             </div>
+            <div class="gemini-settings" id="gemini-settings" hidden>
+              <div class="gemini-fields">
+                <label>模型<select id="gemini-model">
+                  <option value="gemini-3.5-flash-lite">Gemini 3.5 Flash-Lite（經濟型）</option>
+                  <option value="gemini-3.5-flash">Gemini 3.5 Flash</option>
+                </select></label>
+                <div>
+                  <label>Gemini API 金鑰<input id="gemini-key" type="password" maxlength="256" autocomplete="off" spellcheck="false" /></label>
+                  <a class="gemini-key-link" href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">到 Google AI Studio 取得 API 金鑰 <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+              <details class="gemini-storage">
+                <summary>Google Drive 金鑰備份</summary>
+                <p>金鑰會存到你的 Google Drive 應用程式資料夾。換裝置時，用同一個 Google 帳號登入並授權取回。</p>
+                <p id="gemini-storage-hint">請先登入 Google，即可儲存、取回或刪除備份。</p>
+                <div class="gemini-actions">
+                  <button type="button" class="quiet-button" id="gemini-save" disabled>儲存或更新金鑰</button>
+                  <button type="button" class="quiet-button" id="gemini-load" disabled>取回金鑰</button>
+                  <button type="button" class="quiet-button" id="gemini-delete" disabled>刪除已存金鑰</button>
+                </div>
+              </details>
+            </div>
+            <p class="gemini-status" id="gemini-status" role="status"></p>
             <section id="gemini-result" hidden>
               <h3>修復預覽</h3><pre id="gemini-preview"></pre>
               <button type="button" class="button primary" id="gemini-apply">套用修復結果</button>
             </section>
-          </details>
+          </section>
           <section class="personal-preferences" id="personal-preferences" aria-label="個人偏好">
             <p id="account-status" role="status">訪客模式：偏好儲存在此瀏覽器。</p>
             <details>
