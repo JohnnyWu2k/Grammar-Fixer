@@ -1,11 +1,12 @@
 import { initializeApp, type FirebaseOptions } from "firebase/app";
 import {
-  connectAuthEmulator, getAuth, GoogleAuthProvider, onAuthStateChanged, signInWithPopup, signOut,
+  connectAuthEmulator, getAuth, GoogleAuthProvider, onAuthStateChanged, reauthenticateWithPopup, signInWithPopup, signOut,
 } from "firebase/auth";
 import type { CloudPreferences, createPreferencesStore } from "./firebase-preferences";
 
 export interface AccountSession extends CloudPreferences {
   name: string;
+  authorizeDrive: () => Promise<string>;
 }
 
 async function hostingConfig(): Promise<FirebaseOptions> {
@@ -43,6 +44,15 @@ export async function connectAccount(onSession: (session?: AccountSession) => vo
     const preferences = storage.then((forUser) => forUser(user.uid));
     onSession({
       name: user.displayName || user.email || "Google 帳號",
+      async authorizeDrive() {
+        const drive = new GoogleAuthProvider();
+        drive.addScope("https://www.googleapis.com/auth/drive.appdata");
+        if (user.email) drive.setCustomParameters({ login_hint: user.email });
+        const result = await reauthenticateWithPopup(user, drive);
+        const token = GoogleAuthProvider.credentialFromResult(result)?.accessToken;
+        if (!token || auth.currentUser !== user) throw new Error("Drive authorization did not match the signed-in account.");
+        return token;
+      },
       watch(updated, failed) {
         let active = true;
         let stop: (() => void) | undefined;

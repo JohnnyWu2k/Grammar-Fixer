@@ -4,6 +4,7 @@ import { KEYBOARD } from "../core/zhuyin-keys";
 import { AnalyzerClient } from "./analyzer-client";
 import { createExampleGenerator, type ExampleChoice } from "./examples";
 import { confidenceLabel, EditorHighlights, visibleReplacement } from "./highlights";
+import { mountGemini } from "./gemini-controls";
 import { mountPreferences } from "./preference-controls";
 import { EMPTY_PREFERENCES, candidateReading, isMode, rankCandidates, type Preferences } from "./preferences";
 import { EditorState, type EditorSelection } from "./state";
@@ -106,6 +107,7 @@ export function mountApp(): void {
 
   function renderEditorControls(): void {
     const length = source.value.length;
+    gemini.editorChanged();
     charCount.textContent = `${formatCount.format(length)} / ${characterLimit}`;
     copy.disabled = !length || composing;
     clear.disabled = !length || composing;
@@ -492,8 +494,14 @@ export function mountApp(): void {
       }
     })();
   });
+  const gemini = mountGemini(() => composing ? "" : state.text, (text) => {
+    typing = undefined;
+    state.edit(text, readSelection());
+    updateEditor({ start: text.length, end: text.length });
+    refresh(0);
+  });
   const preferences = mountPreferences(
-    required("#personal-preferences"), required<HTMLButtonElement>("#account-action"), updatePreferences, notify,
+    required("#personal-preferences"), required<HTMLButtonElement>("#account-action"), updatePreferences, notify, gemini.setAccount,
   );
   // Respect browser-restored drafts without persisting any text ourselves.
   updateEditor();

@@ -10,6 +10,7 @@ export function mountPreferences(
   accountButton: HTMLButtonElement,
   onChange: (preferences: Preferences, reset?: boolean) => void,
   notify: (message: string) => void,
+  onAccount: (account?: AccountSession) => void,
 ) {
   const status = root.querySelector("#account-status")!;
   const list = root.querySelector("#candidate-preference-list")!;
@@ -69,6 +70,7 @@ export function mountPreferences(
     stopWatching?.();
     stopWatching = undefined;
     session = next;
+    onAccount(next);
     waitingForAuth = false;
     syncFailed = false;
     pendingWrites = 0;
