@@ -1,22 +1,30 @@
+import type { Suggestion } from "../core/types";
 import { GeminiUserError } from "./gemini-error";
-import { DriveAuthorizationError, driveVault } from "./drive-vault";
+import { DriveKeyMissing, driveVault } from "./drive-vault";
 import type { AccountSession } from "./firebase-account";
 import { repairText } from "./gemini";
 
-export function mountGemini(readDraft: () => string, apply: (text: string) => void) {
+interface GeminiEditor {
+  readDraft: () => string;
+  prepareDraft: (text: string) => Promise<{ text: string; rules: Suggestion[] }>;
+  showSuggestions: (original: string, corrected: string, rules: Suggestion[]) => number;
+}
+
+export function mountGemini({ readDraft, prepareDraft, showSuggestions }: GeminiEditor) {
   function field<T extends HTMLElement>(name: string) {
     return document.querySelector<T>(`#gemini-${name}`)!;
   }
   const key = field<HTMLInputElement>("key");
+  const keyLink = field<HTMLAnchorElement>("key-link");
+  const keyPage = keyLink.href;
   const model = field<HTMLSelectElement>("model");
   const run = field<HTMLButtonElement>("run");
+  const buttonGroup = field("button-group");
   const settingsButton = field<HTMLButtonElement>("settings-toggle");
   const settings = field("settings");
   const save = field<HTMLButtonElement>("save");
   const load = field<HTMLButtonElement>("load");
   const remove = field<HTMLButtonElement>("delete");
-  const result = field("result");
-  const preview = field("preview");
   const status = field("status");
   const storageHint = field("storage-hint");
   let account: AccountSession | undefined;
@@ -24,6 +32,7 @@ export function mountGemini(readDraft: () => string, apply: (text: string) => vo
   let storing: AbortController | undefined;
   let driveToken: string | undefined;
   let original: string | undefined;
+  let reviewedDraft: string | undefined;
 
   function setSettingsOpen(open: boolean) {
     settings.hidden = !open;
@@ -31,56 +40,95 @@ export function mountGemini(readDraft: () => string, apply: (text: string) => vo
   }
 
   settingsButton.addEventListener("click", () => setSettingsOpen(settings.hasAttribute("hidden")));
-  settings.addEventListener("keydown", (event) => {
+  function closeWithEscape(event: KeyboardEvent) {
     if (event.key !== "Escape") return;
     setSettingsOpen(false);
     settingsButton.focus();
+  }
+  settings.addEventListener("keydown", closeWithEscape);
+  settingsButton.addEventListener("keydown", closeWithEscape);
+  document.addEventListener("pointerdown", (event) => {
+    if (settings.hasAttribute("hidden") || !(event.target instanceof Node)) return;
+    if (!settings.contains(event.target) && !buttonGroup.contains(event.target)) setSettingsOpen(false);
   });
 
   function render() {
-    run.disabled = !!sending || !!storing || !readDraft().trim() || !key.value.trim();
-    save.disabled = !account || !!storing || !key.value.trim();
-    load.disabled = !account || !!storing;
-    remove.disabled = !account || !!storing;
+    const busy = !!sending || !!storing;
+    run.disabled = busy || !readDraft().trim();
+    save.disabled = !account || busy || !key.value.trim();
+    load.disabled = !account || busy;
+    remove.disabled = !account || busy;
     key.disabled = !!storing;
     storageHint.hidden = !!account;
   }
 
-  function discardResult() {
+  function cancelRequest() {
     sending?.abort();
     sending = undefined;
     original = undefined;
-    preview.textContent = "";
-    result.hidden = true;
   }
 
   function editorChanged() {
     if (original !== undefined && readDraft() !== original) {
-      discardResult();
+      cancelRequest();
       status.textContent = "原文已變更，可重新傳送修復。";
+    }
+    if (reviewedDraft !== undefined && readDraft() !== reviewedDraft) {
+      reviewedDraft = undefined;
+      if (!sending) status.textContent = "";
     }
     render();
   }
 
   run.addEventListener("click", async () => {
     if (run.disabled) return;
-    discardResult();
+    const session = account;
+    const draft = readDraft();
+    let secret = key.value.trim();
+    if (!secret && !session) {
+      setSettingsOpen(true);
+      key.focus();
+      status.textContent = "請輸入 Gemini API 金鑰，或登入 Google 取回備份。";
+      return;
+    }
     const controller = new AbortController();
+    setSettingsOpen(false);
     sending = controller;
-    original = readDraft();
+    original = draft;
+    reviewedDraft = undefined;
+    const selectedModel = model.value;
     render();
-    status.textContent = "Gemini 修復中…";
     try {
-      const output = await repairText(original, model.value, key.value.trim(),
+      if (!secret && session) {
+        status.textContent = "正在從 Google Drive 取回金鑰…";
+        const vault = await connectDrive(session, controller.signal);
+        secret = (await vault.read()).trim();
+        controller.signal.throwIfAborted();
+        key.value = secret;
+      }
+      status.textContent = "正在檢查注音鍵碼…";
+      const prepared = await prepareDraft(draft);
+      controller.signal.throwIfAborted();
+      status.textContent = "Gemini 修復中…";
+      const output = await repairText(prepared.text, selectedModel, secret,
         AbortSignal.any([controller.signal, AbortSignal.timeout(90000)]));
-      if (sending !== controller || readDraft() !== original) return;
-      result.hidden = output === original;
-      preview.textContent = output;
-      status.textContent = result.hidden ? "Gemini 建議保留原文。" : "修復完成，請確認預覽。";
+      if (sending !== controller || readDraft() !== draft) return;
+      const count = showSuggestions(draft, output, prepared.rules);
+      reviewedDraft = draft;
+      status.textContent = count ? `Gemini 提出 ${count} 項建議，請點選文字下方的色框確認。`
+        : "Gemini 建議保留原文。";
     } catch (error) {
-      if (sending === controller) status.textContent = message(error, "修復失敗，請確認連線後再試。");
+      if (sending !== controller) return;
+      if (error instanceof DriveKeyMissing) {
+        setSettingsOpen(true);
+        key.focus();
+      }
+      status.textContent = message(error, "修復失敗，請確認連線或 Google 授權後再試。");
     } finally {
-      if (sending === controller) sending = undefined;
+      if (sending === controller) {
+        sending = undefined;
+        original = undefined;
+      }
       render();
     }
   });
@@ -89,28 +137,25 @@ export function mountGemini(readDraft: () => string, apply: (text: string) => vo
     return error instanceof GeminiUserError ? error.message : fallback;
   }
 
-  field("apply").addEventListener("click", () => {
-    if (original !== readDraft() || result.hidden) return;
-    const output = preview.textContent!;
-    discardResult();
-    apply(output);
-    status.textContent = "已套用修復，可按「復原」還原原文。";
-  });
+  async function connectDrive(session: AccountSession, signal: AbortSignal) {
+    const token = driveToken ?? await session.authorizeDrive();
+    signal.throwIfAborted();
+    driveToken = token;
+    return driveVault(token, AbortSignal.any([signal, AbortSignal.timeout(30000)]), () => {
+      if (driveToken === token) driveToken = undefined;
+    });
+  }
 
   async function storage(action: "save" | "load" | "delete") {
     const session = account;
-    if (!session || storing) return;
+    if (!session || storing || sending) return;
     if (action === "delete" && !window.confirm("從 Google Drive 刪除此帳號的 Gemini 金鑰備份？")) return;
     const operation = new AbortController();
     storing = operation;
-    discardResult();
     render();
     status.textContent = "正在連接 Google Drive…";
     try {
-      const token = driveToken ?? await session.authorizeDrive();
-      operation.signal.throwIfAborted();
-      driveToken = token;
-      const vault = driveVault(token, AbortSignal.any([operation.signal, AbortSignal.timeout(30000)]));
+      const vault = await connectDrive(session, operation.signal);
       if (action === "save") {
         await vault.save(key.value.trim());
       } else if (action === "load") {
@@ -125,7 +170,6 @@ export function mountGemini(readDraft: () => string, apply: (text: string) => vo
         : action === "load" ? "已取回金鑰，可開始修復。" : "已刪除金鑰備份。";
     } catch (error) {
       if (storing !== operation) return;
-      if (error instanceof DriveAuthorizationError) driveToken = undefined;
       status.textContent = message(error, "無法存取金鑰備份，請確認 Google Drive 授權與網路連線。");
     } finally {
       if (storing === operation) storing = undefined;
@@ -137,7 +181,7 @@ export function mountGemini(readDraft: () => string, apply: (text: string) => vo
   load.addEventListener("click", () => void storage("load"));
   remove.addEventListener("click", () => void storage("delete"));
   for (const control of [key, model]) control.addEventListener("input", () => {
-    discardResult();
+    cancelRequest();
     status.textContent = "";
     render();
   });
@@ -145,7 +189,8 @@ export function mountGemini(readDraft: () => string, apply: (text: string) => vo
     storing?.abort();
     storing = undefined;
     driveToken = undefined;
-    discardResult();
+    reviewedDraft = undefined;
+    cancelRequest();
     key.value = status.textContent = "";
     render();
   }
@@ -157,6 +202,15 @@ export function mountGemini(readDraft: () => string, apply: (text: string) => vo
       if (account === session) return;
       account = session;
       clearSecrets();
+      keyLink.href = keyPage;
+      if (session?.email) {
+        const destination = new URL(keyPage);
+        destination.searchParams.set("authuser", session.email);
+        const chooser = new URL("https://accounts.google.com/AccountChooser");
+        chooser.searchParams.set("Email", session.email);
+        chooser.searchParams.set("continue", destination.href);
+        keyLink.href = chooser.href;
+      }
     },
   };
 }

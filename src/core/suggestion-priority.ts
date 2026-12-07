@@ -9,12 +9,3 @@ function priority(suggestion: RankedSuggestion): number {
 export function compareSuggestionPriority(a: RankedSuggestion, b: RankedSuggestion): number {
   return priority(b) - priority(a) || (b.end - b.start) - (a.end - a.start) || a.start - b.start;
 }
-
-export function preferredSuggestion(suggestions: readonly Suggestion[]): Suggestion | undefined {
-  let preferred: Suggestion | undefined;
-  for (const suggestion of suggestions) {
-    if (suggestion.replacements[0] !== undefined
-      && (!preferred || compareSuggestionPriority(suggestion, preferred) < 0)) preferred = suggestion;
-  }
-  return preferred;
-}

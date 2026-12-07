@@ -42,9 +42,9 @@ export function mountPreferences(
       const remove = document.createElement("button");
       remove.type = "button";
       remove.className = "quiet-button";
-      remove.textContent = "取消置頂";
-      remove.setAttribute("aria-label", `取消置頂「${word}」（${reading}）`);
-      remove.addEventListener("click", () => setCandidate(reading));
+      remove.textContent = "清除記錄";
+      remove.setAttribute("aria-label", `清除「${word}」（${reading}）的記錄`);
+      remove.addEventListener("click", () => setCandidates(new Map([[reading, undefined]])));
       item.append(label, remove);
       return item;
     });
@@ -125,13 +125,18 @@ export function mountPreferences(
     });
   }
 
-  function setCandidate(reading: string, word?: string): void {
-    if (!isCandidateReading(reading) || (word !== undefined && !isCandidateWord(word))) return;
-    if (session) saveCloud((current) => current.setCandidate(reading, word));
+  function setCandidates(changes: ReadonlyMap<string, string | undefined>): void {
+    if (!changes.size) return;
+    const valid = new Map([...changes].filter(([reading, word]) =>
+      isCandidateReading(reading) && (word === undefined || isCandidateWord(word))));
+    if (!valid.size) return;
+    if (session) saveCloud((current) => current.setCandidates(valid));
     else updateGuest((current) => {
       const candidates = new Map(current.candidates);
-      if (word === undefined) candidates.delete(reading);
-      else candidates.set(reading, word);
+      for (const [reading, word] of valid) {
+        if (word === undefined) candidates.delete(reading);
+        else candidates.set(reading, word);
+      }
       return { ...current, candidates };
     });
   }
@@ -177,6 +182,6 @@ export function mountPreferences(
       if (session) saveCloud((current) => current.saveSettings(settings));
       else updateGuest((current) => ({ ...current, settings: { ...current.settings, ...settings } }));
     },
-    setCandidate,
+    setCandidates,
   };
 }

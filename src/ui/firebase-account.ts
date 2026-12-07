@@ -6,8 +6,12 @@ import type { CloudPreferences, createPreferencesStore } from "./firebase-prefer
 
 export interface AccountSession extends CloudPreferences {
   name: string;
+  email?: string;
   authorizeDrive: () => Promise<string>;
 }
+
+const driveScope = "https://www.googleapis.com/auth/drive.appdata";
+const driveConsentKey = "grammend:drive-authorized";
 
 async function hostingConfig(): Promise<FirebaseOptions> {
   // Hosting serves this public configuration for the same project as the website.
@@ -31,12 +35,12 @@ export async function connectAccount(onSession: (session?: AccountSession) => vo
     connectAuthEmulator(auth, "http://127.0.0.1:9099", { disableWarnings: true });
   }
   auth.languageCode = "zh-TW";
-  const provider = new GoogleAuthProvider();
-  provider.setCustomParameters({ prompt: "select_account" });
+  let signInDrive: { uid: string; token: string } | undefined;
   let storage: Promise<ReturnType<typeof createPreferencesStore>> | undefined;
 
   onAuthStateChanged(auth, (user) => {
     if (!user) {
+      signInDrive = undefined;
       onSession();
       return;
     }
@@ -44,13 +48,21 @@ export async function connectAccount(onSession: (session?: AccountSession) => vo
     const preferences = storage.then((forUser) => forUser(user.uid));
     onSession({
       name: user.displayName || user.email || "Google 帳號",
+      email: user.email ?? undefined,
       async authorizeDrive() {
+        if (signInDrive?.uid === user.uid) {
+          const { token } = signInDrive;
+          signInDrive = undefined;
+          return token;
+        }
         const drive = new GoogleAuthProvider();
-        drive.addScope("https://www.googleapis.com/auth/drive.appdata");
+        drive.addScope(driveScope);
         if (user.email) drive.setCustomParameters({ login_hint: user.email });
         const result = await reauthenticateWithPopup(user, drive);
         const token = GoogleAuthProvider.credentialFromResult(result)?.accessToken;
         if (!token || auth.currentUser !== user) throw new Error("Drive authorization did not match the signed-in account.");
+        // Remember the opt-in on this browser. The token and API key stay in memory.
+        try { localStorage.setItem(driveConsentKey, "1"); } catch { /* Storage may be disabled. */ }
         return token;
       },
       watch(updated, failed) {
@@ -67,11 +79,20 @@ export async function connectAccount(onSession: (session?: AccountSession) => vo
         };
       },
       saveSettings: (settings) => preferences.then((store) => store.saveSettings(settings)),
-      setCandidate: (reading, word) => preferences.then((store) => store.setCandidate(reading, word)),
+      setCandidates: (changes) => preferences.then((store) => store.setCandidates(changes)),
     });
   });
   return {
-    signIn: () => signInWithPopup(auth, provider),
+    async signIn() {
+      const provider = new GoogleAuthProvider();
+      provider.setCustomParameters({ prompt: "select_account" });
+      let includeDrive = false;
+      try { includeDrive = localStorage.getItem(driveConsentKey) === "1"; } catch { /* Storage may be disabled. */ }
+      if (includeDrive) provider.addScope(driveScope);
+      const result = await signInWithPopup(auth, provider);
+      const token = includeDrive && GoogleAuthProvider.credentialFromResult(result)?.accessToken;
+      if (token && auth.currentUser === result.user) signInDrive = { uid: result.user.uid, token };
+    },
     signOut: () => signOut(auth),
   };
 }

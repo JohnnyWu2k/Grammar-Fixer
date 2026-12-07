@@ -1,4 +1,7 @@
 import { expect, test } from "bun:test";
+import { analyze } from "../../src/core/analyze";
+import { applyEdits } from "../../src/core/edits";
+import { geminiSuggestions, restoreZhuyinKeys } from "../../src/core/gemini-edits";
 import { DriveAuthorizationError, driveVault } from "../../src/ui/drive-vault";
 import { MODELS, repairText } from "../../src/ui/gemini";
 
@@ -59,4 +62,22 @@ test("Drive saves, updates, retrieves and deletes the key in appDataFolder", asy
   } finally {
     globalThis.fetch = original;
   }
+});
+
+test("AI preprocessing sends recovered Zhuyin symbols while preserving English and protected text", () => {
+  const text = "Hello 1l4fu04，`1l4fu04`";
+  expect(restoreZhuyinKeys(text, analyze(text).suggestions)).toBe("Hello ㄅㄠˋㄑㄧㄢˋ，`1l4fu04`");
+});
+
+test("AI output becomes separate edits with rule-backed confidence and Unicode offsets", () => {
+  const text = "Teh cat 😺 goes very fast.";
+  const corrected = "The cat 🐈 goes fast!";
+  const suggestions = geminiSuggestions(text, corrected, analyze(text).suggestions);
+  expect(suggestions[0]).toMatchObject({ original: "Teh", replacements: ["The"], confidence: "high" });
+  expect(suggestions.find(({ original }) => original === "😺")).toMatchObject({
+    start: 8, end: 10, replacements: ["🐈"], confidence: "medium",
+  });
+  expect(applyEdits(text, suggestions.map(({ start, end, original, replacements }) =>
+    ({ start, end, original, replacement: replacements[0]! })))).toBe(corrected);
+  expect(geminiSuggestions(text, text, [])).toEqual([]);
 });

@@ -19,6 +19,7 @@
     "deploy:rules": "firebase deploy --only firestore:rules"
   },
   "dependencies": {
+    "diff": "^9.0.0",
     "firebase": "^13.4.0"
   },
   "devDependencies": {

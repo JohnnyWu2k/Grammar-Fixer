@@ -1,6 +1,6 @@
 import type { FirebaseApp } from "firebase/app";
 import {
-  collection, connectFirestoreEmulator, deleteDoc, doc, getFirestore, onSnapshot, setDoc,
+  collection, connectFirestoreEmulator, doc, getFirestore, onSnapshot, setDoc, writeBatch,
   type SnapshotMetadata,
 } from "firebase/firestore";
 import type { AnalysisOptions } from "../core/types";
@@ -16,7 +16,7 @@ interface SyncState {
 export interface CloudPreferences {
   watch: (updated: (preferences: Preferences, state: SyncState) => void, failed: () => void) => () => void;
   saveSettings: (settings: Partial<AnalysisOptions>) => Promise<void>;
-  setCandidate: (reading: string, word?: string) => Promise<void>;
+  setCandidates: (changes: ReadonlyMap<string, string | undefined>) => Promise<void>;
 }
 
 export function createPreferencesStore(app: FirebaseApp, emulated: boolean): (uid: string) => CloudPreferences {
@@ -57,9 +57,14 @@ export function createPreferencesStore(app: FirebaseApp, emulated: boolean): (ui
         };
       },
       saveSettings: (settings) => setDoc(settingsDoc, settings, { merge: true }),
-      setCandidate(reading, word) {
-        const preference = doc(candidatesCollection, reading);
-        return word === undefined ? deleteDoc(preference) : setDoc(preference, { word });
+      setCandidates(changes) {
+        const batch = writeBatch(database);
+        for (const [reading, word] of changes) {
+          const preference = doc(candidatesCollection, reading);
+          if (word === undefined) batch.delete(preference);
+          else batch.set(preference, { word });
+        }
+        return batch.commit();
       },
     };
   };

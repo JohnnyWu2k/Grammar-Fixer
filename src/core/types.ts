@@ -2,7 +2,7 @@ export const MAX_TEXT_LENGTH = 20_000;
 export const MAX_SUGGESTIONS = 80;
 
 export type Mode = "auto" | "english" | "zhuyin";
-export type Category = "spelling" | "grammar" | "chinese" | "zhuyin" | "spacing";
+export type Category = "spelling" | "grammar" | "chinese" | "zhuyin" | "spacing" | "gemini";
 
 export interface AnalysisOptions {
   mode: Mode;

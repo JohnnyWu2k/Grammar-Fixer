@@ -1,5 +1,5 @@
-import { preferredSuggestion } from "../core/suggestion-priority";
-import { MAX_TEXT_LENGTH, type AnalysisOptions, type Category, type Mode, type Suggestion } from "../core/types";
+import { geminiSuggestions, restoreZhuyinKeys } from "../core/gemini-edits";
+import { MAX_SUGGESTIONS, MAX_TEXT_LENGTH, type AnalysisOptions, type Category, type Mode, type Suggestion } from "../core/types";
 import { KEYBOARD } from "../core/zhuyin-keys";
 import { AnalyzerClient } from "./analyzer-client";
 import { createExampleGenerator, type ExampleChoice } from "./examples";
@@ -11,7 +11,7 @@ import { EditorState, type EditorSelection } from "./state";
 
 const LABELS: Record<Category, string> = {
   spelling: "英文拼字", grammar: "英文文法", chinese: "中文用字",
-  zhuyin: "輸入法還原", spacing: "文字間距",
+  zhuyin: "輸入法還原", spacing: "文字間距", gemini: "Gemini",
 };
 
 function element<K extends keyof HTMLElementTagNameMap>(
@@ -43,11 +43,10 @@ export function mountApp(): void {
   const nextExample = createExampleGenerator();
   const formatCount = new Intl.NumberFormat("en-US");
   const characterLimit = formatCount.format(MAX_TEXT_LENGTH);
-  const spacing = required<HTMLInputElement>("#spacing");
   const highlights = new EditorHighlights(
     source, required("#editor-highlights"), required("#editor-highlights > div"),
     required("#inline-fixes"), required("#inline-candidates"),
-    applySuggestion, toggleCandidate,
+    applySuggestion,
   );
   const details = required<HTMLDetailsElement>("#suggestion-details");
   const grid = required("#suggestions");
@@ -61,13 +60,13 @@ export function mountApp(): void {
   const zhuyinPanel = required("#zhuyin-insert");
   const zhuyinSymbols = required("#zhuyin-symbols");
   const recheck = required<HTMLButtonElement>("#recheck");
-  const applyPreferred = required<HTMLButtonElement>("#apply-preferred");
+  const applyAll = required<HTMLButtonElement>("#apply-preferred");
   const notification = required("#notification");
   const options: AnalysisOptions = { mode: "auto", spacing: false };
   let saved = EMPTY_PREFERENCES;
   const selections = new Map<string, string>();
   let suggestions: Suggestion[] = [];
-  let preferred: Suggestion | undefined;
+  let reviewingGemini = false;
   let limited = false;
   let pending = false;
   let revision = 0;
@@ -136,40 +135,41 @@ export function mountApp(): void {
     }
   }
 
-  function renderPreferred(suggestion?: Suggestion): void {
-    preferred = suggestion;
-    const label = "套用最優先的建議";
-    const replacement = suggestion?.replacements[0];
-    applyPreferred.disabled = replacement === undefined;
-    const action = suggestion && replacement !== undefined
-      ? `${label}：${suggestion.original ? `「${suggestion.original}」→` : ""}「${visibleReplacement(replacement)}」`
-      : label;
-    applyPreferred.title = action;
-    applyPreferred.setAttribute("aria-label", action);
+  function rememberCandidates(applied: readonly { suggestion: Suggestion; replacement: string }[]): void {
+    const choices = new Map<string, string>();
+    for (const { suggestion, replacement } of applied) {
+      if (suggestion.replacements.length < 2) continue;
+      const reading = candidateReading(suggestion, replacement);
+      if (reading !== undefined) choices.set(reading, replacement);
+    }
+    preferences.setCandidates(choices);
   }
 
-  function applySuggestion(
-    { id, start, end, original, replacements }: Suggestion, replacement = selections.get(id) ?? replacements[0],
-  ): void {
+  function applySuggestion(suggestion: Suggestion, replacement = selections.get(suggestion.id) ?? suggestion.replacements[0]): void {
+    const { id, start, end, original, category } = suggestion;
     if (pending || composing || replacement === undefined) return;
     try {
       const selection = state.apply([{ start, end, original, replacement }], readSelection());
       if (!selection) return;
       typing = undefined;
       updateEditor(selection);
+      rememberCandidates([{ suggestion, replacement }]);
       notify("已套用 1 項修正。");
+      if (category === "gemini") {
+        const shift = replacement.length - (end - start);
+        suggestions = suggestions.filter(item => item.id !== id).map(item =>
+          item.start < end ? item : { ...item, start: item.start + shift, end: item.end + shift });
+        if (suggestions.length) {
+          renderEditorControls();
+          renderSuggestions();
+          return;
+        }
+      }
       refresh(0);
     } catch (error) {
       notify(error instanceof RangeError ? "修正後會超過字元上限。" : "文字已更新，正在重新檢查。");
       refresh(0);
     }
-  }
-
-  function toggleCandidate(suggestion: Suggestion, word: string): void {
-    const reading = candidateReading(suggestion, word);
-    if (!reading || pending || composing) return;
-    selections.delete(suggestion.id);
-    preferences.setCandidate(reading, saved.candidates.get(reading) === word ? undefined : word);
   }
 
   function suggestionCard(suggestion: Suggestion): HTMLElement {
@@ -184,7 +184,8 @@ export function mountApp(): void {
     original.setAttribute("aria-label", `定位「${visibleText(suggestion.original)}」`);
     original.addEventListener("click", () => highlights.reveal(suggestion));
     let replacement = selections.get(suggestion.id) ?? suggestion.replacements[0] ?? "";
-    const proposed = element("span", "suggestion-replacement", visibleText(replacement));
+    const proposed = element("span", "suggestion-replacement", suggestion.category === "gemini"
+      ? visibleReplacement(replacement) : visibleText(replacement));
     const edit = element("div", "suggestion-edit");
     edit.append(original, proposed);
     const contextStart = Math.max(0, suggestion.start - 16);
@@ -192,18 +193,6 @@ export function mountApp(): void {
     const context = `${contextStart > 0 ? "…" : ""}${state.text.slice(contextStart, contextEnd)}${contextEnd < state.text.length ? "…" : ""}`;
     card.append(top, edit, element("p", "suggestion-context", context),
       element("p", "suggestion-message", suggestion.message));
-    const pin = element("button", "quiet-button");
-    pin.type = "button";
-    pin.dataset.candidatePin = suggestion.id;
-    const updatePin = () => {
-      const reading = candidateReading(suggestion, replacement);
-      const pinned = reading !== undefined && saved.candidates.get(reading) === replacement;
-      pin.hidden = reading === undefined || suggestion.replacements.length < 2;
-      pin.textContent = pinned ? "取消置頂" : "置頂所選候選";
-      pin.setAttribute("aria-label", pinned ? `取消置頂「${replacement}」` : `將「${replacement}」置頂`);
-    };
-    pin.addEventListener("click", () => toggleCandidate(suggestion, replacement));
-    updatePin();
     if (suggestion.replacements.length > 1) {
       const candidates = element("div", "candidate-options");
       candidates.setAttribute("role", "group");
@@ -219,7 +208,6 @@ export function mountApp(): void {
             item.setAttribute("aria-pressed", String(item === button));
           }
           proposed.textContent = visibleText(candidate);
-          updatePin();
         });
         candidates.append(button);
       }
@@ -235,9 +223,10 @@ export function mountApp(): void {
     });
     const accept = element("button", "suggestion-apply", "套用");
     accept.type = "button";
-    accept.setAttribute("aria-label", `套用「${suggestion.original || "中英間距"}」的修正`);
+    accept.setAttribute("aria-label", suggestion.original ? `套用「${suggestion.original}」的修正`
+      : `套用「${visibleReplacement(replacement)}」的建議`);
     accept.addEventListener("click", () => applySuggestion(suggestion));
-    actions.append(pin, ignore, accept);
+    actions.append(ignore, accept);
     card.append(actions);
     return card;
   }
@@ -248,43 +237,38 @@ export function mountApp(): void {
 
   function renderSuggestions(): void {
     const busy = pending || composing;
+    const available = state.visible(suggestions);
+    applyAll.disabled = busy || !available.length;
     grid.setAttribute("aria-busy", String(busy));
     grid.inert = busy;
     if (busy) {
       highlights.render(state.text, []);
-      renderPreferred();
       status.textContent = composing ? "輸入法組字中" : "檢查中…";
       return;
     }
-    const visible = visibleSuggestions();
+    const visible = visibleSuggestions().slice(0, MAX_SUGGESTIONS);
     count.textContent = String(visible.length);
-    renderPreferred(preferredSuggestion(visible));
-    highlights.render(state.text, visible, saved.candidates);
+    highlights.render(state.text, visible);
     details.hidden = !visible.length;
     renderDetails(visible);
     status.textContent = !state.text.trim() ? "等待輸入"
-      : limited ? "建議過多，顯示前 80 項"
+      : limited || available.length > MAX_SUGGESTIONS ? "建議過多，顯示前 80 項"
         : visible.length ? "點文字下方的建議即可替換" : "目前沒有建議";
   }
 
   function renderDetails(visible: Suggestion[]): void {
-    const active = document.activeElement;
-    const pinId = active instanceof HTMLButtonElement ? active.dataset.candidatePin : undefined;
     grid.replaceChildren(...(details.open ? visible.map(suggestionCard) : []));
-    if (pinId) {
-      [...grid.querySelectorAll<HTMLButtonElement>("[data-candidate-pin]")]
-        .find((button) => button.dataset.candidatePin === pinId && !button.hidden)?.focus({ preventScroll: true });
-    }
   }
 
   details.addEventListener("toggle", () => {
-    if (!pending && !composing) renderDetails(visibleSuggestions());
+    if (!pending && !composing) renderDetails(visibleSuggestions().slice(0, MAX_SUGGESTIONS));
   });
 
   function refresh(delay = 240): void {
     clearTimeout(analysisTimer);
     const current = ++revision;
     suggestions = [];
+    reviewingGemini = false;
     selections.clear();
     limited = false;
     pending = Boolean(state.text.trim()) && !composing;
@@ -364,7 +348,6 @@ export function mountApp(): void {
   function setMode(mode: Mode): void {
     if (options.mode !== mode) state.resetIgnored();
     options.mode = mode;
-    spacing.disabled = mode === "zhuyin";
     for (const button of document.querySelectorAll<HTMLButtonElement>("[data-mode]")) {
       button.setAttribute("aria-pressed", String(button.dataset.mode === mode));
     }
@@ -375,11 +358,7 @@ export function mountApp(): void {
     saved = value;
     const mode = reset || value.settings.mode !== previous.settings.mode
       ? value.settings.mode ?? "auto" : options.mode;
-    const useSpacing = reset || value.settings.spacing !== previous.settings.spacing
-      ? value.settings.spacing ?? false : options.spacing;
-    const analysisChanged = mode !== options.mode || useSpacing !== options.spacing;
-    spacing.checked = useSpacing;
-    options.spacing = useSpacing;
+    const analysisChanged = mode !== options.mode;
     if (mode !== options.mode) setMode(mode);
     if (analysisChanged) {
       state.resetIgnored();
@@ -445,12 +424,6 @@ export function mountApp(): void {
     if (source.value === state.text) refresh();
     else inputChanged("", before);
   });
-  spacing.addEventListener("change", () => {
-    options.spacing = spacing.checked;
-    preferences.saveSettings({ spacing: spacing.checked });
-    state.resetIgnored();
-    refresh(0);
-  });
   for (const button of document.querySelectorAll<HTMLButtonElement>("[data-mode]")) {
     button.addEventListener("click", () => {
       const mode = button.dataset.mode;
@@ -478,8 +451,26 @@ export function mountApp(): void {
     state.resetIgnored();
     refresh(0);
   });
-  applyPreferred.addEventListener("click", () => {
-    if (preferred) applySuggestion(preferred, preferred.replacements[0]);
+  applyAll.addEventListener("click", () => {
+    if (pending || composing) return;
+    const applied = visibleSuggestions().flatMap((suggestion) => {
+      const replacement = suggestion.replacements[0];
+      return replacement === undefined ? [] : [{ suggestion, replacement }];
+    });
+    const edits = applied.map(({ suggestion: { start, end, original }, replacement }) =>
+      ({ start, end, original, replacement }));
+    try {
+      const selection = state.apply(edits, readSelection());
+      if (!selection) return;
+      typing = undefined;
+      updateEditor(selection);
+      rememberCandidates(applied);
+      notify(`已套用 ${edits.length} 項修正。`);
+      refresh(0);
+    } catch (error) {
+      notify(error instanceof RangeError ? "修正後會超過字元上限。" : "文字已更新，正在重新檢查。");
+      if (!(error instanceof RangeError)) refresh(0);
+    }
   });
   copy.addEventListener("click", () => {
     if (!state.text || composing) return;
@@ -494,11 +485,30 @@ export function mountApp(): void {
       }
     })();
   });
-  const gemini = mountGemini(() => composing ? "" : state.text, (text) => {
-    typing = undefined;
-    state.edit(text, readSelection());
-    updateEditor({ start: text.length, end: text.length });
-    refresh(0);
+  const gemini = mountGemini({
+    readDraft: () => composing ? "" : state.text,
+    async prepareDraft(text) {
+      const { suggestions: rules } = await analyzer.analyze(text, {
+        ...options, mode: options.mode === "zhuyin" ? "zhuyin" : "auto",
+      });
+      return { text: restoreZhuyinKeys(text, rules), rules };
+    },
+    showSuggestions(original, corrected, rules) {
+      const next = geminiSuggestions(original, corrected, rules);
+      if (!next.length) {
+        if (reviewingGemini) refresh(0);
+        return 0;
+      }
+      clearTimeout(analysisTimer);
+      revision++;
+      selections.clear();
+      state.resetIgnored();
+      reviewingGemini = true;
+      suggestions = next;
+      pending = limited = false;
+      renderSuggestions();
+      return next.length;
+    },
   });
   const preferences = mountPreferences(
     required("#personal-preferences"), required<HTMLButtonElement>("#account-action"), updatePreferences, notify, gemini.setAccount,
