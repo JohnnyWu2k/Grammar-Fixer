@@ -1,4 +1,4 @@
-import { homophoneSuggestions } from "./homophone";
+import { contextSuggestions } from "./context-model";
 import { findChineseCorrections } from "./chinese";
 import { findEnglishGrammar } from "./english-grammar";
 import { recoverKeyboard } from "./keyboard-recovery";
@@ -43,12 +43,6 @@ export function analyze(
   if (options.mode !== "english") {
     drafts.push(...recoverKeyboard(text, options.mode, protectedText));
     for (const correction of findChineseCorrections(text, protectedText)) add(correction);
-    if (options.homophoneModel) {
-      for (const draft of homophoneSuggestions(text)) {
-        if (drafts.length >= 500) break;
-        if (!drafts.some(existing => overlaps(existing, draft))) add(draft);
-      }
-    }
   }
   if (options.mode !== "zhuyin") {
     const keyboardEdits = drafts.filter((draft) => draft.category === "zhuyin");
@@ -121,12 +115,20 @@ export function analyze(
     if (!resolved.some((item) => overlaps(item, draft)
       || (item.start === draft.start && item.end === draft.end))) resolved.push(draft);
   }
+  let modelLimited = false;
+  if (options.homophoneModel && options.mode !== "english" && resolved.length < MAX_SUGGESTIONS) {
+    for (const draft of contextSuggestions(text)) {
+      if (isProtected(draft, protectedText) || resolved.some(existing => overlaps(existing, draft))) continue;
+      if (resolved.length >= MAX_SUGGESTIONS) { modelLimited = true; break; }
+      resolved.push(draft);
+    }
+  }
   resolved.sort((a, b) => a.start - b.start || a.end - b.end);
   return {
     suggestions: resolved.slice(0, MAX_SUGGESTIONS).map((draft) => ({
       ...draft, original: text.slice(draft.start, draft.end),
       id: `${draft.category}:${draft.start}:${draft.end}`,
     })),
-    limited: resolved.length > MAX_SUGGESTIONS || drafts.length >= 500,
+    limited: modelLimited || resolved.length > MAX_SUGGESTIONS || drafts.length >= 500,
   };
 }
