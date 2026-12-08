@@ -448,6 +448,11 @@ export function mountApp(): void {
     refresh(0);
   });
   undo.addEventListener("click", () => restore("undo"));
+  const modelControl = required<HTMLInputElement>("#homophone-model");
+  modelControl.addEventListener("change", () => {
+    options.homophoneModel = modelControl.checked;
+    refresh(0);
+  });
   recheck.addEventListener("click", () => {
     if (localAnalysisPaused) return;
     state.resetIgnored();

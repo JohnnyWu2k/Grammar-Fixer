@@ -1,3 +1,4 @@
+import { homophoneSuggestions } from "./homophone";
 import { findChineseCorrections } from "./chinese";
 import { findEnglishGrammar } from "./english-grammar";
 import { recoverKeyboard } from "./keyboard-recovery";
@@ -42,6 +43,12 @@ export function analyze(
   if (options.mode !== "english") {
     drafts.push(...recoverKeyboard(text, options.mode, protectedText));
     for (const correction of findChineseCorrections(text, protectedText)) add(correction);
+    if (options.homophoneModel) {
+      for (const draft of homophoneSuggestions(text)) {
+        if (drafts.length >= 500) break;
+        if (!drafts.some(existing => overlaps(existing, draft))) add(draft);
+      }
+    }
   }
   if (options.mode !== "zhuyin") {
     const keyboardEdits = drafts.filter((draft) => draft.category === "zhuyin");

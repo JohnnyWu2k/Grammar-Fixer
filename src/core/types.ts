@@ -7,6 +7,7 @@ export type Category = "spelling" | "grammar" | "chinese" | "zhuyin" | "spacing"
 export interface AnalysisOptions {
   mode: Mode;
   spacing: boolean;
+  homophoneModel?: boolean;
 }
 
 export interface TextRange {

@@ -1,5 +1,7 @@
 // Ambiguous phrasing stays review-only. No global single-character replacement.
 export const CHINESE_TYPOS: ReadonlyArray<readonly [string, string]> = [
+  ["失物招領啟示", "失物招領啟事"],
+  ["職缺徵才啟示", "職缺徵才啟事"],
   ["因該", "應該"],
   ["應孩", "應該"],
   ["既使", "即使"],
