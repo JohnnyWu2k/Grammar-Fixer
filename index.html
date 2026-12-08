@@ -36,6 +36,7 @@
               <button class="button secondary" id="hero-demo" data-example="random" type="button">試試範例 <span aria-hidden="true">↻</span></button>
             </div>
           </div>
+            <select id="sunset-palette" aria-label="風景配色"><option value="amber">琥珀夕照</option><option value="lilac">紫藤暮色</option><option value="teal">青山薄暮</option></select>
         </section>
 
         <section class="workspace-section page-width" id="workspace" aria-labelledby="workspace-title">
@@ -46,10 +47,10 @@
                 <button type="button" data-format="bold" aria-label="粗體" aria-pressed="false"><b>B</b></button>
                 <button type="button" data-format="italic" aria-label="斜體" aria-pressed="false"><i>I</i></button>
                 <button type="button" data-format="underline" aria-label="底線" aria-pressed="false"><u>U</u></button>
-                <select aria-label="字級"><option value="1">極小</option><option value="2">小</option><option value="3" selected>標準</option><option value="4">大</option><option value="5">特大</option><option value="6">標題</option><option value="7">大標題</option></select>
+                <select class="editor-font-size" aria-label="字級" title="調整所選文字的字級，未選取時調整全文"><option value="1">極小</option><option value="2">小</option><option value="3" selected>標準</option><option value="4">大</option><option value="5">特大</option><option value="6">標題</option><option value="7">大標題</option></select>
               </div>
               <div class="gemini-button-group" id="gemini-button-group" role="group" aria-label="Gemini">
-                <button type="button" class="gemini-trigger" id="gemini-run" aria-label="Gemini 文字修復" title="送出全文給 Gemini 修復" aria-describedby="gemini-send-note" disabled>
+                <button type="button" class="gemini-trigger" id="gemini-run" aria-label="Gemini 文字修復" title="點一下修復文字，長按或按右鍵開啟自訂指令" aria-describedby="gemini-send-note" aria-controls="gemini-commands" aria-expanded="false" aria-disabled="true">
                   <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
                     <defs><linearGradient id="gemini-icon-gradient" x1="0" y1="1" x2="1" y2="0">
                       <stop stop-color="#3278f7"/><stop offset="1" stop-color="#a45ee5"/>
@@ -61,7 +62,7 @@
                   <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
                 </button>
               </div>
-              <span id="gemini-send-note" hidden>啟動修復會把全文送到 Gemini，使用你的 API 配額。</span>
+              <span id="gemini-send-note" hidden>執行 Gemini 會送出全文並使用你的 API 配額。長按、按右鍵或按 Shift+F10 可開啟自訂指令。</span>
               <div class="gemini-settings" id="gemini-settings" hidden>
                 <label>Gemini API 金鑰<input id="gemini-key" type="password" maxlength="256" autocomplete="off" spellcheck="false" /></label>
                 <a class="gemini-key-link" id="gemini-key-link" href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">到 Google AI Studio 取得 API 金鑰 <span aria-hidden="true">↗</span></a>
@@ -78,10 +79,26 @@
                     <button type="button" class="quiet-button" id="gemini-delete" disabled>刪除已存金鑰</button>
                   </div>
                 </details>
+                <button type="button" class="quiet-button gemini-commands-link" id="gemini-open-commands" aria-controls="gemini-commands">自訂指令</button>
+              </div>
+              <div class="gemini-settings gemini-commands" id="gemini-commands" role="region" aria-labelledby="gemini-commands-title" hidden>
+                <h3 id="gemini-commands-title">Gemini 自訂指令</h3>
+                <p class="gemini-command-status" id="gemini-command-storage" role="status"></p>
+                <div class="gemini-command-list" id="gemini-command-list"></div>
+                <button type="button" class="quiet-button" id="gemini-command-import" hidden>匯入本機指令到空欄位</button>
+                <form id="gemini-command-form" hidden>
+                  <label><span id="gemini-command-label">系統指令</span><textarea id="gemini-command-text" rows="4" maxlength="4000" required placeholder="例如：把全文改成自然、簡潔的繁體中文。"></textarea></label>
+                  <div class="gemini-actions">
+                    <button type="button" class="quiet-button" id="gemini-command-delete" hidden>刪除</button>
+                    <button type="button" class="quiet-button" id="gemini-command-cancel">取消</button>
+                    <button type="submit" class="button primary">儲存</button>
+                  </div>
+                  <p class="gemini-command-status" id="gemini-command-status" role="status"></p>
+                </form>
               </div>
             </div>
             <div class="editor-heading">
-              <label for="source">編輯文字</label>
+              <div class="editor-label"><label for="source">編輯文字</label><span id="character-count" aria-label="目前字元數">0 / 20,000</span></div>
               <div class="editor-actions">
                 <button type="button" class="quiet-button" id="clear" disabled>清空</button>
                 <button type="button" class="quiet-button" id="undo" aria-label="復原上一步" disabled><span aria-hidden="true">↶ </span>復原</button>
@@ -93,11 +110,6 @@
               <div id="editor-highlights" class="editor-highlights" aria-hidden="true"><div class="editor-text"></div></div>
               <rich-editor id="source" class="editor-text" contenteditable="true" role="textbox" aria-label="編輯文字" aria-multiline="true" spellcheck="false"></rich-editor>
               <div class="editor-annotations"><div id="inline-fixes" role="group" aria-label="編輯框內的校正建議"></div></div>
-            </div>
-            <div class="editor-footer sunset-footer">
-              <canvas class="sunset-scene" aria-hidden="true"></canvas>
-              <select id="sunset-palette" aria-label="風景配色"><option value="amber">琥珀夕照</option><option value="lilac">紫藤暮色</option><option value="teal">青山薄暮</option></select>
-              <span id="character-count" aria-label="目前字元數">0 / 20,000</span>
             </div>
           </div>
           <p class="gemini-status" id="gemini-status" role="status"></p>
@@ -131,7 +143,7 @@
           <div class="feature-grid">
             <article><span class="feature-icon" aria-hidden="true">Aa</span><h3>就在同一個方框編輯</h3><p>點原字下方可看候選或直接替換。右上角「套用」會一次套用每項建議的第一順位候選。</p></article>
             <article><span class="feature-icon keyboard-icon" aria-hidden="true">ㄅ</span><h3>切錯輸入法，也接得住</h3><p>用超過八萬筆讀音和前後文還原注音，也能辨識直接輸入的注音符號。</p></article>
-            <article><span class="feature-icon" aria-hidden="true">⌁</span><h3>你的文字，只屬於你</h3><p>即時校正在瀏覽器執行。只有點 Gemini 圖示啟動修復時，才會將編輯器全文傳給 Google Gemini。</p></article>
+            <article><span class="feature-icon" aria-hidden="true">⌁</span><h3>你的文字，只屬於你</h3><p>即時校正在瀏覽器執行。只有執行 Gemini 文字修復或自訂指令時，才會將編輯器全文傳給 Google Gemini。</p></article>
           </div>
           <p class="scope-note">本機建議依據規則與詞頻產生。建議需確認後才會套用。<br /><a href="/mcbopomofo-license.txt">小麥注音詞庫授權</a> · <a href="/english-dictionary-license.txt">英文詞庫授權</a></p>
           <div class="about-links">

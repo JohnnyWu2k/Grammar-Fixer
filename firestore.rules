@@ -30,6 +30,16 @@ service cloud.firestore {
           && request.resource.data.word is string
           && request.resource.data.word.matches('^\\p{Han}{1,8}$');
       }
+
+      match /geminiCommands/{slot} {
+        allow get, list: if owns(userId);
+        allow delete: if owns(userId) && slot in ['1', '2', '3'];
+        allow create, update: if owns(userId) && slot in ['1', '2', '3']
+          && request.resource.data.keys().hasOnly(['instruction'])
+          && request.resource.data.instruction is string
+          && request.resource.data.instruction.size() > 0
+          && request.resource.data.instruction.size() <= 4000;
+      }
     }
 
     function validCorrection(data) {

@@ -54,22 +54,36 @@ customElements.define("rich-editor", RichEditor);
 export function mountFormatting(editor: RichEditor, changed: () => void) {
   const bar = document.querySelector<HTMLElement>("#format-tools")!;
   const size = bar.querySelector("select")!;
-  let saved: Range | undefined;
-  document.addEventListener("selectionchange", () => {
+  const fontSizes = ["10px", "13px", "16px", "18px", "24px", "32px", "40px"];
+  let typingSize = "3";
+  let saved: { start: number; end: number } | undefined;
+
+  function rememberSelection() {
     const sel = getSelection();
     if (!sel?.rangeCount || !editor.contains(sel.anchorNode) || !editor.contains(sel.focusNode)) return;
-    saved = sel.getRangeAt(0).cloneRange();
+    saved = { start: editor.selectionStart, end: editor.selectionEnd };
+  }
+  document.addEventListener("selectionchange", () => {
+    if (document.activeElement !== editor) return;
+    rememberSelection();
     for (const button of bar.querySelectorAll<HTMLButtonElement>("[data-format]"))
       button.setAttribute("aria-pressed", String(document.queryCommandState(button.dataset.format!)));
-    size.value = document.queryCommandValue("fontSize") || "3";
+    const anchor = getSelection()?.anchorNode;
+    const element = anchor instanceof Element ? anchor : anchor?.parentElement;
+    size.value = element?.closest("font[size]")?.getAttribute("size") ?? typingSize;
   });
-  function format(command: string, value?: string) {
-    editor.focus();
-    if (saved && editor.contains(saved.commonAncestorContainer)) {
-      getSelection()?.removeAllRanges();
-      getSelection()?.addRange(saved);
-    }
-    document.execCommand(command, false, value);
+  bar.addEventListener("pointerdown", rememberSelection);
+
+  function focusEditor() {
+    const selection = saved ?? { start: editor.value.length, end: editor.value.length };
+    editor.focus({ preventScroll: true });
+    editor.setSelectionRange(selection.start, selection.end);
+    return selection;
+  }
+
+  function format(command: string) {
+    focusEditor();
+    document.execCommand(command);
     changed();
   }
   for (const button of bar.querySelectorAll<HTMLButtonElement>("[data-format]")) {
@@ -81,7 +95,29 @@ export function mountFormatting(editor: RichEditor, changed: () => void) {
     const command = ({ b: "bold", i: "italic", u: "underline" } as Record<string, string>)[event.key.toLowerCase()];
     if (command) { event.preventDefault(); document.execCommand(command); changed(); }
   });
-  size.onchange = () => format("fontSize", size.value);
+  size.addEventListener("change", () => {
+    const selectedSize = size.value;
+    const length = editor.value.length;
+    const { start, end } = focusEditor();
+    if (!length) {
+      typingSize = selectedSize;
+      editor.style.fontSize = fontSizes[Number(selectedSize) - 1] ?? "";
+      return;
+    }
+    const range = editor.range(start, end);
+    if (range.collapsed) range.selectNodeContents(editor);
+    const contents = range.extractContents();
+    for (const font of contents.querySelectorAll("font[size]")) {
+      font.removeAttribute("size");
+      if (!font.hasAttributes()) font.replaceWith(...font.childNodes);
+    }
+    const font = document.createElement("font");
+    font.setAttribute("size", selectedSize);
+    font.append(contents);
+    range.insertNode(font);
+    editor.setSelectionRange(start, end);
+    changed();
+  });
   function insert(text: string) {
     const start = editor.selectionStart;
     const range = editor.range(start, editor.selectionEnd);

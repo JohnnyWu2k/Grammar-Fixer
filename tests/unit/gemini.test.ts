@@ -27,6 +27,28 @@ test("repair sends the key in a header, excludes thoughts and rejects truncated 
   }
 });
 
+test("a custom command is sent as the system instruction for that request only", async () => {
+  const original = globalThis.fetch;
+  const instruction = "Translate the draft to French.";
+  const prompts: string[] = [];
+  try {
+    globalThis.fetch = (async (_url, options) => {
+      const request = JSON.parse(String(options?.body));
+      prompts.push(request.systemInstruction.parts[0].text);
+      expect(request.contents).toEqual([{ role: "user", parts: [{ text: "Hello!" }] }]);
+      return Response.json({ candidates: [{ finishReason: "STOP", content: { parts: [{ text: "Bonjour !" }] } }] });
+    }) as typeof fetch;
+    const signal = new AbortController().signal;
+    expect(await repairText("Hello!", MODELS[0], "dummy-key", signal, [], instruction)).toBe("Bonjour !");
+    await repairText("Hello!", MODELS[0], "dummy-key", signal);
+    expect(prompts[0]).toStartWith(instruction);
+    expect(prompts[1]).toStartWith("Proofread the user's text.");
+    expect(prompts[1]).not.toContain(instruction);
+  } finally {
+    globalThis.fetch = original;
+  }
+});
+
 test("Drive saves, updates, retrieves and deletes the key in appDataFolder", async () => {
   const original = globalThis.fetch;
   let record: string | undefined;

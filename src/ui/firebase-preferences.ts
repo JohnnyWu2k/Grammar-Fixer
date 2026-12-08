@@ -1,7 +1,7 @@
 import type { FirebaseApp } from "firebase/app";
 import {
   collection, connectFirestoreEmulator, deleteDoc, doc, getFirestore, limit, onSnapshot, orderBy,
-  query, serverTimestamp, setDoc, writeBatch,
+  query, runTransaction, serverTimestamp, setDoc, writeBatch,
   type SnapshotMetadata,
 } from "firebase/firestore";
 import type { AnalysisOptions } from "../core/types";
@@ -24,6 +24,9 @@ export interface CloudPreferences {
   setCorrectionMemory: (enabled: boolean) => Promise<void>;
   saveCorrections: (records: readonly Correction[]) => Promise<void>;
   deleteCorrection: (id: string) => Promise<void>;
+  watchGeminiCommands: (updated: (commands: string[]) => void, failed: () => void) => () => void;
+  saveGeminiCommand: (index: number, instruction: string) => Promise<void>;
+  importGeminiCommands: (commands: readonly string[]) => Promise<void>;
 }
 
 export function createPreferencesStore(app: FirebaseApp, emulated: boolean): (uid: string) => CloudPreferences {
@@ -33,6 +36,8 @@ export function createPreferencesStore(app: FirebaseApp, emulated: boolean): (ui
     const settingsDoc = doc(database, "users", uid);
     const candidatesCollection = collection(settingsDoc, "candidatePreferences");
     const corrections = collection(settingsDoc, "corrections");
+    const commandCollection = collection(settingsDoc, "geminiCommands");
+    const commandSlots = ["1", "2", "3"].map((id) => doc(commandCollection, id));
     return {
       watch(updated, failed) {
         let preferences = EMPTY_PREFERENCES;
@@ -112,6 +117,29 @@ export function createPreferencesStore(app: FirebaseApp, emulated: boolean): (ui
         return Promise.all(chunks).then(() => undefined);
       },
       deleteCorrection: (id) => deleteDoc(doc(corrections, id)),
+      watchGeminiCommands(updated, failed) {
+        return onSnapshot(commandCollection, { includeMetadataChanges: true }, (snapshot) => {
+          if (snapshot.metadata.fromCache || snapshot.metadata.hasPendingWrites) return;
+          const instructions = new Map(snapshot.docs.map((entry) => [entry.id, entry.data().instruction]));
+          updated(commandSlots.map(({ id }) => {
+            const instruction = instructions.get(id);
+            return typeof instruction === "string" ? instruction : "";
+          }));
+        }, failed);
+      },
+      saveGeminiCommand(index, instruction) {
+        const slot = commandSlots[index]!;
+        return instruction ? setDoc(slot, { instruction }) : deleteDoc(slot);
+      },
+      importGeminiCommands(instructions) {
+        return runTransaction(database, async (transaction) => {
+          const current = await Promise.all(commandSlots.map((slot) => transaction.get(slot)));
+          for (const [index, slot] of current.entries()) {
+            const instruction = instructions[index];
+            if (!slot.exists() && instruction) transaction.set(slot.ref, { instruction });
+          }
+        });
+      },
     };
   };
 }

@@ -96,6 +96,21 @@ export async function connectAccount(onSession: (session?: AccountSession) => vo
       setCorrectionMemory: (enabled) => preferences.then((store) => store.setCorrectionMemory(enabled)),
       saveCorrections: (records) => preferences.then((store) => store.saveCorrections(records)),
       deleteCorrection: (id) => preferences.then((store) => store.deleteCorrection(id)),
+      watchGeminiCommands(updated, failed) {
+        let active = true;
+        let stop: (() => void) | undefined;
+        void preferences.then((store) => {
+          if (active) stop = store.watchGeminiCommands(updated, failed);
+        }).catch(() => {
+          if (active) failed();
+        });
+        return () => {
+          active = false;
+          stop?.();
+        };
+      },
+      saveGeminiCommand: (index, instruction) => preferences.then((store) => store.saveGeminiCommand(index, instruction)),
+      importGeminiCommands: (commands) => preferences.then((store) => store.importGeminiCommands(commands)),
     });
   });
   return {

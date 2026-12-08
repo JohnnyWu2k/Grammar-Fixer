@@ -4,6 +4,7 @@ import { GeminiUserError } from "./gemini-error";
 import { DriveKeyMissing, driveVault } from "./drive-vault";
 import type { AccountSession } from "./firebase-account";
 import { repairText } from "./gemini";
+import { mountGeminiCommands } from "./gemini-commands";
 
 interface GeminiEditor {
   readDraft: () => string;
@@ -36,10 +37,13 @@ export function mountGemini({ readDraft, prepareDraft, showSuggestions }: Gemini
   let reviewedDraft: string | undefined;
 
   function setSettingsOpen(open: boolean) {
+    if (open) commands.close();
     settings.hidden = !open;
     settingsButton.setAttribute("aria-expanded", String(open));
   }
 
+  const commands = mountGeminiCommands(run, () => setSettingsOpen(false), (instruction) => void submit(instruction));
+  field("open-commands").addEventListener("click", commands.open);
   settingsButton.addEventListener("click", () => setSettingsOpen(settings.hasAttribute("hidden")));
   function closeWithEscape(event: KeyboardEvent) {
     if (event.key !== "Escape") return;
@@ -55,7 +59,9 @@ export function mountGemini({ readDraft, prepareDraft, showSuggestions }: Gemini
 
   function render() {
     const busy = !!sending || !!storing;
-    run.disabled = busy || !readDraft().trim();
+    const canRun = !busy && !!readDraft().trim();
+    run.setAttribute("aria-disabled", String(!canRun));
+    commands.setCanRun(canRun);
     save.disabled = !account || busy || !key.value.trim();
     load.disabled = !account || busy;
     remove.disabled = !account || busy;
@@ -81,8 +87,9 @@ export function mountGemini({ readDraft, prepareDraft, showSuggestions }: Gemini
     render();
   }
 
-  run.addEventListener("click", async () => {
-    if (run.disabled) return;
+  async function submit(instruction?: string) {
+    if (run.getAttribute("aria-disabled") === "true") return;
+    commands.close();
     const session = account;
     const draft = readDraft();
     let secret = key.value.trim();
@@ -110,9 +117,9 @@ export function mountGemini({ readDraft, prepareDraft, showSuggestions }: Gemini
       status.textContent = "正在檢查注音鍵碼…";
       const prepared = await prepareDraft(draft);
       controller.signal.throwIfAborted();
-      status.textContent = "Gemini 修復中…";
+      status.textContent = instruction ? "Gemini 正在執行自訂指令…" : "Gemini 修復中…";
       const output = await repairText(prepared.text, selectedModel, secret,
-        AbortSignal.any([controller.signal, AbortSignal.timeout(90000)]), prepared.preferences);
+        AbortSignal.any([controller.signal, AbortSignal.timeout(90000)]), prepared.preferences, instruction);
       if (sending !== controller || readDraft() !== draft) return;
       const count = showSuggestions(draft, output, prepared.rules);
       reviewedDraft = draft;
@@ -132,7 +139,9 @@ export function mountGemini({ readDraft, prepareDraft, showSuggestions }: Gemini
       }
       render();
     }
-  });
+  }
+
+  run.addEventListener("click", () => void submit());
 
   function message(error: unknown, fallback: string) {
     return error instanceof GeminiUserError ? error.message : fallback;
@@ -202,6 +211,7 @@ export function mountGemini({ readDraft, prepareDraft, showSuggestions }: Gemini
     setAccount(session?: AccountSession) {
       if (account === session) return;
       account = session;
+      commands.setAccount(session);
       clearSecrets();
       keyLink.href = keyPage;
       if (session?.email) {

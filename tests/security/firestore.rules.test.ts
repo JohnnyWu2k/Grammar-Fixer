@@ -163,3 +163,24 @@ describe("private preferences", () => {
     await assertFails(setDoc(doc(candidates, reading), { word: "權力", text: "draft" }));
   });
 });
+
+test("Gemini commands have three private slots per account", async () => {
+  const owner = environment!.authenticatedContext("command-owner").firestore();
+  const slots = collection(owner, "users/command-owner/geminiCommands");
+  const command = { instruction: "請將全文改寫成條列。\n保留專有名詞。" };
+  for (const slot of ["1", "2", "3"]) await assertSucceeds(setDoc(doc(slots, slot), command));
+  await assertFails(setDoc(doc(slots, "4"), command));
+  await assertFails(setDoc(doc(slots, "1"), { instruction: "" }));
+  await assertFails(setDoc(doc(slots, "1"), { instruction: "a".repeat(4001) }));
+  await assertFails(setDoc(doc(slots, "1"), { ...command, draft: "private draft" }));
+  await assertSucceeds(setDoc(doc(slots, "2"), { instruction: "翻成英文。" }));
+  for (const context of [environment!.unauthenticatedContext(), environment!.authenticatedContext("other-user")]) {
+    const other = collection(context.firestore(), slots.path);
+    await assertFails(getDocs(other));
+    await assertFails(getDoc(doc(other, "1")));
+    await assertFails(setDoc(doc(other, "1"), command));
+    await assertFails(deleteDoc(doc(other, "1")));
+  }
+  await assertSucceeds(deleteDoc(doc(slots, "1")));
+  expect((await assertSucceeds(getDocs(slots))).docs.map((slot) => slot.id)).toEqual(["2", "3"]);
+});
