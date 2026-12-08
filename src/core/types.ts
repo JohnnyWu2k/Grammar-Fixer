@@ -2,7 +2,7 @@ export const MAX_TEXT_LENGTH = 20_000;
 export const MAX_SUGGESTIONS = 80;
 
 export type Mode = "auto" | "english" | "zhuyin";
-export type Category = "spelling" | "grammar" | "chinese" | "zhuyin" | "spacing" | "gemini";
+export type Category = "spelling" | "grammar" | "chinese" | "zhuyin" | "spacing" | "gemini" | "memory";
 
 export interface AnalysisOptions {
   mode: Mode;
@@ -18,6 +18,7 @@ export interface Suggestion extends TextRange {
   id: string;
   original: string;
   replacements: string[];
+  reviewOnly?: boolean;
   candidateReadings?: Record<string, string>;
   category: Category;
   confidence: "high" | "medium";

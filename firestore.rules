@@ -9,10 +9,18 @@ service cloud.firestore {
     match /users/{userId} {
       allow get: if owns(userId);
       allow create, update: if owns(userId)
-        && request.resource.data.keys().hasOnly(['mode', 'spacing'])
-        && request.resource.data.keys().hasAny(['mode', 'spacing'])
+        && request.resource.data.keys().hasOnly(['mode', 'spacing', 'rememberCorrections'])
+        && request.resource.data.keys().hasAny(['mode', 'spacing', 'rememberCorrections'])
         && (!('mode' in request.resource.data) || request.resource.data.mode in ['auto', 'english', 'zhuyin'])
-        && (!('spacing' in request.resource.data) || request.resource.data.spacing is bool);
+        && (!('spacing' in request.resource.data) || request.resource.data.spacing is bool)
+        && (!('rememberCorrections' in request.resource.data) || request.resource.data.rememberCorrections is bool);
+
+      match /corrections/{record} {
+        allow get, list, delete: if owns(userId);
+        allow create: if owns(userId)
+          && get(/databases/$(database)/documents/users/$(userId)).data.rememberCorrections == true
+          && validCorrection(request.resource.data);
+      }
 
       match /candidatePreferences/{reading} {
         allow get, list, delete: if owns(userId);
@@ -22,6 +30,20 @@ service cloud.firestore {
           && request.resource.data.word is string
           && request.resource.data.word.matches('^\\p{Han}{1,8}$');
       }
+    }
+
+    function validCorrection(data) {
+      let fields = ['before', 'after', 'left', 'right', 'source', 'createdAt'];
+      return data.keys().hasAll(fields) && data.keys().hasOnly(fields)
+        && fragment(data.before, 24) && data.before.size() > 0
+        && fragment(data.after, 24) && data.after.size() > 0 && data.before != data.after
+        && fragment(data.left, 12) && fragment(data.right, 12)
+        && data.source in ['manual', 'rule', 'gemini', 'reverted'] && data.createdAt == request.time;
+    }
+
+    function fragment(text, maxLength) {
+      return text is string && text.size() <= maxLength
+        && text.matches("^[\\p{L}\\p{M}\\p{N}ˉˊˇˋ˙'’ ,.;/-]*$");
     }
 
     match /{document=**} {

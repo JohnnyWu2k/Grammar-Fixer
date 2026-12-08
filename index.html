@@ -135,6 +135,14 @@
               <p id="candidate-preference-empty">套用有多個候選的注音建議後，這裡會顯示記住的選擇。</p>
               <ul id="candidate-preference-list"></ul>
             </details>
+            <details id="correction-memory">
+              <summary>個人修正記憶</summary>
+              <label><input id="remember-corrections" type="checkbox" disabled /> 將修正片段存到我的帳號</label>
+              <p>記住採用的短修正與必要的鄰近文字，供日後比對相同用法。</p>
+              <label><input id="share-gemini-preferences" type="checkbox" disabled /> 本次登入使用 Gemini 時，附上最多 6 筆與草稿相關的用字選擇</label>
+              <p id="correction-memory-status" role="status"></p>
+              <ul id="correction-memory-list"></ul>
+            </details>
           </section>
           <div class="suggestions-section">
             <div class="suggestions-heading"><div><h3>校正建議 <span id="suggestion-count">0</span></h3><p id="analysis-status" role="status">等待輸入</p></div><div class="review-actions"><span class="confidence-legend" data-confidence="high">高信心</span><span class="confidence-legend" data-confidence="medium">待確認</span><button type="button" id="recheck" class="quiet-button" disabled>重新檢查</button></div></div>

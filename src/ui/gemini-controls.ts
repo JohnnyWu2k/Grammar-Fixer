@@ -1,3 +1,4 @@
+import type { geminiPreferences } from "../core/correction-memory";
 import type { Suggestion } from "../core/types";
 import { GeminiUserError } from "./gemini-error";
 import { DriveKeyMissing, driveVault } from "./drive-vault";
@@ -6,7 +7,7 @@ import { repairText } from "./gemini";
 
 interface GeminiEditor {
   readDraft: () => string;
-  prepareDraft: (text: string) => Promise<{ text: string; rules: Suggestion[] }>;
+  prepareDraft: (text: string) => Promise<{ text: string; rules: Suggestion[]; preferences: ReturnType<typeof geminiPreferences> }>;
   showSuggestions: (original: string, corrected: string, rules: Suggestion[]) => number;
 }
 
@@ -111,7 +112,7 @@ export function mountGemini({ readDraft, prepareDraft, showSuggestions }: Gemini
       controller.signal.throwIfAborted();
       status.textContent = "Gemini 修復中…";
       const output = await repairText(prepared.text, selectedModel, secret,
-        AbortSignal.any([controller.signal, AbortSignal.timeout(90000)]));
+        AbortSignal.any([controller.signal, AbortSignal.timeout(90000)]), prepared.preferences);
       if (sending !== controller || readDraft() !== draft) return;
       const count = showSuggestions(draft, output, prepared.rules);
       reviewedDraft = draft;

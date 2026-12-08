@@ -12,6 +12,7 @@ import {
   doc,
   getDoc,
   getDocs,
+  serverTimestamp,
   setDoc,
   updateDoc,
 } from "firebase/firestore";
@@ -84,6 +85,32 @@ describe.each(["anonymous", "authenticated"] as const)("%s client", (identity) =
       getDoc(doc(database(), "notes/existing/revisions/original")),
     );
   });
+});
+
+test("correction records require opt-in and only their owner can access them", async () => {
+  const owner = environment!.authenticatedContext("memory-owner").firestore();
+  const settings = doc(owner, "users/memory-owner");
+  const records = collection(settings, "corrections");
+  const record = doc(records, "one");
+  const correction = { before: "在", after: "再", left: "請", right: "試一次", source: "manual",
+    createdAt: serverTimestamp() };
+  await assertFails(setDoc(record, correction));
+  await assertSucceeds(setDoc(settings, { rememberCorrections: true }));
+  await assertSucceeds(setDoc(record, correction));
+  await assertSucceeds(setDoc(doc(records, "undo"), { ...correction, source: "reverted" }));
+  await assertSucceeds(getDocs(records));
+  await assertFails(setDoc(doc(records, "raw"), { ...correction, before: "這是一段不應被保存的長篇原文".repeat(5) }));
+  await assertFails(updateDoc(record, { after: "別" }));
+  for (const context of [environment!.unauthenticatedContext(), environment!.authenticatedContext("other-user")]) {
+    const other = collection(context.firestore(), "users/memory-owner/corrections");
+    await assertFails(getDocs(other));
+    await assertFails(getDoc(doc(other, "one")));
+    await assertFails(setDoc(doc(other, "two"), correction));
+    await assertFails(deleteDoc(doc(other, "one")));
+  }
+  await assertSucceeds(updateDoc(settings, { rememberCorrections: false }));
+  await assertFails(setDoc(doc(records, "two"), correction));
+  await assertSucceeds(deleteDoc(record));
 });
 
 describe("private preferences", () => {

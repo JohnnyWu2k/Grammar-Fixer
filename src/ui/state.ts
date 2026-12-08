@@ -9,6 +9,7 @@ export interface EditorSelection extends TextRange {
 }
 
 interface Snapshot {
+  version: number;
   text: string;
   selection: EditorSelection;
   ignored: Ignored[];
@@ -50,6 +51,8 @@ function mapOffset(offset: number, edits: readonly Edit[], bias: "start" | "end"
 
 export class EditorState {
   text: string;
+  version = 0;
+  private nextVersion = 0;
   private ignored: Ignored[] = [];
   private history: Snapshot[] = [];
   private future: Snapshot[] = [];
@@ -63,7 +66,7 @@ export class EditorState {
   get canRedo(): boolean { return this.future.length > 0; }
 
   private snapshot(selection: EditorSelection): Snapshot {
-    return { text: this.text, selection: { ...selection }, ignored: [...this.ignored] };
+    return { version: this.version, text: this.text, selection: { ...selection }, ignored: [...this.ignored] };
   }
 
   private record(selection: EditorSelection, merge = false): void {
@@ -71,6 +74,7 @@ export class EditorState {
       this.history.push(this.snapshot(selection));
       if (this.history.length > HISTORY_LIMIT) this.history.shift();
     }
+    this.version = ++this.nextVersion;
     this.future = [];
   }
 
@@ -124,6 +128,7 @@ export class EditorState {
   }
 
   private restore(snapshot: Snapshot): EditorSelection {
+    this.version = snapshot.version;
     this.text = snapshot.text;
     this.ignored = snapshot.ignored;
     return snapshot.selection;
