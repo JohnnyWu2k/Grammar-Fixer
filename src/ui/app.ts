@@ -1,15 +1,15 @@
 import { geminiPreferences, makeCorrection, manualFeedback, type Correction, withCorrectionMemory } from "../core/correction-memory";
 import { geminiSuggestions, restoreZhuyinKeys } from "../core/gemini-edits";
 import { protectedRanges } from "../core/protected";
-import { MAX_SUGGESTIONS, MAX_TEXT_LENGTH, type AnalysisOptions, type Category, type Mode, type Suggestion } from "../core/types";
-import { KEYBOARD } from "../core/zhuyin-keys";
+import { MAX_SUGGESTIONS, MAX_TEXT_LENGTH, type AnalysisOptions, type Category, type Suggestion } from "../core/types";
+import { RichEditor, mountFormatting } from "./rich-editor";
 import { AnalyzerClient } from "./analyzer-client";
 import { mountCorrectionMemory } from "./correction-memory-controls";
 import { createExampleGenerator, type ExampleChoice } from "./examples";
 import { confidenceLabel, EditorHighlights, visibleReplacement } from "./highlights";
 import { mountGemini } from "./gemini-controls";
 import { mountPreferences } from "./preference-controls";
-import { EMPTY_PREFERENCES, candidateReading, isMode, rankCandidates, type Preferences } from "./preferences";
+import { EMPTY_PREFERENCES, candidateReading, rankCandidates, type Preferences } from "./preferences";
 import { EditorState, type EditorSelection } from "./state";
 
 const LABELS: Record<Category, string> = {
@@ -37,10 +37,16 @@ function visibleText(text: string): string {
 }
 
 export function mountApp(): void {
-  const source = required<HTMLTextAreaElement>("#source");
+  const source = required<RichEditor>("#source");
   const fit = (text: string) => text.length > MAX_TEXT_LENGTH
     ? text.slice(0, MAX_TEXT_LENGTH).replace(/[\uD800-\uDBFF]$/, "") : text;
-  source.maxLength = MAX_TEXT_LENGTH;
+  const formattedHistory = new Map<number, string>();
+  mountFormatting(source, () => {
+    state.format(readSelection());
+    typing = undefined;
+    renderEditorControls();
+    renderSuggestions();
+  });
   const state = new EditorState(fit(source.value));
   const analyzer = new AnalyzerClient();
   const nextExample = createExampleGenerator();
@@ -59,9 +65,6 @@ export function mountApp(): void {
   const clear = required<HTMLButtonElement>("#clear");
   const copy = required<HTMLButtonElement>("#copy");
   const undo = required<HTMLButtonElement>("#undo");
-  const toggleZhuyin = required<HTMLButtonElement>("#toggle-zhuyin");
-  const zhuyinPanel = required("#zhuyin-insert");
-  const zhuyinSymbols = required("#zhuyin-symbols");
   const recheck = required<HTMLButtonElement>("#recheck");
   const applyAll = required<HTMLButtonElement>("#apply-preferred");
   const notification = required("#notification");
@@ -111,6 +114,10 @@ export function mountApp(): void {
   }
 
   function renderEditorControls(): void {
+    if (!composing && source.value === state.text) {
+      formattedHistory.set(state.version, source.innerHTML);
+      if (formattedHistory.size > 101) formattedHistory.delete(formattedHistory.keys().next().value!);
+    }
     const length = source.value.length;
     gemini.editorChanged();
     charCount.textContent = `${formatCount.format(length)} / ${characterLimit}`;
@@ -118,29 +125,6 @@ export function mountApp(): void {
     clear.disabled = !length || composing;
     undo.disabled = !state.canUndo || composing;
     recheck.disabled = !length || composing || localAnalysisPaused;
-    toggleZhuyin.disabled = composing;
-    zhuyinSymbols.inert = composing;
-  }
-
-  function insertZhuyin(symbol: string): void {
-    if (composing) return;
-    const selection = readSelection();
-    const { start, end } = selection;
-    if (state.text.length - (end - start) + symbol.length > MAX_TEXT_LENGTH) {
-      notify("空間不足，未插入符號。");
-      return;
-    }
-    const original = state.text.slice(start, end);
-    flushManualCorrection();
-    if (state.apply([{ start, end, original, replacement: symbol }], selection)) {
-      typing = undefined;
-      localAnalysisPaused = false;
-      const caret = start + symbol.length;
-      updateEditor({ start: caret, end: caret }, { focus: false, reveal: false });
-      refresh();
-    } else {
-      source.setSelectionRange(end, end);
-    }
   }
 
   function rememberCandidates(applied: readonly { suggestion: Suggestion; replacement: string }[]): void {
@@ -373,7 +357,6 @@ export function mountApp(): void {
     if (!state.edit(text, readSelection())) return;
     localAnalysisPaused = false;
     sample = { prefix, text: example.text };
-    setMode(prefix ? "auto" : example.mode);
     const end = text.length;
     updateEditor({ start: end, end }, { reveal: choice !== "random" });
     source.scrollTop = source.scrollHeight;
@@ -392,6 +375,8 @@ export function mountApp(): void {
     const previous = state.version;
     const selection = state[direction](readSelection());
     if (!selection) return;
+    const html = formattedHistory.get(state.version);
+    if (html !== undefined) source.innerHTML = html;
     const action = accepted.get(direction === "undo" ? previous : state.version);
     if (action?.previous === (direction === "undo" ? state.version : previous)) {
       correctionMemory.save(action.records.map(r => direction === "undo" ? { ...r, source: "reverted" } : r));
@@ -404,50 +389,14 @@ export function mountApp(): void {
     notify(direction === "undo" ? "已復原上一步。" : "已重做上一步。");
   }
 
-  function setMode(mode: Mode): void {
-    if (options.mode !== mode) state.resetIgnored();
-    options.mode = mode;
-    for (const button of document.querySelectorAll<HTMLButtonElement>("[data-mode]")) {
-      button.setAttribute("aria-pressed", String(button.dataset.mode === mode));
-    }
-  }
-
-  function updatePreferences(value: Preferences, reset = false): void {
+  function updatePreferences(value: Preferences): void {
     const previous = saved;
     saved = value;
-    const mode = reset || value.settings.mode !== previous.settings.mode
-      ? value.settings.mode ?? "auto" : options.mode;
-    const analysisChanged = mode !== options.mode;
-    if (mode !== options.mode) setMode(mode);
-    if (analysisChanged) {
-      state.resetIgnored();
-      refresh(0);
-    } else if (value.candidates.size !== previous.candidates.size
+    if (value.candidates.size !== previous.candidates.size
       || [...value.candidates].some(([reading, word]) => previous.candidates.get(reading) !== word)) {
       renderSuggestions();
     }
   }
-
-  const phoneticSymbols = Object.values(KEYBOARD).filter((symbol) => /[ㄅ-ㄩ]/u.test(symbol)).sort();
-  const toneSymbols = new Map([["ˉ", "一聲"], ["ˊ", "二聲"], ["ˇ", "三聲"], ["ˋ", "四聲"], ["˙", "輕聲"]]);
-  for (const symbol of [...phoneticSymbols, ...toneSymbols.keys(), " "]) {
-    const button = element("button", "", symbol === " " ? "空格" : symbol);
-    button.type = "button";
-    const label = toneSymbols.get(symbol);
-    if (label) button.setAttribute("aria-label", `${label} ${symbol}`);
-    button.addEventListener("click", () => insertZhuyin(symbol));
-    zhuyinSymbols.append(button);
-  }
-  toggleZhuyin.addEventListener("click", () => {
-    zhuyinPanel.hidden = !zhuyinPanel.hidden;
-    toggleZhuyin.setAttribute("aria-expanded", String(!zhuyinPanel.hidden));
-  });
-  zhuyinPanel.addEventListener("keydown", (event) => {
-    if (event.key !== "Escape") return;
-    zhuyinPanel.hidden = true;
-    toggleZhuyin.setAttribute("aria-expanded", "false");
-    source.focus({ preventScroll: true });
-  });
 
   source.addEventListener("beforeinput", (event) => {
     if (composing || event.isComposing) return;
@@ -483,15 +432,6 @@ export function mountApp(): void {
     if (source.value === state.text) refresh();
     else inputChanged("", before);
   });
-  for (const button of document.querySelectorAll<HTMLButtonElement>("[data-mode]")) {
-    button.addEventListener("click", () => {
-      const mode = button.dataset.mode;
-      if (composing || !isMode(mode)) return;
-      setMode(mode);
-      preferences.saveSettings({ mode });
-      refresh(0);
-    });
-  }
   for (const button of document.querySelectorAll<HTMLButtonElement>("[data-example]")) {
     button.addEventListener("click", () => {
       const key = button.dataset.example;
@@ -542,7 +482,12 @@ export function mountApp(): void {
     if (!state.text || composing) return;
     void (async () => {
       try {
-        await navigator.clipboard.writeText(state.text);
+        if (window.ClipboardItem && navigator.clipboard.write) {
+          await navigator.clipboard.write([new ClipboardItem({
+            "text/plain": new Blob([state.text], { type: "text/plain" }),
+            "text/html": new Blob(['<div style="white-space:pre-wrap">' + source.innerHTML + "</div>"], { type: "text/html" }),
+          })]);
+        } else await navigator.clipboard.writeText(state.text);
         notify("已複製文字。");
       } catch {
         source.focus({ preventScroll: true });
@@ -555,7 +500,7 @@ export function mountApp(): void {
     readDraft: () => composing ? "" : state.text,
     async prepareDraft(text) {
       const { suggestions: rules } = await analyzer.analyze(text, {
-        ...options, mode: options.mode === "zhuyin" ? "zhuyin" : "auto",
+        ...options,
       });
       const prepared = restoreZhuyinKeys(text, rules);
       return { text: prepared, rules, preferences: correctionMemory.shareWithGemini()

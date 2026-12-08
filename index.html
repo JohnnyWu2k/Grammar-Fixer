@@ -9,7 +9,7 @@
     />
     <meta name="theme-color" content="#f7f8f4" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>Grammend 字在必得 — 讓文字，回到你的意思</title>
+    <title>Grammend 字在必得 — 英文與注音校正</title>
   </head>
   <body>
     <a class="skip-link" href="#source">跳到文字編輯器</a>
@@ -26,34 +26,15 @@
         <button class="button secondary header-account" id="account-action" type="button" aria-describedby="account-status" disabled>Google 登入</button>
       </header>
       <main>
-        <section class="hero page-width" aria-labelledby="hero-title">
-          <div class="hero-copy">
-            <h1 id="hero-title">讓文字，<br />回到<span class="highlight-word">你的意思<svg viewBox="0 0 300 14" aria-hidden="true"><path d="M3 9 Q145 -1 297 8" /></svg></span>。</h1>
+        <section class="sunset-hero page-width" aria-labelledby="hero-title">
+          <canvas class="sunset-scene" aria-hidden="true"></canvas>
+          <div class="sunset-copy">
+            <h1 id="hero-title">字在必得</h1>
+            <p>英文拼字校正・注音輸入還原</p>
             <div class="hero-actions">
               <a class="button primary" href="#source">開始編輯 <span aria-hidden="true">↘</span></a>
               <button class="button secondary" id="hero-demo" data-example="random" type="button">試試範例 <span aria-hidden="true">↻</span></button>
             </div>
-          </div>
-          <div class="hero-illustration" aria-hidden="true">
-            <span class="proof-serif">Aa</span>
-            <svg class="proof-spark" viewBox="0 0 24 24" focusable="false">
-              <path d="M12 2v20M2 12h20M5 5l14 14M5 19 19 5" />
-            </svg>
-            <div class="proof-sheet">
-              <div class="proof-row proof-english" lang="en">
-                <del>teh</del>
-                <mark>the</mark>
-                <span>best idea.</span>
-              </div>
-              <div class="proof-row proof-zhuyin">
-                <kbd>1l4fu04</kbd>
-                <svg viewBox="0 0 24 24" focusable="false"><path d="M3 12h17m-6-5 6 5-6 5" /></svg>
-                <strong>抱歉</strong>
-              </div>
-            </div>
-            <span class="proof-stamp">
-              <svg viewBox="0 0 24 24" focusable="false"><path d="m5 12 4 4L19 6" /></svg>
-            </span>
           </div>
         </section>
 
@@ -61,10 +42,11 @@
           <h2 id="workspace-title" class="section-heading">文字工作台</h2>
           <div class="workspace">
             <div class="workspace-toolbar">
-              <div class="mode-switch" role="group" aria-label="校正模式">
-                <button type="button" data-mode="auto" aria-pressed="true">自動判斷</button>
-                <button type="button" data-mode="english" aria-pressed="false">英文校正</button>
-                <button type="button" data-mode="zhuyin" aria-pressed="false">注音還原</button>
+              <div class="format-tools" id="format-tools" role="group" aria-label="文字格式">
+                <button type="button" data-format="bold" aria-label="粗體" aria-pressed="false"><b>B</b></button>
+                <button type="button" data-format="italic" aria-label="斜體" aria-pressed="false"><i>I</i></button>
+                <button type="button" data-format="underline" aria-label="底線" aria-pressed="false"><u>U</u></button>
+                <select aria-label="字級"><option value="1">極小</option><option value="2">小</option><option value="3" selected>標準</option><option value="4">大</option><option value="5">特大</option><option value="6">標題</option><option value="7">大標題</option></select>
               </div>
               <div class="gemini-button-group" id="gemini-button-group" role="group" aria-label="Gemini">
                 <button type="button" class="gemini-trigger" id="gemini-run" aria-label="Gemini 文字修復" title="送出全文給 Gemini 修復" aria-describedby="gemini-send-note" disabled>
@@ -109,23 +91,14 @@
             </div>
             <div class="editor-surface">
               <div id="editor-highlights" class="editor-highlights" aria-hidden="true"><div class="editor-text"></div></div>
-              <textarea id="source" class="editor-text" maxlength="20000" rows="8" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off" placeholder="貼上或輸入文字…"></textarea>
+              <rich-editor id="source" class="editor-text" contenteditable="true" role="textbox" aria-label="編輯文字" aria-multiline="true" spellcheck="false"></rich-editor>
               <div class="editor-annotations"><div id="inline-fixes" role="group" aria-label="編輯框內的校正建議"></div></div>
             </div>
-            <div class="editor-footer">
-              <div class="example-bar" role="group" aria-label="範例類型">
-                <button type="button" data-example="english">英文範例</button>
-                <button type="button" data-example="zhuyin">注音範例</button>
-                <button type="button" data-example="mixed">中英範例</button>
-                <button type="button" id="toggle-zhuyin" aria-expanded="false" aria-controls="zhuyin-insert">插入注音</button>
-              </div>
+            <div class="editor-footer sunset-footer">
+              <canvas class="sunset-scene" aria-hidden="true"></canvas>
+              <select id="sunset-palette" aria-label="風景配色"><option value="amber">琥珀夕照</option><option value="lilac">紫藤暮色</option><option value="teal">青山薄暮</option></select>
               <span id="character-count" aria-label="目前字元數">0 / 20,000</span>
             </div>
-            <section id="zhuyin-insert" class="zhuyin-insert" aria-labelledby="zhuyin-insert-title" hidden>
-              <h3 id="zhuyin-insert-title">插入注音</h3>
-              <p>按下符號即可插入游標處，或取代選取的文字。自動判斷／注音還原模式會提供中文候選。</p>
-              <div id="zhuyin-symbols" class="zhuyin-symbols" role="group" aria-label="注音符號與聲調"></div>
-            </section>
           </div>
           <p class="gemini-status" id="gemini-status" role="status"></p>
           <section class="personal-preferences" id="personal-preferences" aria-label="個人偏好">
@@ -157,7 +130,7 @@
           <div class="about-heading"><h2 id="about-title">關於</h2><p>Grammend 字在必得，免費整理文字，也找回切錯輸入法的那句話。</p></div>
           <div class="feature-grid">
             <article><span class="feature-icon" aria-hidden="true">Aa</span><h3>就在同一個方框編輯</h3><p>點原字下方可看候選或直接替換。右上角「套用」會一次套用每項建議的第一順位候選。</p></article>
-            <article><span class="feature-icon keyboard-icon" aria-hidden="true">ㄅ</span><h3>切錯輸入法，也接得住</h3><p>用超過八萬筆讀音和前後文還原注音，也可直接在編輯器插入注音符號，再選擇中文候選。</p></article>
+            <article><span class="feature-icon keyboard-icon" aria-hidden="true">ㄅ</span><h3>切錯輸入法，也接得住</h3><p>用超過八萬筆讀音和前後文還原注音，也能辨識直接輸入的注音符號。</p></article>
             <article><span class="feature-icon" aria-hidden="true">⌁</span><h3>你的文字，只屬於你</h3><p>即時校正在瀏覽器執行。只有點 Gemini 圖示啟動修復時，才會將編輯器全文傳給 Google Gemini。</p></article>
           </div>
           <p class="scope-note">本機建議依據規則與詞頻產生。建議需確認後才會套用。<br /><a href="/mcbopomofo-license.txt">小麥注音詞庫授權</a> · <a href="/english-dictionary-license.txt">英文詞庫授權</a></p>

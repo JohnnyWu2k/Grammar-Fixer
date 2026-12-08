@@ -62,6 +62,8 @@ export class EditorState {
     this.text = text;
   }
 
+  format(selection: EditorSelection) { this.record(selection); }
+
   get canUndo(): boolean { return this.history.length > 0; }
   get canRedo(): boolean { return this.future.length > 0; }
 

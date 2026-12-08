@@ -1,3 +1,4 @@
+import type { RichEditor } from "./rich-editor";
 import type { Suggestion } from "../core/types";
 import { placeAnnotations } from "./annotation-layout";
 
@@ -5,6 +6,7 @@ const confidenceName = { high: "高信心", medium: "待確認" };
 
 interface Annotation {
   mark: HTMLElement;
+  range: Range;
   button: HTMLButtonElement;
   top: number;
 }
@@ -19,7 +21,7 @@ export class EditorHighlights {
   private frame = 0;
 
   constructor(
-    private source: HTMLTextAreaElement,
+    private source: RichEditor,
     private viewport: HTMLElement,
     private content: HTMLElement,
     private labels: HTMLElement,
@@ -86,12 +88,18 @@ export class EditorHighlights {
       });
       button.addEventListener("focus", () => this.scrollTo(this.items.get(id)));
       buttons.append(button);
-      this.items.set(id, { mark, button, top: 0 });
+      this.items.set(id, { mark, button, range: this.source.range(start, end), top: 0 });
     }
     if (this.items.size) {
       fragment.append(text.slice(cursor));
       // Match the editor's extra line box after a trailing newline.
       if (text.endsWith("\n")) fragment.append("\u200b");
+    }
+    if (typeof Highlight !== "undefined") {
+      for (const confidence of ["high", "medium"]) {
+        const ranges = [...this.items.values()].filter(item => item.mark.dataset.confidence === confidence);
+        CSS.highlights.set("proof-" + confidence, new Highlight(...ranges.map(item => item.range)));
+      }
     }
     this.content.replaceChildren(fragment);
     this.labels.replaceChildren(buttons);
@@ -128,13 +136,13 @@ export class EditorHighlights {
     this.content.style.width = `${width}px`;
     this.syncScroll();
     if (!this.items.size) return;
-    const { top, left } = this.content.getBoundingClientRect();
+    const { top, left } = this.source.getBoundingClientRect();
     const items = [...this.items.values()];
-    const anchors = items.map(({ mark }) => {
+    const anchors = items.map(({ range }) => {
       // Put a wrapped suggestion below its last visible fragment, not on top
       // of the subsequent lines occupied by the same word.
-      const bounds = Array.from(mark.getClientRects()).at(-1) ?? mark.getBoundingClientRect();
-      return { x: Math.round(bounds.left - left), y: Math.round(bounds.bottom - top) + 2 };
+      const bounds = Array.from(range.getClientRects()).at(-1) ?? range.getBoundingClientRect();
+      return { x: Math.round(bounds.left - left + this.source.scrollLeft), y: Math.round(bounds.bottom - top + this.source.scrollTop) + 2 };
     });
     const positions = placeAnnotations(anchors, width);
     items.forEach((item, index) => {
