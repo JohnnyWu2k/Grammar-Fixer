@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Grammend English correction record v1",
+  "type": "object",
+  "required": ["schema_version", "id", "category", "label", "origin", "input", "corrected", "edits", "source"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"const": 1},
+    "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{4,127}$"},
+    "category": {"enum": ["tense", "aspect", "agreement", "verb_form", "spelling"]},
+    "label": {"enum": ["edit", "keep"]},
+    "origin": {"enum": ["authored", "observed", "synthetic"]},
+    "input": {"type": "string", "minLength": 1, "maxLength": 2000, "pattern": "^[^\\r\\n]+$"},
+    "corrected": {"type": "string", "minLength": 1, "maxLength": 2000, "pattern": "^[^\\r\\n]+$"},
+    "edits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["start", "end", "replacement"],
+        "additionalProperties": false,
+        "properties": {
+          "start": {"type": "integer", "minimum": 0},
+          "end": {"type": "integer", "minimum": 0},
+          "replacement": {"type": "string", "maxLength": 2000, "pattern": "^[^\\r\\n]*$"}
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": ["provider", "group", "license"],
+      "additionalProperties": false,
+      "properties": {
+        "provider": {"type": "string", "pattern": "^[a-z][a-z0-9_-]{1,39}$"},
+        "group": {"type": "string", "pattern": "^[a-z0-9][a-z0-9:._/-]{2,159}$"},
+        "license": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9.-]{1,79}$"},
+        "url": {"type": "string", "pattern": "^https://[^ /?#]+(?:[/?#].*)?$", "maxLength": 2048},
+        "snapshot": {"type": "string", "minLength": 1, "maxLength": 255}
+      },
+      "allOf": [
+        {"if": {"properties": {"provider": {"const": "wikipedia"}}}, "then": {"required": ["url", "snapshot"]}},
+        {"if": {"properties": {"provider": {"not": {"const": "authored"}}}}, "then": {"required": ["url"]}}
+      ]
+    }
+  }
+}
