@@ -1,0 +1,2 @@
+{"split":"test","learned":false,"byKind":{"spelling":{"total":7500,"exactFirst":6839,"exactAny":7245,"clean":7500,"untouched":6059,"suggestionsOnClean":1735},"verb":{"total":7500,"exactFirst":315,"exactAny":315,"clean":7500,"untouched":6015,"suggestionsOnClean":1816}}}
+{"split":"test","learned":true,"byKind":{"spelling":{"total":7500,"exactFirst":7004,"exactAny":7251,"clean":7500,"untouched":6200,"suggestionsOnClean":1559},"verb":{"total":7500,"exactFirst":490,"exactAny":490,"clean":7500,"untouched":6177,"suggestionsOnClean":1612}}}

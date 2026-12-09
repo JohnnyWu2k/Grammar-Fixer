@@ -1,3 +1,4 @@
+import type { EnglishModel } from "./english-context";
 import type { ZhuyinLanguageModel } from "./zhuyin-ranking";
 import { contextSuggestions } from "./context-model";
 import { findChineseCorrections } from "./chinese";
@@ -35,6 +36,7 @@ export function analyze(
   text: string, options: AnalysisOptions = { mode: "auto", spacing: false },
   suggestContext = contextSuggestions,
   zhuyinModel?: ZhuyinLanguageModel,
+  englishModel?: EnglishModel,
 ): AnalysisResult {
   if (text.length > MAX_TEXT_LENGTH) throw new Error("Text exceeds the analysis limit.");
   if (!["auto", "english", "zhuyin"].includes(options.mode)) throw new Error("Unknown analysis mode.");
@@ -57,10 +59,15 @@ export function analyze(
       const before = text[range.start - 1] ?? "";
       const after = text[range.end] ?? "";
       if (/[0-9_\p{Script=Latin}]/u.test(before) || /[0-9_\p{Script=Latin}]/u.test(after)) continue;
-      if (!spellingCache.has(match[0])) spellingCache.set(match[0], spellingCandidates(match[0]));
+      if (!spellingCache.has(match[0])) spellingCache.set(match[0], spellingCandidates(match[0], englishModel ? 10 : 3));
       const candidate = spellingCache.get(match[0]);
-      if (candidate) add({
-        ...range, ...candidate, category: "spelling",
+      if (!candidate) continue;
+      const replacements = candidate.confidence === "medium" && englishModel
+        ? englishModel.rankSpelling(text, range, candidate.replacements) : candidate.replacements;
+      if (!replacements.length) continue;
+      add({
+        ...range, ...candidate, replacements, category: "spelling",
+        ...(replacements[0] !== candidate.replacements[0] ? { reviewOnly: true } : {}),
         message: candidate.confidence === "high" ? "常見英文誤拼。" : "與常用字相差一個編輯步驟，也可能是專有名詞。",
       });
     }
@@ -124,6 +131,13 @@ export function analyze(
       if (isProtected(draft, protectedText) || resolved.some(existing => overlaps(existing, draft))) continue;
       if (resolved.length >= MAX_SUGGESTIONS) { modelLimited = true; break; }
       resolved.push(draft);
+    }
+  }
+  if (englishModel && options.mode !== "zhuyin" && resolved.length < MAX_SUGGESTIONS) {
+    for (const candidate of englishModel.verbChanges(text, protectedText)) {
+      if (resolved.some(existing => overlaps(existing, candidate))) continue;
+      if (resolved.length >= MAX_SUGGESTIONS) { modelLimited = true; break; }
+      resolved.push(candidate);
     }
   }
   resolved.sort((a, b) => a.start - b.start || a.end - b.end);

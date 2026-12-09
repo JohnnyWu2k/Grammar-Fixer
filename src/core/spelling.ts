@@ -44,7 +44,7 @@ export function oneEditApart(a: string, b: string): boolean {
     : a.slice(i) === b.slice(i + 1);
 }
 
-export function spellingCandidates(word: string): {
+export function spellingCandidates(word: string, limit = 3): {
   replacements: string[];
   confidence: "high" | "medium";
 } | undefined {
@@ -77,6 +77,6 @@ export function spellingCandidates(word: string): {
   }
   const replacements = Array.from(candidates)
     .sort((a, b) => (ranks.get(a) ?? 0) - (ranks.get(b) ?? 0))
-    .slice(0, 3);
+    .slice(0, limit);
   if (replacements.length) return { replacements, confidence: "medium" };
 }

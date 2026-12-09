@@ -1,0 +1,8 @@
+{
+  "split": "test",
+  "cases": {
+    "spelling": 7500,
+    "verb": 7500
+  },
+  "sha256": "4a92a6235176edc9c0aa291974198790ebf9fe397514b80c9152e1e4151f396d"
+}

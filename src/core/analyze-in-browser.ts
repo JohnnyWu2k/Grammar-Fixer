@@ -1,3 +1,4 @@
+import { readEnglishModel, type EnglishModel } from "./english-context";
 import { analyze } from "./analyze";
 import { mayNeedZhuyinDictionary } from "./keyboard-recovery";
 import { protectedRanges } from "./protected";
@@ -9,6 +10,24 @@ let load: Promise<void> | undefined;
 let retryAfter = 0;
 let wikiLoad: Promise<WikiModel | undefined> | undefined;
 let wikiRetryAfter = 0;
+let englishLoad: Promise<EnglishModel | undefined> | undefined;
+let englishRetryAfter = 0;
+
+function loadEnglishModel() {
+  englishLoad ??= fetch(new URL("../data/english-context.bin", import.meta.url), {
+    credentials: "omit",
+    redirect: "error",
+    signal: AbortSignal.timeout(8_000),
+  }).then(async response => {
+    if (!response.ok) throw Error("Unable to fetch the English context model");
+    return readEnglishModel(await response.arrayBuffer());
+  }).catch(() => {
+    englishRetryAfter = Date.now() + 5_000;
+    englishLoad = undefined;
+    return undefined;
+  });
+  return englishLoad;
+}
 
 function loadWikiModel() {
   wikiLoad ??= fetch(new URL("../data/wiki-context.bin", import.meta.url), {
@@ -31,6 +50,8 @@ export async function analyzeInBrowser(text: string, options: AnalysisOptions): 
     && mayNeedZhuyinDictionary(text, options.mode, protectedRanges(text));
   const needsContext = options.homophoneModel && options.mode !== "english" && /[一-鿿]{3}/.test(text);
   const wiki = (needsZhuyin || needsContext) && Date.now() >= wikiRetryAfter ? loadWikiModel() : undefined;
+  const english = options.englishModel && options.mode !== "zhuyin"
+    && /[A-Za-z]{2}/.test(text) && Date.now() >= englishRetryAfter ? loadEnglishModel() : undefined;
   if (needsZhuyin && Date.now() >= retryAfter) {
     // A versioned static asset; no user text is included in the request.
     load ??= fetch(new URL("../data/mcbopomofo.generated.txt", import.meta.url), {
@@ -52,5 +73,5 @@ export async function analyzeInBrowser(text: string, options: AnalysisOptions): 
     await load;
   }
   const model = await wiki;
-  return analyze(text, options, model?.suggest, needsZhuyin ? model : undefined);
+  return analyze(text, options, model?.suggest, needsZhuyin ? model : undefined, await english);
 }

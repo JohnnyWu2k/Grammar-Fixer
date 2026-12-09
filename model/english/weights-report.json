@@ -1,0 +1,12 @@
+{
+  "trainingSentences": 1000000,
+  "labelledSpelling": 500000,
+  "labelledVerbForm": 500000,
+  "rankComparisons": 1190786,
+  "vocabulary": 22779,
+  "learnedWords": 7669,
+  "bigrams": 190000,
+  "trigrams": 350000,
+  "bytes": 3663247,
+  "sha256": "d967cfe12c1447f3f412a0f0270407f16c476c83afbc4f6e173a4f73d708f1b7"
+}
