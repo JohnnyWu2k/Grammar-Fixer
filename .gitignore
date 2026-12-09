@@ -40,3 +40,7 @@ credentials/
 # Editor / OS files
 .DS_Store
 Thumbs.db
+
+# Downloaded source snapshots and local training outputs
+/model/.corpus/
+__pycache__/

@@ -2,12 +2,33 @@ import { analyze } from "./analyze";
 import { mayNeedZhuyinDictionary } from "./keyboard-recovery";
 import { protectedRanges } from "./protected";
 import type { AnalysisOptions, AnalysisResult } from "./types";
+import { readWikiModel, type WikiModel } from "./wiki-context";
 import { installZhuyinDictionary } from "./zhuyin";
 
 let load: Promise<void> | undefined;
 let retryAfter = 0;
+let wikiLoad: Promise<WikiModel | undefined> | undefined;
+let wikiRetryAfter = 0;
+
+function loadWikiModel() {
+  wikiLoad ??= fetch(new URL("../data/wiki-context.bin", import.meta.url), {
+    credentials: "omit",
+    redirect: "error",
+    signal: AbortSignal.timeout(8_000),
+  }).then(async response => {
+    if (!response.ok) throw Error("Unable to fetch context model");
+    return readWikiModel(await response.arrayBuffer());
+  }).catch(() => {
+    wikiRetryAfter = Date.now() + 5_000;
+    wikiLoad = undefined;
+    return undefined;
+  });
+  return wikiLoad;
+}
 
 export async function analyzeInBrowser(text: string, options: AnalysisOptions): Promise<AnalysisResult> {
+  const wiki = options.homophoneModel && options.mode !== "english"
+    && /[一-鿿]{3}/.test(text) && Date.now() >= wikiRetryAfter ? loadWikiModel() : undefined;
   if (options.mode !== "english" && Date.now() >= retryAfter
     && mayNeedZhuyinDictionary(text, options.mode, protectedRanges(text))) {
     // A versioned static asset; no user text is included in the request.
@@ -29,5 +50,5 @@ export async function analyzeInBrowser(text: string, options: AnalysisOptions): 
     });
     await load;
   }
-  return analyze(text, options);
+  return analyze(text, options, (await wiki)?.suggest);
 }

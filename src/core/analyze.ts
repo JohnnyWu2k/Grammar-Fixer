@@ -32,6 +32,7 @@ function takesAn(word: string): boolean | undefined {
 
 export function analyze(
   text: string, options: AnalysisOptions = { mode: "auto", spacing: false },
+  suggestContext = contextSuggestions,
 ): AnalysisResult {
   if (text.length > MAX_TEXT_LENGTH) throw new Error("Text exceeds the analysis limit.");
   if (!["auto", "english", "zhuyin"].includes(options.mode)) throw new Error("Unknown analysis mode.");
@@ -117,7 +118,7 @@ export function analyze(
   }
   let modelLimited = false;
   if (options.homophoneModel && options.mode !== "english" && resolved.length < MAX_SUGGESTIONS) {
-    for (const draft of contextSuggestions(text)) {
+    for (const draft of suggestContext(text)) {
       if (isProtected(draft, protectedText) || resolved.some(existing => overlaps(existing, draft))) continue;
       if (resolved.length >= MAX_SUGGESTIONS) { modelLimited = true; break; }
       resolved.push(draft);

@@ -1,0 +1,6 @@
+{"name":"test","version":"rules","hits":1,"errors":9997,"falseClean":1,"clean":10000,"extra":1}
+{"name":"test","version":"v2","hits":4,"errors":9997,"falseClean":15,"clean":10000,"extra":15}
+{"name":"test","version":"wiki","hits":2818,"errors":9997,"falseClean":19,"clean":10000,"extra":23}
+{"name":"handwritten","version":"rules","hits":6,"errors":13,"falseClean":0,"clean":16,"extra":1}
+{"name":"handwritten","version":"v2","hits":7,"errors":13,"falseClean":0,"clean":16,"extra":1}
+{"name":"handwritten","version":"wiki","hits":6,"errors":13,"falseClean":0,"clean":16,"extra":1}

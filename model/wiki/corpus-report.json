@@ -1,0 +1,15 @@
+{
+  "snapshot": "5428a5d9ebb8d68732fc1227ebc5e8d5cec28592",
+  "counts": {
+    "train": 500000,
+    "test": 10000,
+    "dev": 10000
+  },
+  "trainingArticles": 130356,
+  "trainingPerShard": {
+    "train-00001-of-00006.parquet": 166666,
+    "train-00002-of-00006.parquet": 166667,
+    "train-00004-of-00006.parquet": 166667
+  },
+  "sha256": "cf17811fa448cca96892506d0057f76e415506b8d5ea01cf64d19eac9998c241"
+}
