@@ -1,0 +1,90 @@
+name: Restore original English training corpus
+
+on:
+  push:
+    branches:
+      - data/english-correction-corpus
+    paths:
+      - .github/workflows/restore-original-english-corpus.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: restore-original-english-corpus-v1
+  cancel-in-progress: false
+
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 697aef46e7c4d4641cd6607a79cb963cd55e7127
+          path: original
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: '1.3.5'
+      - name: Install pinned training dependencies and reconstruct
+        working-directory: original
+        run: |
+          bun install --frozen-lockfile
+          python -m pip install -r model/english/requirements.txt
+          python model/english/collect.py --train 1000000
+      - name: Verify original corpus and export only training rows
+        shell: bash
+        run: |
+          mkdir -p export
+          python - <<'PY'
+          import gzip, hashlib, json, pathlib
+          source = pathlib.Path('original/model/.corpus/english/sentences.tsv.gz')
+          report = json.loads(pathlib.Path('original/model/english/corpus-report.json').read_text())
+          actual = hashlib.file_digest(source.open('rb'), 'sha256').hexdigest()
+          assert actual == report['sha256'] == 'f891800c856ebcf4f68f51c372a47db4345ca3103e72fc118912722c05d5cb14', actual
+          out = pathlib.Path('export/english-original-train.tsv.gz')
+          count = 0
+          articles = set()
+          with gzip.open(source, 'rb') as src, out.open('wb') as raw, gzip.GzipFile(fileobj=raw, mode='wb', filename='', mtime=0) as dst:
+              for line in src:
+                  split, article, sentence = line.split(b'\t', 2)
+                  if split == b'train':
+                      dst.write(line)
+                      count += 1
+                      articles.add(article)
+          assert count == 1000000 and len(articles) == 171278
+          manifest = {
+              'format': 'gzip TSV: split, Wikipedia page ID, normalized source sentence; no header',
+              'purpose': 'Original source sentences used for training; synthetic errors were generated in memory by train.py, not included here.',
+              'source_snapshot': report['snapshot'],
+              'source_corpus_sha256_including_held_out_rows': actual,
+              'training_code_commit': '697aef46e7c4d4641cd6607a79cb963cd55e7127',
+              'rows': count, 'articles': len(articles),
+              'bytes': out.stat().st_size,
+              'sha256': hashlib.file_digest(out.open('rb'), 'sha256').hexdigest(),
+              'license': 'CC BY-SA 3.0',
+              'attribution': 'English Wikipedia contributors; resolve each page ID via https://en.wikipedia.org/?curid=ID and consult the pinned snapshot.',
+              'source_url': 'https://huggingface.co/datasets/wikimedia/wikipedia/tree/ad5752b5e625abfcdeefe5ae0ad2c3721c4b2619/20231101.en',
+              'license_url': 'https://creativecommons.org/licenses/by-sa/3.0/',
+              'artifact_url': 'https://github.com/JohnnyWu2k/Grammar-Fixer/releases/download/english-original-corpus-v1/english-original-train.tsv.gz',
+              'held_out_rows_included': False,
+              'compatible_with_labelled_v1_schema': False
+          }
+          pathlib.Path('export/manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
+          pathlib.Path('export/ATTRIBUTION.txt').write_text(
+              'English Wikipedia contributors; CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/).\n'
+              'Source snapshot: ' + manifest['source_url'] + '\n'
+              'Each row retains its page ID: https://en.wikipedia.org/?curid=ID links to the article and contributor history.\n'
+              'Changes: sentence segmentation, normalization, filtering, deduplication and train-only selection.\n'
+              'The source snapshot is described by its publisher as CC BY-SA 3.0 and GFDL.\n')
+          print(json.dumps(manifest, indent=2))
+          PY
+      - name: Publish verified training corpus as versioned release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create english-original-corpus-v1 export/english-original-train.tsv.gz export/manifest.json export/ATTRIBUTION.txt --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Original English training corpus (1 million sentences)" --notes "Verified reconstruction of the original training partition, not human-reviewed correction pairs. Development and test rows excluded. Includes source attribution and SHA-256 manifest."
