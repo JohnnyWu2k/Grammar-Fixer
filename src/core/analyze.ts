@@ -1,3 +1,4 @@
+import type { ZhuyinLanguageModel } from "./zhuyin-ranking";
 import { contextSuggestions } from "./context-model";
 import { findChineseCorrections } from "./chinese";
 import { findEnglishGrammar } from "./english-grammar";
@@ -33,6 +34,7 @@ function takesAn(word: string): boolean | undefined {
 export function analyze(
   text: string, options: AnalysisOptions = { mode: "auto", spacing: false },
   suggestContext = contextSuggestions,
+  zhuyinModel?: ZhuyinLanguageModel,
 ): AnalysisResult {
   if (text.length > MAX_TEXT_LENGTH) throw new Error("Text exceeds the analysis limit.");
   if (!["auto", "english", "zhuyin"].includes(options.mode)) throw new Error("Unknown analysis mode.");
@@ -42,7 +44,7 @@ export function analyze(
     if (drafts.length < 500 && !isProtected(draft, protectedText)) drafts.push(draft);
   };
   if (options.mode !== "english") {
-    drafts.push(...recoverKeyboard(text, options.mode, protectedText));
+    drafts.push(...recoverKeyboard(text, options.mode, protectedText, zhuyinModel));
     for (const correction of findChineseCorrections(text, protectedText)) add(correction);
   }
   if (options.mode !== "zhuyin") {

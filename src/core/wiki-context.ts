@@ -1,3 +1,4 @@
+import type { ZhuyinLanguageModel } from "./zhuyin-ranking";
 import type { Suggestion } from "./types";
 
 type Draft = Omit<Suggestion, "id" | "original">;
@@ -6,7 +7,7 @@ const HAN_TEXT = /^[一-鿿]+$/;
 const KEY_BASE = 65_536;
 const MSG = "本機模型依同音與上下文建議用字，請確認原意。";
 
-export interface WikiModel {
+export interface WikiModel extends ZhuyinLanguageModel {
   readonly homophones: ReadonlyMap<string, string>;
   suggest(text: string): Generator<Draft>;
 }
@@ -48,7 +49,7 @@ export function readWikiModel(buffer: ArrayBuffer): WikiModel {
   const triple = (a: number, b: number, c: number) =>
     lookup((a * KEY_BASE + b) * KEY_BASE + c, trigramStart, trigrams, 7);
 
-  return { homophones, *suggest(text) {
+  return { homophones, bigram: pair, trigram: triple, *suggest(text) {
     for (let start = 1; start < text.length - 1; start++) {
       const original = text[start]!;
       const group = homophones.get(original);

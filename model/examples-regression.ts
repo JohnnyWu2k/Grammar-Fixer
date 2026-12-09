@@ -2,6 +2,7 @@
 // selecting the intended candidate when phonetic input has multiple readings.
 import { analyze } from "../src/core/analyze";
 import { applyEdits } from "../src/core/edits";
+import { readWikiModel } from "../src/core/wiki-context";
 import { installZhuyinDictionary } from "../src/core/zhuyin";
 import { toKeys } from "../src/core/zhuyin-keys";
 import { MISSPELLINGS } from "../src/data/english";
@@ -9,6 +10,7 @@ import { ZHUYIN_LEXICON } from "../src/data/zhuyin";
 import { createExampleGenerator } from "../src/ui/examples";
 
 await Bun.file(new URL("../src/data/mcbopomofo.generated.txt", import.meta.url)).text().then(installZhuyinDictionary);
+const model = readWikiModel(await Bun.file(new URL("../src/data/wiki-context.bin", import.meta.url)).arrayBuffer());
 const sceneWords = new Set("你好 大家好 您好 今天天氣很好 幸會 好久不見 抱歉 對不起 不好意思 我遲到了 我快到了 等我一下 謝謝你 太好了 收到了 辛苦你了 沒問題 真的很棒 謝謝".split(" "));
 const readings = new Map<string,string>();
 for (const row of ZHUYIN_LEXICON.trim().split("\n")) {
@@ -43,7 +45,7 @@ for (;;) {
   if (kind === "zhuyin") expected = expected.replace(/(?<=，)[^。]+/, keyWord);
   expected = expected.replace(/[A-Za-z]+/g, word => MISSPELLINGS[word] ?? word)
     .replace(/\bi has\b/g,"I have").replaceAll("以經","已經").replaceAll("因該","應該");
-  const edits = analyze(text,{ mode,spacing:false,homophoneModel:true }).suggestions;
+  const edits = analyze(text,{ mode,spacing:false,homophoneModel:true }, model.suggest, model).suggestions;
   const actual = applyEdits(text, edits.map(s => {
     const intended = readings.get(s.original.replaceAll(" ", ""));
     return {...s,replacement: intended && s.replacements.includes(intended) ? intended : s.replacements[0]!};

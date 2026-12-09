@@ -1,0 +1,26 @@
+{
+  "test": {
+    "styles": {
+      "marked": 480,
+      "joined": 480,
+      "unmarked": 480
+    },
+    "sha256": "a705d862cde79eb194971aca8dc52ebd5e47911075372e647c1ad35a28127909"
+  },
+  "dev": {
+    "styles": {
+      "marked": 240,
+      "joined": 240,
+      "unmarked": 240
+    },
+    "sha256": "535554505a511ac2d6850f53aaf8c9956ff90d36855e6068df5b155777e38924"
+  },
+  "train": {
+    "styles": {
+      "marked": 800,
+      "joined": 800,
+      "unmarked": 800
+    },
+    "sha256": "4eb60c49905a78f25df735569ab219ef17ceef00b5205d720cb03d0204e5b173"
+  }
+}

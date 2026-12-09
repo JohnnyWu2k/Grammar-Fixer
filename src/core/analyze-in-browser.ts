@@ -27,10 +27,11 @@ function loadWikiModel() {
 }
 
 export async function analyzeInBrowser(text: string, options: AnalysisOptions): Promise<AnalysisResult> {
-  const wiki = options.homophoneModel && options.mode !== "english"
-    && /[一-鿿]{3}/.test(text) && Date.now() >= wikiRetryAfter ? loadWikiModel() : undefined;
-  if (options.mode !== "english" && Date.now() >= retryAfter
-    && mayNeedZhuyinDictionary(text, options.mode, protectedRanges(text))) {
+  const needsZhuyin = options.mode !== "english"
+    && mayNeedZhuyinDictionary(text, options.mode, protectedRanges(text));
+  const needsContext = options.homophoneModel && options.mode !== "english" && /[一-鿿]{3}/.test(text);
+  const wiki = (needsZhuyin || needsContext) && Date.now() >= wikiRetryAfter ? loadWikiModel() : undefined;
+  if (needsZhuyin && Date.now() >= retryAfter) {
     // A versioned static asset; no user text is included in the request.
     load ??= fetch(new URL("../data/mcbopomofo.generated.txt", import.meta.url), {
       credentials: "omit",
@@ -50,5 +51,6 @@ export async function analyzeInBrowser(text: string, options: AnalysisOptions): 
     });
     await load;
   }
-  return analyze(text, options, (await wiki)?.suggest);
+  const model = await wiki;
+  return analyze(text, options, model?.suggest, needsZhuyin ? model : undefined);
 }

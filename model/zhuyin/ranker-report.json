@@ -1,0 +1,7 @@
+{
+  "trainingCases": 2400,
+  "pairwiseComparisons": 20585,
+  "epochs": 10,
+  "bytes": 111,
+  "sha256": "66a20e4c54228d01500a4e9d7473e43692161e526a54c62e5dddcc6f6b3d7fd9"
+}

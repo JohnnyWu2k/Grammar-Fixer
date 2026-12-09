@@ -1,3 +1,4 @@
+import { beamWordScore, rankZhuyin, type ZhuyinLanguageModel } from "./zhuyin-ranking";
 import { ZHUYIN_LEXICON } from "../data/zhuyin";
 import { isTone, normalizeKeys, phoneticInputKeys, syllableKeys, toPhonetic } from "./zhuyin-keys";
 
@@ -44,12 +45,18 @@ export interface ZhuyinCandidate {
   impliedSplits: number;
 }
 
+interface BeamCandidate extends ZhuyinCandidate {
+  language: number;
+}
+
 let lexicon: Lexicon | undefined;
 const cache = new Map<string, ZhuyinCandidate[]>();
+let learnedCaches = new WeakMap<ZhuyinLanguageModel, typeof cache>();
 
 export function installZhuyinDictionary(data: string): void {
   lexicon = buildLexicon(data);
   cache.clear();
+  learnedCaches = new WeakMap();
 }
 
 function buildLexicon(data = ""): Lexicon {
@@ -194,12 +201,12 @@ function* matchesAt(start: number, root: Trie, edges: Syllable[][]): Generator<W
   }
 }
 
-function compare(a: ZhuyinCandidate, b: ZhuyinCandidate): number {
-  return b.score - a.score || a.impliedSplits - b.impliedSplits
+function compare(a: BeamCandidate, b: BeamCandidate): number {
+  return (b.score + b.language) - (a.score + a.language) || a.impliedSplits - b.impliedSplits
     || a.missingTones - b.missingTones || b.wordSyllables - a.wordSyllables;
 }
 
-function insert(beam: ZhuyinCandidate[], candidate: ZhuyinCandidate): void {
+function insert(beam: BeamCandidate[], candidate: BeamCandidate): void {
   const last = beam.at(-1);
   if (beam.length === BEAM_WIDTH && last && compare(candidate, last) >= 0) return;
   const duplicate = beam.findIndex((item) => item.text === candidate.text);
@@ -237,24 +244,37 @@ export function decodeZhuyin(keys: string, context?: ZhuyinContext): ZhuyinCandi
   return decode(keys, context);
 }
 
-function decode(keys: string, context?: ZhuyinContext): ZhuyinCandidate[] {
+export function zhuyinRankingPool(keys: string, context: ZhuyinContext, model: ZhuyinLanguageModel) {
+  const candidates = [...decodeZhuyin(keys, context), ...decode(keys, context, model)];
+  return [...new Map(candidates.map(candidate => [candidate.text, candidate])).values()];
+}
+
+export function decodeRankedZhuyin(keys: string, context: ZhuyinContext, model: ZhuyinLanguageModel) {
+  if (/[!~！～]/.test(keys)) return [];
+  return rankZhuyin(model, zhuyinRankingPool(keys, context, model), context);
+}
+
+function decode(keys: string, context?: ZhuyinContext, model?: ZhuyinLanguageModel): ZhuyinCandidate[] {
   const input = normalizeKeys(keys).toLowerCase().trim().replace(/[ \t]+/g, " ");
   if (!input || input.replaceAll(" ", "").length > MAX_KEYS
     || !/^[a-z0-9,;./!~ -]+$/.test(input) || /[\r\n]/.test(keys)) return [];
   const before = context?.before.match(/\p{Unified_Ideograph}{1,2}$/u)?.[0] ?? "";
   const after = context?.after.match(/^\p{Unified_Ideograph}{1,2}/u)?.[0] ?? "";
   const cacheKey = `${before}|${input}|${after}`;
-  const cached = cache.get(cacheKey);
+  const results = model ? learnedCaches.get(model) ?? new Map<string, ZhuyinCandidate[]>() : cache;
+  if (model) learnedCaches.set(model, results);
+  const cached = results.get(cacheKey);
   if (cached) {
-    cache.delete(cacheKey);
-    cache.set(cacheKey, cached);
+    results.delete(cacheKey);
+    results.set(cacheKey, cached);
     return cached;
   }
   const { root, syllables, phraseCounts } = lexicon ??= buildLexicon();
   const edges = Array.from(input, (_, start) => syllablesAt(input, start, syllables));
-  const states: ZhuyinCandidate[][] = [];
+  const states: BeamCandidate[][] = [];
+  const wordScores = new Map<string, number>();
   states[0] = [{
-    text: "", reading: "", score: 0, syllables: 0, wordSyllables: 0,
+    text: "", reading: "", score: 0, language: 0, syllables: 0, wordSyllables: 0,
     trailingWordSyllables: 0, strongestWord: 0, missingTones: 0, impliedSplits: 0,
   }];
   for (let start = 0; start < input.length; start++) {
@@ -268,7 +288,20 @@ function decode(keys: string, context?: ZhuyinContext): ZhuyinCandidate[] {
         const left = !prefix.text ? boundaryScore(phraseCounts, before, match.entry.text)
           : 0.16 * boundaryScore(phraseCounts, prefix.text, match.entry.text);
         const right = match.end === input.length ? boundaryScore(phraseCounts, candidateText, after) : 0;
+        let language = prefix.language;
+        if (model) {
+          const leftContext = (prefix.text || before).slice(-2);
+          const rightContext = match.end === input.length ? after : "";
+          const key = leftContext + "|" + match.entry.text + "|" + rightContext;
+          let increment = wordScores.get(key);
+          if (increment === undefined) {
+            increment = beamWordScore(model, leftContext, match.entry.text, rightContext);
+            wordScores.set(key, increment);
+          }
+          language += increment;
+        }
         insert(beam, {
+          language,
           text: candidateText,
           reading: prefix.reading ? `${prefix.reading} ${match.entry.reading}` : match.entry.reading,
           score: prefix.score + match.entry.score + left + right - 1.3 * match.missingTones - 2.2 * match.splits,
@@ -282,11 +315,12 @@ function decode(keys: string, context?: ZhuyinContext): ZhuyinCandidate[] {
       }
     }
   }
-  const result = (states[input.length] ?? []).slice(0, 5);
-  if (cache.size >= CACHE_LIMIT) {
-    const first = cache.keys().next().value;
-    if (first !== undefined) cache.delete(first);
+  const result = (states[input.length] ?? []).slice(0, model ? BEAM_WIDTH : 5)
+    .map(({ language: _, ...candidate }) => candidate);
+  if (results.size >= CACHE_LIMIT) {
+    const first = results.keys().next().value;
+    if (first !== undefined) results.delete(first);
   }
-  cache.set(cacheKey, result);
+  results.set(cacheKey, result);
   return result;
 }
