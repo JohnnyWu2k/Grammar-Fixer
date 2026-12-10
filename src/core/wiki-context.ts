@@ -1,5 +1,6 @@
 import type { ZhuyinLanguageModel } from "./zhuyin-ranking";
 import type { Suggestion } from "./types";
+import { homophoneFeatures, homophonePolicy, homophoneScore, type HomophoneEvidence } from "./wiki-homophone-ranker";
 
 type Draft = Omit<Suggestion, "id" | "original">;
 const HAN = /[一-鿿]/;
@@ -7,12 +8,20 @@ const HAN_TEXT = /^[一-鿿]+$/;
 const KEY_BASE = 65_536;
 const MSG = "本機模型依同音與上下文建議用字，請確認原意。";
 
+export interface RankedHomophone {
+  start: number;
+  replacement: string;
+  score: number;
+  margin: number;
+}
+
 export interface WikiModel extends ZhuyinLanguageModel {
   readonly homophones: ReadonlyMap<string, string>;
   suggest(text: string): Generator<Draft>;
+  rankHomophones(text: string): Generator<RankedHomophone>;
 }
 
-export function readWikiModel(buffer: ArrayBuffer): WikiModel {
+export function readWikiModel(buffer: ArrayBuffer, options: { legacy?: boolean } = {}): WikiModel {
   const view = new DataView(buffer);
   if (buffer.byteLength < 16 || view.getUint32(0) !== 0x5a483031) throw Error("Unknown context model format");
   const groupLength = view.getUint32(4);
@@ -49,7 +58,50 @@ export function readWikiModel(buffer: ArrayBuffer): WikiModel {
   const triple = (a: number, b: number, c: number) =>
     lookup((a * KEY_BASE + b) * KEY_BASE + c, trigramStart, trigrams, 7);
 
-  return { homophones, bigram: pair, trigram: triple, *suggest(text) {
+  const frequencies: Readonly<Record<string, number>> = homophonePolicy.frequencies;
+
+  function* rankHomophones(text: string): Generator<RankedHomophone> {
+    for (let start = 1; start < text.length - 1; start++) {
+      const original = text[start]!;
+      const group = homophones.get(original);
+      if (!group || !HAN.test(text[start - 1]!) || !HAN.test(text[start + 1]!)) continue;
+      const left = text.charCodeAt(start - 1);
+      const right = text.charCodeAt(start + 1);
+      const outerLeft = text.charCodeAt(start - 2) || 0;
+      const outerRight = text.charCodeAt(start + 2) || 0;
+      const evidence = (code: number): HomophoneEvidence => ({
+        bigrams: [pair(left, code), pair(code, right)],
+        trigrams: [triple(outerLeft, left, code), triple(left, code, right), triple(code, right, outerRight)],
+      });
+      const observed = homophoneFeatures(evidence(text.charCodeAt(start)));
+      const originalFrequency = frequencies[original] ?? 0;
+      let score = -Infinity;
+      let runnerUp = -Infinity;
+      let replacement = "";
+      for (const candidate of group) {
+        if (candidate === original) continue;
+        const counts = evidence(candidate.charCodeAt(0));
+        if (counts.trigrams.every(count => count === 0) && counts.bigrams.some(count => count === 0)) continue;
+        const candidateScore = homophoneScore(observed, counts, frequencies[candidate] ?? 0, originalFrequency);
+        if (candidateScore > score) {
+          runnerUp = score;
+          score = candidateScore;
+          replacement = candidate;
+        } else runnerUp = Math.max(runnerUp, candidateScore);
+      }
+      if (replacement) yield { start, replacement, score, margin: score - runnerUp };
+    }
+  }
+
+  function* suggestTrained(text: string): Generator<Draft> {
+    for (const { start, replacement, score, margin } of rankHomophones(text)) {
+      if (score < homophonePolicy.minimumScore || margin < homophonePolicy.minimumMargin) continue;
+      yield { start, end: start + 1, replacements: [replacement], category: "chinese",
+        confidence: "medium", reviewOnly: true, message: MSG };
+    }
+  }
+
+  function* suggestLegacy(text: string): Generator<Draft> {
     for (let start = 1; start < text.length - 1; start++) {
       const original = text[start]!;
       const group = homophones.get(original);
@@ -86,5 +138,8 @@ export function readWikiModel(buffer: ArrayBuffer): WikiModel {
         confidence: "medium", reviewOnly: true, message: MSG,
       };
     }
-  } };
+  }
+
+  return { homophones, bigram: pair, trigram: triple, rankHomophones,
+    suggest: options.legacy ? suggestLegacy : suggestTrained };
 }

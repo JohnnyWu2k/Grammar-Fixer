@@ -8,6 +8,7 @@ export interface AnalysisOptions {
   mode: Mode;
   spacing: boolean;
   homophoneModel?: boolean;
+  zhuyinModel?: boolean;
   englishModel?: boolean;
 }
 

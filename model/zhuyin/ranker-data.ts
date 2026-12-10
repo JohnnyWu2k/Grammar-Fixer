@@ -1,11 +1,12 @@
 import { readWikiModel } from "../../src/core/wiki-context";
 import { installZhuyinDictionary, zhuyinRankingPool } from "../../src/core/zhuyin";
-import { rankingFeatures } from "../../src/core/zhuyin-ranking";
+import { rankingFeatures, withZhuyinFourgrams } from "../../src/core/zhuyin-ranking";
 
 const assets = new URL("../../src/data/", import.meta.url);
 const casesUrl = new URL("../.corpus/zhuyin-train.jsonl", import.meta.url);
 const corpus = (await Bun.file(casesUrl).text()).trim().split("\n");
-const model = readWikiModel(await Bun.file(new URL("wiki-context.bin", assets)).arrayBuffer());
+const wiki = readWikiModel(await Bun.file(new URL("wiki-context.bin", assets)).arrayBuffer());
+const model = withZhuyinFourgrams(wiki, await Bun.file(new URL("zhuyin-fourgrams.bin", assets)).arrayBuffer());
 installZhuyinDictionary(await Bun.file(new URL("mcbopomofo.generated.txt", assets)).text());
 for (const row of corpus) {
   const [, before, keys, after, target] = JSON.parse(row) as [string, string, string, string, string];

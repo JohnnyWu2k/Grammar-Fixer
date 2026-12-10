@@ -206,9 +206,9 @@ function compare(a: BeamCandidate, b: BeamCandidate): number {
     || a.missingTones - b.missingTones || b.wordSyllables - a.wordSyllables;
 }
 
-function insert(beam: BeamCandidate[], candidate: BeamCandidate): void {
+function insert(beam: BeamCandidate[], candidate: BeamCandidate, width: number): void {
   const last = beam.at(-1);
-  if (beam.length === BEAM_WIDTH && last && compare(candidate, last) >= 0) return;
+  if (beam.length === width && last && compare(candidate, last) >= 0) return;
   const duplicate = beam.findIndex((item) => item.text === candidate.text);
   if (duplicate !== -1) {
     const previous = beam[duplicate];
@@ -217,7 +217,7 @@ function insert(beam: BeamCandidate[], candidate: BeamCandidate): void {
   }
   const next = beam.findIndex((item) => compare(candidate, item) < 0);
   beam.splice(next < 0 ? beam.length : next, 0, candidate);
-  if (beam.length > BEAM_WIDTH) beam.pop();
+  if (beam.length > width) beam.pop();
 }
 
 function boundaryScore(counts: Map<string, number>, left: string, right: string): number {
@@ -258,8 +258,12 @@ function decode(keys: string, context?: ZhuyinContext, model?: ZhuyinLanguageMod
   const input = normalizeKeys(keys).toLowerCase().trim().replace(/[ \t]+/g, " ");
   if (!input || input.replaceAll(" ", "").length > MAX_KEYS
     || !/^[a-z0-9,;./!~ -]+$/.test(input) || /[\r\n]/.test(keys)) return [];
-  const before = context?.before.match(/\p{Unified_Ideograph}{1,2}$/u)?.[0] ?? "";
-  const after = context?.after.match(/^\p{Unified_Ideograph}{1,2}/u)?.[0] ?? "";
+  const extended = Boolean(model?.fourgram);
+  const before = (extended ? context?.before.match(/\p{Unified_Ideograph}{1,3}$/u)
+    : context?.before.match(/\p{Unified_Ideograph}{1,2}$/u))?.[0] ?? "";
+  const after = (extended ? context?.after.match(/^\p{Unified_Ideograph}{1,3}/u)
+    : context?.after.match(/^\p{Unified_Ideograph}{1,2}/u))?.[0] ?? "";
+  const width = extended ? 20 : BEAM_WIDTH;
   const cacheKey = `${before}|${input}|${after}`;
   const results = model ? learnedCaches.get(model) ?? new Map<string, ZhuyinCandidate[]>() : cache;
   if (model) learnedCaches.set(model, results);
@@ -290,7 +294,7 @@ function decode(keys: string, context?: ZhuyinContext, model?: ZhuyinLanguageMod
         const right = match.end === input.length ? boundaryScore(phraseCounts, candidateText, after) : 0;
         let language = prefix.language;
         if (model) {
-          const leftContext = (prefix.text || before).slice(-2);
+          const leftContext = extended ? (before + prefix.text).slice(-3) : (prefix.text || before).slice(-2);
           const rightContext = match.end === input.length ? after : "";
           const key = leftContext + "|" + match.entry.text + "|" + rightContext;
           let increment = wordScores.get(key);
@@ -311,11 +315,11 @@ function decode(keys: string, context?: ZhuyinContext, model?: ZhuyinLanguageMod
           strongestWord: Math.max(prefix.strongestWord, match.length > 1 ? match.entry.frequency : 0),
           missingTones: prefix.missingTones + match.missingTones,
           impliedSplits: prefix.impliedSplits + match.splits,
-        });
+        }, width);
       }
     }
   }
-  const result = (states[input.length] ?? []).slice(0, model ? BEAM_WIDTH : 5)
+  const result = (states[input.length] ?? []).slice(0, model ? width : 5)
     .map(({ language: _, ...candidate }) => candidate);
   if (results.size >= CACHE_LIMIT) {
     const first = results.keys().next().value;

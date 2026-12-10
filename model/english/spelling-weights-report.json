@@ -1,0 +1,7 @@
+{
+  "trainingSentences": 249614,
+  "ambiguousCases": 36901,
+  "rankComparisons": 58486,
+  "sourceSha256": "f891800c856ebcf4f68f51c372a47db4345ca3103e72fc118912722c05d5cb14",
+  "sha256": "da7b48569387a439fdd9cf6b2269f40e065d8ad5bb227bdceb9dbd009a13214b"
+}

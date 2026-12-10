@@ -5,7 +5,8 @@ import type { AnalysisOptions, Suggestion, TextRange } from "./types";
 import { MAX_SUGGESTIONS } from "./types";
 import { decodePhonetic, decodeRankedZhuyin, decodeZhuyin, toPhonetic, type ZhuyinCandidate } from "./zhuyin";
 import { normalizeKeys } from "./zhuyin-keys";
-import type { ZhuyinLanguageModel } from "./zhuyin-ranking";
+import detector from "../data/zhuyin-detector.json";
+import { keyboardDetectionScore, type ZhuyinLanguageModel } from "./zhuyin-ranking";
 
 type Recovery = Omit<Suggestion, "id" | "original">;
 
@@ -116,6 +117,12 @@ function surroundingText(text: string, start: number, end: number) {
   return { before: text.slice(Math.max(0, start - 4), start), after: text.slice(end, end + 4) };
 }
 
+function isLabeledIdentifier(raw: string, context: ReturnType<typeof surroundingText>): boolean {
+  if (!/^[a-z]+[0-9][a-z0-9-]*[0-9]$/i.test(raw)) return false;
+  return /(?:型號|序號|料號|識別碼)(?:為|是)?[ \t]*$/.test(context.before)
+    || /^[ \t]*(?:型號|序號|料號|識別碼)/.test(context.after);
+}
+
 function asSuggestion(reading: Reading, phonetic = toPhonetic(reading.raw)): Recovery {
   const refined = reading.candidates.map((candidate) => refineChineseCandidate(candidate.text));
   const replacements = [...new Set(refined.flat())].slice(0, 5);
@@ -150,17 +157,27 @@ function contextualKeyboardRuns(
     const leftHan = /[一-鿿]/.test(left);
     const rightHan = /[一-鿿]/.test(right);
     const marked = raw.match(/[3467]/g)?.length ?? 0;
-    // Without tone keys, only consider a single lowercase chunk between
-    // Han characters, and require corroborating trigrams on both sides.
+    const learnedDetection = model.fourgram !== undefined;
+    if (learnedDetection && isLabeledIdentifier(raw, context)) continue;
+    // Only contextual candidates without definite English or identifier evidence
+    // reach the detector. Standalone fragments still use the conservative path.
     if ((!leftHan && !rightHan) || isLiteral(raw)
-      || (marked === 0 && (!leftHan || !rightHan || !/^[a-z0-9,;./-]{5,}$/.test(raw)))
+      || (marked === 0 && (!/^[a-z0-9,;./-]{5,}$/.test(raw) || (!learnedDetection && (!leftHan || !rightHan))))
       || tokens.some(token => /^\d+$/.test(token) && !numericSyllable.test(token))
       || (tokens.length > 1 && tokens.some(token => token.length > 4 || /[A-Z]/.test(token)))
       || (tokens.length === 1 && hasEnglishEvidence(raw))) continue;
-    const candidates = decodeRankedZhuyin(raw, context, model)
-      .filter(candidate => (marked === 0 || candidate.missingTones === 0) && candidate.impliedSplits === 0
-        && candidate.syllables >= 2 && candidate.score / candidate.syllables >= -4.6
+    const ranked = decodeRankedZhuyin(raw, context, model)
+      .filter(candidate => candidate.syllables >= 2
         && (tokens.length === 1 || candidate.syllables === tokens.length));
+    const leading = ranked[0];
+    if (learnedDetection && leading
+      && keyboardDetectionScore(model, raw, leading, context) >= detector.threshold) {
+      readings.push({ start, end, raw, candidates: ranked });
+      if (readings.length >= MAX_SUGGESTIONS) break;
+      continue;
+    }
+    const candidates = ranked.filter(candidate => (marked === 0 || candidate.missingTones === 0)
+      && candidate.impliedSplits === 0 && candidate.score / candidate.syllables >= -4.6);
     const top = candidates[0];
     if (!top) continue;
     if (marked === 0) {
@@ -213,6 +230,7 @@ export function recoverKeyboard(
     const raw = token[0];
     const end = index + raw.length;
     if (isProtected({ start: index, end }, protectedText)) return false;
+    if (model?.fourgram && mode === "auto" && isLabeledIdentifier(raw, surroundingText(keys, index, end))) return false;
     // Leave contractions, identifiers containing underscores, and accented
     // Latin words intact rather than converting a substring of them.
     if (/[_'’\p{Script=Latin}]/u.test(keys[index - 1] ?? "")

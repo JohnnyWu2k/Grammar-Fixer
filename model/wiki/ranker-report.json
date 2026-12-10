@@ -1,0 +1,22 @@
+{
+  "trainSentences": 500000,
+  "sampledSpans": 41648,
+  "examples": 50341,
+  "positiveExamples": 33275,
+  "coefficientCount": 22,
+  "seed": 834978,
+  "calibration": {
+    "split": "dev",
+    "cleanBudget": 50,
+    "extraBudget": 100,
+    "selected": {
+      "minimumMargin": 2.5,
+      "minimumScore": 2.6,
+      "clean": 50,
+      "extra": 57,
+      "hits": 4774
+    }
+  },
+  "weightsBytes": 38214,
+  "weightsSha256": "68290b5554420d08320543a8e60ba42ecaab5a52ecce4c852eabf9f50d73e93e"
+}

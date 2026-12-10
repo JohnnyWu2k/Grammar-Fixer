@@ -453,6 +453,11 @@ export function mountApp(): void {
     options.homophoneModel = modelControl.checked;
     refresh(0);
   });
+  const zhuyinModelControl = required<HTMLInputElement>("#zhuyin-model");
+  zhuyinModelControl.addEventListener("change", () => {
+    options.zhuyinModel = zhuyinModelControl.checked;
+    refresh(0);
+  });
   const englishModelControl = required<HTMLInputElement>("#english-model");
   englishModelControl.addEventListener("change", () => {
     options.englishModel = englishModelControl.checked;

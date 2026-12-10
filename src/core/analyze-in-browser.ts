@@ -1,57 +1,60 @@
-import { readEnglishModel, type EnglishModel } from "./english-context";
+import { readEnglishModel } from "./english-context";
 import { analyze } from "./analyze";
 import { mayNeedZhuyinDictionary } from "./keyboard-recovery";
 import { protectedRanges } from "./protected";
 import type { AnalysisOptions, AnalysisResult } from "./types";
-import { readWikiModel, type WikiModel } from "./wiki-context";
+import { readWikiModel } from "./wiki-context";
 import { installZhuyinDictionary } from "./zhuyin";
+import { withZhuyinFourgrams } from "./zhuyin-ranking";
 
 let load: Promise<void> | undefined;
 let retryAfter = 0;
-let wikiLoad: Promise<WikiModel | undefined> | undefined;
-let wikiRetryAfter = 0;
-let englishLoad: Promise<EnglishModel | undefined> | undefined;
-let englishRetryAfter = 0;
+function cachedModel<T>(request: () => Promise<T>) {
+  let current: Promise<T | undefined> | undefined;
+  let retryAfter = 0;
+  return () => {
+    if (Date.now() < retryAfter) return undefined;
+    current ??= request().catch(() => {
+      retryAfter = Date.now() + 5_000;
+      current = undefined;
+      return undefined;
+    });
+    return current;
+  };
+}
 
-function loadEnglishModel() {
-  englishLoad ??= fetch(new URL("../data/english-context.bin", import.meta.url), {
+async function fetchModel(url: URL) {
+  // Static versioned data only. The draft never appears in the request.
+  const response = await fetch(url, {
     credentials: "omit",
     redirect: "error",
     signal: AbortSignal.timeout(8_000),
-  }).then(async response => {
-    if (!response.ok) throw Error("Unable to fetch the English context model");
-    return readEnglishModel(await response.arrayBuffer());
-  }).catch(() => {
-    englishRetryAfter = Date.now() + 5_000;
-    englishLoad = undefined;
-    return undefined;
   });
-  return englishLoad;
+  if (!response.ok) throw Error("Unable to fetch the local model");
+  return response.arrayBuffer();
 }
 
-function loadWikiModel() {
-  wikiLoad ??= fetch(new URL("../data/wiki-context.bin", import.meta.url), {
-    credentials: "omit",
-    redirect: "error",
-    signal: AbortSignal.timeout(8_000),
-  }).then(async response => {
-    if (!response.ok) throw Error("Unable to fetch context model");
-    return readWikiModel(await response.arrayBuffer());
-  }).catch(() => {
-    wikiRetryAfter = Date.now() + 5_000;
-    wikiLoad = undefined;
-    return undefined;
-  });
-  return wikiLoad;
-}
+const loadEnglishModel = cachedModel(async () =>
+  readEnglishModel(await fetchModel(new URL("../data/english-context.bin", import.meta.url))));
+const loadWikiModel = cachedModel(async () =>
+  readWikiModel(await fetchModel(new URL("../data/wiki-context.bin", import.meta.url))));
+const loadZhuyinModel = cachedModel(async () => {
+  const [wiki, fourgrams] = await Promise.all([
+    loadWikiModel(),
+    fetchModel(new URL("../data/zhuyin-fourgrams.bin", import.meta.url)),
+  ]);
+  if (!wiki) throw Error("Unable to load the Zhuyin context model");
+  return withZhuyinFourgrams(wiki, fourgrams);
+});
 
 export async function analyzeInBrowser(text: string, options: AnalysisOptions): Promise<AnalysisResult> {
   const needsZhuyin = options.mode !== "english"
     && mayNeedZhuyinDictionary(text, options.mode, protectedRanges(text));
   const needsContext = options.homophoneModel && options.mode !== "english" && /[一-鿿]{3}/.test(text);
-  const wiki = (needsZhuyin || needsContext) && Date.now() >= wikiRetryAfter ? loadWikiModel() : undefined;
+  const wiki = needsContext ? loadWikiModel() : undefined;
+  const zhuyin = options.zhuyinModel && needsZhuyin ? loadZhuyinModel() : undefined;
   const english = options.englishModel && options.mode !== "zhuyin"
-    && /[A-Za-z]{2}/.test(text) && Date.now() >= englishRetryAfter ? loadEnglishModel() : undefined;
+    && /[A-Za-z]{2}/.test(text) ? loadEnglishModel() : undefined;
   if (needsZhuyin && Date.now() >= retryAfter) {
     // A versioned static asset; no user text is included in the request.
     load ??= fetch(new URL("../data/mcbopomofo.generated.txt", import.meta.url), {
@@ -72,6 +75,6 @@ export async function analyzeInBrowser(text: string, options: AnalysisOptions): 
     });
     await load;
   }
-  const model = await wiki;
-  return analyze(text, options, model?.suggest, needsZhuyin ? model : undefined, await english);
+  const [context, keyboard, englishContext] = await Promise.all([wiki, zhuyin, english]);
+  return analyze(text, options, context?.suggest, keyboard, englishContext);
 }

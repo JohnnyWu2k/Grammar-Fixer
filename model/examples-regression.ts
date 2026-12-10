@@ -4,6 +4,7 @@ import { analyze } from "../src/core/analyze";
 import { applyEdits } from "../src/core/edits";
 import { readEnglishModel } from "../src/core/english-context";
 import { readWikiModel } from "../src/core/wiki-context";
+import { withZhuyinFourgrams } from "../src/core/zhuyin-ranking";
 import { installZhuyinDictionary } from "../src/core/zhuyin";
 import { toKeys } from "../src/core/zhuyin-keys";
 import { MISSPELLINGS } from "../src/data/english";
@@ -12,6 +13,8 @@ import { createExampleGenerator } from "../src/ui/examples";
 
 await Bun.file(new URL("../src/data/mcbopomofo.generated.txt", import.meta.url)).text().then(installZhuyinDictionary);
 const model = readWikiModel(await Bun.file(new URL("../src/data/wiki-context.bin", import.meta.url)).arrayBuffer());
+const keyboardModel = withZhuyinFourgrams(model,
+  await Bun.file(new URL("../src/data/zhuyin-fourgrams.bin", import.meta.url)).arrayBuffer());
 const englishModel = readEnglishModel(await Bun.file(new URL("../src/data/english-context.bin", import.meta.url)).arrayBuffer());
 const sceneWords = new Set("你好 大家好 您好 今天天氣很好 幸會 好久不見 抱歉 對不起 不好意思 我遲到了 我快到了 等我一下 謝謝你 太好了 收到了 辛苦你了 沒問題 真的很棒 謝謝".split(" "));
 const readings = new Map<string,string>();
@@ -47,7 +50,7 @@ for (;;) {
   if (kind === "zhuyin") expected = expected.replace(/(?<=，)[^。]+/, keyWord);
   expected = expected.replace(/[A-Za-z]+/g, word => MISSPELLINGS[word] ?? word)
     .replace(/\bi has\b/g,"I have").replaceAll("以經","已經").replaceAll("因該","應該");
-  const edits = analyze(text,{ mode,spacing:false,homophoneModel:true }, model.suggest, model, englishModel).suggestions;
+  const edits = analyze(text,{ mode,spacing:false,homophoneModel:true }, model.suggest, keyboardModel, englishModel).suggestions;
   const actual = applyEdits(text, edits.map(s => {
     const intended = readings.get(s.original.replaceAll(" ", ""));
     return {...s,replacement: intended && s.replacements.includes(intended) ? intended : s.replacements[0]!};

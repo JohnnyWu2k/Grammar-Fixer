@@ -19,6 +19,8 @@ test("learned English respects protected text, possessive have, and explicit lan
   for (const text of [
     "`The company had open a branch in London.`", "They have work to do before sunset.",
     "The company had opened a branch in London.",
+    "If I were lucky, I would be done before noon.",
+    "The children hope to be invited to the event.",
   ]) expect(analyze(text, options, undefined, undefined, model).suggestions).toEqual([]);
   expect(analyze("The company had open a branch in London.", { mode: "zhuyin", spacing: false },
     undefined, undefined, model).suggestions.filter(item => item.category === "grammar")).toEqual([]);

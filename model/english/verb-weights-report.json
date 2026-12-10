@@ -1,0 +1,12 @@
+{
+  "trainingSentences": 1000000,
+  "epochs": 2,
+  "maskedVerbPositions": 4277384,
+  "alternativesSeen": 19244498,
+  "buckets": 1048576,
+  "scale": 256,
+  "baseSha256": "d967cfe12c1447f3f412a0f0270407f16c476c83afbc4f6e173a4f73d708f1b7",
+  "sourceSha256": "f891800c856ebcf4f68f51c372a47db4345ca3103e72fc118912722c05d5cb14",
+  "bytes": 5760399,
+  "sha256": "5ba7ad8ac4ab05a952b84f81d7d87328e6f0e565ccb9e0d5c4b6ebbe888750e9"
+}
