@@ -2,14 +2,55 @@ import { analyze } from "./analyze";
 import { mayNeedZhuyinDictionary } from "./keyboard-recovery";
 import { protectedRanges } from "./protected";
 import type { AnalysisOptions, AnalysisResult } from "./types";
+import { readWikiModel } from "./wiki-context";
 import { installZhuyinDictionary } from "./zhuyin";
+import { withZhuyinFourgrams } from "./zhuyin-ranking";
 
 let load: Promise<void> | undefined;
 let retryAfter = 0;
+function cachedModel<T>(request: () => Promise<T>) {
+  let current: Promise<T | undefined> | undefined;
+  let retryAfter = 0;
+  return () => {
+    if (Date.now() < retryAfter) return undefined;
+    current ??= request().catch(() => {
+      retryAfter = Date.now() + 5_000;
+      current = undefined;
+      return undefined;
+    });
+    return current;
+  };
+}
+
+async function fetchModel(url: URL) {
+  // Static versioned data only. The draft never appears in the request.
+  const response = await fetch(url, {
+    credentials: "omit",
+    redirect: "error",
+    signal: AbortSignal.timeout(8_000),
+  });
+  if (!response.ok) throw Error("Unable to fetch the local model");
+  return response.arrayBuffer();
+}
+
+const loadWikiModel = cachedModel(async () =>
+  readWikiModel(await fetchModel(new URL("../data/wiki-context.bin", import.meta.url))));
+const loadZhuyinModel = cachedModel(async () => {
+  const [wiki, fourgrams] = await Promise.all([
+    loadWikiModel(),
+    fetchModel(new URL("../data/zhuyin-fourgrams.bin", import.meta.url)),
+  ]);
+  if (!wiki) throw Error("Unable to load the Zhuyin context model");
+  return withZhuyinFourgrams(wiki, fourgrams);
+});
 
 export async function analyzeInBrowser(text: string, options: AnalysisOptions): Promise<AnalysisResult> {
-  if (options.mode !== "english" && Date.now() >= retryAfter
-    && mayNeedZhuyinDictionary(text, options.mode, protectedRanges(text))) {
+  const needsZhuyin = options.mode !== "english"
+    && mayNeedZhuyinDictionary(text, options.mode, protectedRanges(text));
+  const needsContext = options.homophoneModel && options.mode !== "english" && /[一-鿿]{3}/.test(text);
+  const wiki = needsContext ? loadWikiModel() : undefined;
+  const zhuyin = options.zhuyinModel && needsZhuyin ? loadZhuyinModel() : undefined;
+  if (needsZhuyin && Date.now() >= retryAfter) {
     // A versioned static asset; no user text is included in the request.
     load ??= fetch(new URL("../data/mcbopomofo.generated.txt", import.meta.url), {
       credentials: "omit",
@@ -29,5 +70,6 @@ export async function analyzeInBrowser(text: string, options: AnalysisOptions): 
     });
     await load;
   }
-  return analyze(text, options);
+  const [context, keyboard] = await Promise.all([wiki, zhuyin]);
+  return analyze(text, options, { homophones: context?.suggest, zhuyin: keyboard });
 }

@@ -448,6 +448,16 @@ export function mountApp(): void {
     refresh(0);
   });
   undo.addEventListener("click", () => restore("undo"));
+  const homophoneModelControl = required<HTMLInputElement>("#homophone-model");
+  homophoneModelControl.addEventListener("change", () => {
+    options.homophoneModel = homophoneModelControl.checked;
+    refresh(0);
+  });
+  const zhuyinModelControl = required<HTMLInputElement>("#zhuyin-model");
+  zhuyinModelControl.addEventListener("change", () => {
+    options.zhuyinModel = zhuyinModelControl.checked;
+    refresh(0);
+  });
   recheck.addEventListener("click", () => {
     if (localAnalysisPaused) return;
     state.resetIgnored();

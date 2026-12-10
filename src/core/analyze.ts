@@ -1,3 +1,5 @@
+import type { WikiModel } from "./wiki-context";
+import type { ZhuyinLanguageModel } from "./zhuyin-ranking";
 import { findChineseCorrections } from "./chinese";
 import { findEnglishGrammar } from "./english-grammar";
 import { recoverKeyboard } from "./keyboard-recovery";
@@ -10,6 +12,10 @@ import {
 } from "./types";
 
 type Draft = Omit<Suggestion, "id" | "original">;
+interface LocalModels {
+  homophones?: WikiModel["suggest"];
+  zhuyin?: ZhuyinLanguageModel;
+}
 
 const silentH = /^(?:honest|honor|honour|hour|heir)/i;
 const consonantVowels = /^(?:universit|uniform|unique|union|units?$|united|unicorn|users?$|use(?:s|d|ful)?$|usual|european|one(?:$|s$)|once$)/i;
@@ -30,7 +36,7 @@ function takesAn(word: string): boolean | undefined {
 }
 
 export function analyze(
-  text: string, options: AnalysisOptions = { mode: "auto", spacing: false },
+  text: string, options: AnalysisOptions = { mode: "auto", spacing: false }, models: LocalModels = {},
 ): AnalysisResult {
   if (text.length > MAX_TEXT_LENGTH) throw new Error("Text exceeds the analysis limit.");
   if (!["auto", "english", "zhuyin"].includes(options.mode)) throw new Error("Unknown analysis mode.");
@@ -40,7 +46,7 @@ export function analyze(
     if (drafts.length < 500 && !isProtected(draft, protectedText)) drafts.push(draft);
   };
   if (options.mode !== "english") {
-    drafts.push(...recoverKeyboard(text, options.mode, protectedText));
+    drafts.push(...recoverKeyboard(text, options.mode, protectedText, options.zhuyinModel ? models.zhuyin : undefined));
     for (const correction of findChineseCorrections(text, protectedText)) add(correction);
   }
   if (options.mode !== "zhuyin") {
@@ -114,12 +120,20 @@ export function analyze(
     if (!resolved.some((item) => overlaps(item, draft)
       || (item.start === draft.start && item.end === draft.end))) resolved.push(draft);
   }
+  let modelLimited = false;
+  if (options.homophoneModel && options.mode !== "english" && models.homophones && resolved.length < MAX_SUGGESTIONS) {
+    for (const draft of models.homophones(text)) {
+      if (isProtected(draft, protectedText) || resolved.some(item => overlaps(item, draft))) continue;
+      if (resolved.length >= MAX_SUGGESTIONS) { modelLimited = true; break; }
+      resolved.push(draft);
+    }
+  }
   resolved.sort((a, b) => a.start - b.start || a.end - b.end);
   return {
     suggestions: resolved.slice(0, MAX_SUGGESTIONS).map((draft) => ({
       ...draft, original: text.slice(draft.start, draft.end),
       id: `${draft.category}:${draft.start}:${draft.end}`,
     })),
-    limited: resolved.length > MAX_SUGGESTIONS || drafts.length >= 500,
+    limited: modelLimited || resolved.length > MAX_SUGGESTIONS || drafts.length >= 500,
   };
 }
