@@ -1,0 +1,24 @@
+{
+  "format_version": 1,
+  "artifact_url": "https://raw.githubusercontent.com/JohnnyWu2k/Grammend/9aef52091c6587e377a88c81813434735d9c6fc6/agreement-4m.jsonl.gz",
+  "sha256": "aad2e50cd89301945c76a7eb215dbc00b51a0b2418fa46205fa1a7200d18f913",
+  "bytes": 93393959,
+  "rows": 4000000,
+  "category": {
+    "agreement": 4000000
+  },
+  "label": {
+    "edit": 2000000,
+    "keep": 2000000
+  },
+  "origin": {
+    "synthetic": 4000000
+  },
+  "license": {
+    "MIT": 4000000
+  },
+  "split": {
+    "dev": 250000,
+    "train": 3750000
+  }
+}
