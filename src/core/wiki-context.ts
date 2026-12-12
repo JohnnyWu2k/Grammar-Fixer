@@ -1,3 +1,4 @@
+import { reviewScore, reviewThreshold } from "./review-confidence";
 import type { ZhuyinLanguageModel } from "./zhuyin-ranking";
 import type { Suggestion } from "./types";
 import { homophoneFeatures, homophonePolicy, homophoneScore, type HomophoneEvidence } from "./wiki-homophone-ranker";
@@ -93,9 +94,12 @@ export function readWikiModel(buffer: ArrayBuffer, options: { legacy?: boolean }
     }
   }
 
+  const context = {bigram: pair, trigram: triple};
+
   function* suggestTrained(text: string): Generator<Draft> {
-    for (const { start, replacement, score, margin } of rankHomophones(text)) {
-      if (score < homophonePolicy.minimumScore || margin < homophonePolicy.minimumMargin) continue;
+    for (const candidate of rankHomophones(text)) {
+      if (reviewScore(text, candidate, context) < reviewThreshold) continue;
+      const { start, replacement } = candidate;
       yield { start, end: start + 1, replacements: [replacement], category: "chinese",
         confidence: "medium", reviewOnly: true, message: MSG };
     }

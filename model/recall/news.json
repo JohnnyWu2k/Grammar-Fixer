@@ -1,0 +1,9 @@
+{
+  "archive": "70ce7a0b130f78fa81ce996c7189b6a3a923d4c7977a2cee24e565239468ba59",
+  "sha256": "5b774b944230a7fd2f44f276bb41cd21cb95ae21bedf20db7abd6091ab0b9254",
+  "articles": 8703,
+  "counts": {
+    "train": 36909,
+    "dev": 4124
+  }
+}

@@ -22,3 +22,19 @@ test("the trained model can propose a same-tone character absent from the phrase
 test("rejects a truncated model before looking up weights", () => {
   expect(() => readWikiModel(bytes.slice(0, bytes.byteLength - 1))).toThrow("Invalid context model length");
 });
+
+test("contextual confidence recovers lower-scored alternatives and keeps them review-only", () => {
+  for (const [typo, original, replacement] of [
+    ["這份報告需要重心檢查。", "心", "新"],
+    ["他很關心環境保戶的問題。", "戶", "護"],
+  ] as const) {
+    const suggestions = [...model.suggest(typo)];
+    expect(suggestions).toHaveLength(1);
+    expect(suggestions[0]).toMatchObject({
+      start: typo.lastIndexOf(original), replacements: [replacement], reviewOnly: true,
+    });
+    const fixed = typo.slice(0, suggestions[0]!.start) + replacement + typo.slice(suggestions[0]!.end);
+    expect([...model.suggest(fixed)]).toHaveLength(0);
+    expect(analyze("`" + typo + "`", options, model.suggest).suggestions).toHaveLength(0);
+  }
+});

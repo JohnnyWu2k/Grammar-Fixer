@@ -1,0 +1,3 @@
+{"threshold":1.8,"clean":130,"extra":186,"hits":6754}
+{"name":"linear","first":6871,"any":6902,"errors":9890,"correctOnly":6837,"flagged":109,"clean":10000}
+{"name":"trees","first":8140,"any":8176,"errors":9890,"correctOnly":8100,"flagged":95,"clean":10000}

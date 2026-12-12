@@ -1,6 +1,6 @@
 const root = new URL("../", import.meta.url);
 
-export async function benchmark(split: "dev" | "test", homophones: ReadonlyMap<string, string>,
+export async function benchmark(split: "train" | "dev" | "test", homophones: ReadonlyMap<string, string>,
   source = new URL(".corpus/sentences.tsv.gz", root)) {
   // The seeded error generation and denominator are unchanged from 697aef4.
   let state = 93745;

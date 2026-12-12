@@ -145,3 +145,12 @@ Customs Administration, Ministry of Finance, press releases
 https://data.gov.tw/dataset/95226
 Texts were filtered, segmented, deduplicated and used to train statistical tables.
 Individual sources are listed in model/public/sources.json. No endorsement is implied.
+
+Homophone review confidence model
+維基新聞 (Wikinews) and its contributors, https://zh.wikinews.org/
+Text released under Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+See wikinews-revisions.txt.gz for source revisions and their author histories.
+The training process extracted plain text, converted it to Taiwan traditional
+Chinese, filtered and deduplicated sentences and generated homophone errors.
+Attribution does not imply endorsement or verification of this model.

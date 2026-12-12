@@ -1,0 +1,37 @@
+{
+  "criminal": {
+    "hits": 150,
+    "errors": 175,
+    "clean": 175,
+    "flagged": 7,
+    "digest": "fffda2f89d680e92ea106267607e5912ba7c93929abc07388cc071992fa665e2"
+  },
+  "civil": {
+    "hits": 17,
+    "errors": 23,
+    "clean": 23,
+    "flagged": 0,
+    "digest": "8a221a39c7008021be41d0b4b259ec331869744fd4146c2a1e2ea9d6a0d58cc6"
+  },
+  "administrative": {
+    "hits": 51,
+    "errors": 57,
+    "clean": 57,
+    "flagged": 0,
+    "digest": "ee32be6e9862a2da818cfbb1c4b5553340f62587640f5dc052836044e5db2628"
+  },
+  "exams": {
+    "hits": 471,
+    "errors": 543,
+    "clean": 543,
+    "flagged": 5,
+    "digest": "05beaa393660400016d760de429bf8c51695310f261b96b4b9c8fb1dc7b207a3"
+  },
+  "government": {
+    "hits": 4235,
+    "errors": 4612,
+    "clean": 4612,
+    "flagged": 15,
+    "digest": "a4f7affa3850dbc456857e9c3b3f02fd894ba9c034cb37056ae37f72ccc7504a"
+  }
+}
