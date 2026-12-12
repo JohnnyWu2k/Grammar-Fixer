@@ -13,10 +13,13 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "model/wiki"))
 from train import build_readings, DATA, HAN_RUN
 
-LEGAL = os.environ.get("GRAMMEND_LEGAL") == "1"
+from corpus_parts import checksum, read_rows
+
+PUBLIC = os.environ.get("GRAMMEND_PUBLIC") == "1"
+LEGAL = PUBLIC or os.environ.get("GRAMMEND_LEGAL") == "1"
 EXAMS = LEGAL or os.environ.get("GRAMMEND_EXAMS") == "1"
 TAIWAN = os.environ.get("GRAMMEND_TAIWAN") == "1"
-RUN = "legal" if LEGAL else "exams" if EXAMS else "taiwan" if TAIWAN else "expanded"
+RUN = "public" if PUBLIC else "legal" if LEGAL else "exams" if EXAMS else "taiwan" if TAIWAN else "expanded"
 WORK = ROOT / "model/.corpus" / RUN
 if TAIWAN or EXAMS:
     WORK /= "combined"
@@ -25,12 +28,11 @@ if TAIWAN or EXAMS:
 def characters():
     report = json.loads((WORK / "corpus.json").read_text())
     corpus = WORK / "sentences.tsv.gz"
-    with corpus.open("rb") as f:
-        if hashlib.file_digest(f, "sha256").hexdigest() != report["sha256"]:
-            raise ValueError("Corpus fingerprint mismatch")
+    if checksum(corpus) != report["sha256"]:
+        raise ValueError("Corpus fingerprint mismatch")
     result = bytearray()
     training = 0
-    with gzip.open(corpus, "rt") as source:
+    with read_rows(corpus) as source:
         for line in source:
             if line.startswith("train\t"):
                 runs = HAN_RUN.findall(line.split("\t", 2)[2])

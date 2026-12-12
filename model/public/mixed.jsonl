@@ -1,0 +1,12 @@
+{"name":"test","version":"rules","hits":2,"errors":9890,"misses":9888,"falseClean":28,"clean":10000,"extra":34}
+{"name":"test","version":"v2","hits":13,"errors":9890,"misses":9877,"falseClean":41,"clean":10000,"extra":45}
+{"name":"test","version":"wiki","hits":4942,"errors":9890,"misses":4948,"falseClean":64,"clean":10000,"extra":83}
+{"name":"test","version":"trained","hits":4176,"errors":9890,"misses":5714,"falseClean":34,"clean":10000,"extra":54}
+{"name":"handwritten","version":"rules","hits":6,"errors":13,"misses":7,"falseClean":0,"clean":16,"extra":1}
+{"name":"handwritten","version":"v2","hits":7,"errors":13,"misses":6,"falseClean":0,"clean":16,"extra":1}
+{"name":"handwritten","version":"wiki","hits":6,"errors":13,"misses":7,"falseClean":0,"clean":16,"extra":1}
+{"name":"handwritten","version":"trained","hits":6,"errors":13,"misses":7,"falseClean":0,"clean":16,"extra":1}
+{"name":"handwritten-han-only","version":"rules","hits":2,"errors":9,"misses":7,"falseClean":0,"clean":11,"extra":0}
+{"name":"handwritten-han-only","version":"v2","hits":3,"errors":9,"misses":6,"falseClean":0,"clean":11,"extra":0}
+{"name":"handwritten-han-only","version":"wiki","hits":2,"errors":9,"misses":7,"falseClean":0,"clean":11,"extra":0}
+{"name":"handwritten-han-only","version":"trained","hits":2,"errors":9,"misses":7,"falseClean":0,"clean":11,"extra":0}

@@ -1,7 +1,5 @@
 """Fit a same-tone correction ranker from the established Wikipedia training split."""
 from collections import Counter
-from gzip import open as gzip_open
-from hashlib import file_digest
 import json
 import math
 import os
@@ -15,11 +13,14 @@ os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[2]
-LEGAL = os.environ.get("GRAMMEND_LEGAL") == "1"
+from corpus_parts import checksum, read_rows
+
+PUBLIC = os.environ.get("GRAMMEND_PUBLIC") == "1"
+LEGAL = PUBLIC or os.environ.get("GRAMMEND_LEGAL") == "1"
 EXAMS = LEGAL or os.environ.get("GRAMMEND_EXAMS") == "1"
 TAIWAN = os.environ.get("GRAMMEND_TAIWAN") == "1"
 EXPANDED = EXAMS or TAIWAN or os.environ.get("GRAMMEND_EXPANDED") == "1"
-DIRECTORY = "legal/combined" if LEGAL else "exams/combined" if EXAMS else "taiwan/combined" if TAIWAN else "expanded" if EXPANDED else ""
+DIRECTORY = "public/combined" if PUBLIC else "legal/combined" if LEGAL else "exams/combined" if EXAMS else "taiwan/combined" if TAIWAN else "expanded" if EXPANDED else ""
 CORPUS = ROOT / "model/.corpus" / DIRECTORY / "sentences.tsv.gz"
 OUTPUT = ROOT / "src/data/wiki-homophone-ranker.json"
 MODEL = ROOT / "src/data/wiki-context.bin"
@@ -55,7 +56,7 @@ def training_evidence(groups, pairs, triples, rng):
         exact_triples = dict(zip(triples, np.load(CORPUS.parent / "counts-3.npy").tolist(), strict=True))
     samples = []
     train_count = 0
-    with gzip_open(CORPUS, "rt", encoding="utf-8") as corpus:
+    with read_rows(CORPUS) as corpus:
         for line in corpus:
             split, _, sentence = line.rstrip("\n").split("\t", 2)
             if split != "train":
@@ -168,15 +169,16 @@ def fit(features, labels):
 
 def main():
     report = "model/expanded/zh-corpus.json" if EXPANDED else "model/wiki/corpus-report.json"
-    if LEGAL:
+    if PUBLIC:
+        report = "model/public/combined.json"
+    elif LEGAL:
         report = "model/legal/combined.json"
     elif EXAMS:
         report = "model/exams/combined.json"
     elif TAIWAN:
         report = "model/taiwan/combined.json"
     expected = json.loads((ROOT / report).read_text())
-    with CORPUS.open("rb") as source:
-        actual_hash = file_digest(source, "sha256").hexdigest()
+    actual_hash = checksum(CORPUS)
     if actual_hash != expected["sha256"]:
         raise ValueError(f"Corpus does not match the established split: {actual_hash}")
     groups, pairs, triples = read_count_tables()

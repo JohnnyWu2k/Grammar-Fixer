@@ -8,6 +8,8 @@ import sys
 HERE = Path(__file__).resolve().parent
 if sys.argv[1:] == ["--legal"]:
     HERE = HERE.parent / "legal"
+elif sys.argv[1:] == ["--public"]:
+    HERE = HERE.parent / "public"
 RAW = HERE.parent / ".corpus" / HERE.name / "raw"
 RAW.mkdir(parents=True, exist_ok=True)
 sources = json.loads((HERE / "sources.json").read_text())

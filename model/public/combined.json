@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "dev": 26825,
+    "train": 2873114,
+    "test": 33047
+  },
+  "added": {
+    "test": 5410,
+    "train": 117762
+  },
+  "groups": {
+    "A": {
+      "test": 57,
+      "train": 170
+    },
+    "M": {
+      "test": 175,
+      "train": 496
+    },
+    "V": {
+      "test": 23,
+      "train": 12
+    },
+    "2y": {
+      "train": 113,
+      "test": 32
+    },
+    "4y": {
+      "test": 163,
+      "train": 654
+    },
+    "ast": {
+      "train": 551,
+      "test": 131
+    },
+    "joint": {
+      "train": 323,
+      "test": 148
+    },
+    "national": {
+      "train": 639,
+      "test": 69
+    },
+    "law": {
+      "test": 4599,
+      "train": 114659
+    },
+    "agency": {
+      "train": 145,
+      "test": 13
+    }
+  },
+  "sha256": "f96f160527cc036c31dbc7e093a1d3c3f434248c4dedac9bceddd846610d74ed"
+}

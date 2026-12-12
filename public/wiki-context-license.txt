@@ -120,3 +120,28 @@ Taiwan Copyright Act, article 9, paragraph 1, items 1 and 5, and paragraph 2
 https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=9
 Selected official text was segmented, filtered, deduplicated and counted.
 The training source index lists individual URLs. No endorsement is implied.
+
+Courts, examinations and government sources edition
+Judicial Yuan judgment database, criminal, civil and administrative decisions
+https://judgment.judicial.gov.tw/FJUD/default.aspx
+Ministry of Justice, Laws & Regulations Database, constitutional and statutory text
+https://law.moj.gov.tw/api/Ch/Law/JSON
+College Entrance Examination Center, Advanced Subjects Test and former designated-subject examinations
+https://www.ceec.edu.tw/xmfile?xsmsid=0J052427633128416650
+Technological and Vocational Education entrance examinations
+https://www.tcte.edu.tw/index.php?mod=TVETest/down_exam2y
+https://www.tcte.edu.tw/index.php?mod=TVETest/down_exam4y
+Ministry of Examination, national examination question links
+https://data.gov.tw/dataset/170565
+Copyright Act article 9 applies to official judgments, laws and statutory exam items.
+Open Government Data License, version 1.0 (https://data.gov.tw/license)
+Ministry of Digital Affairs, open data, personal data and standards FAQs
+https://data.gov.tw/dataset/175294
+https://data.gov.tw/dataset/175306
+https://data.gov.tw/dataset/175295
+Architecture and Building Research Institute, Ministry of the Interior, materials testing FAQs
+https://data.gov.tw/dataset/22201
+Customs Administration, Ministry of Finance, press releases
+https://data.gov.tw/dataset/95226
+Texts were filtered, segmented, deduplicated and used to train statistical tables.
+Individual sources are listed in model/public/sources.json. No endorsement is implied.
