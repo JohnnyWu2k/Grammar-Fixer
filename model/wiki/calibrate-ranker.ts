@@ -10,7 +10,7 @@ const policy = new URL("../../src/data/wiki-homophone-ranker.json", import.meta.
 const model = readWikiModel(await Bun.file(asset).arrayBuffer());
 const rows = await benchmark("dev", model.homophones);
 const options = { mode: "auto", spacing: false } as const;
-const exams = process.env.GRAMMEND_EXAMS === "1";
+const exams = process.env.GRAMMEND_LEGAL === "1" || process.env.GRAMMEND_EXAMS === "1";
 const margins = exams ? Array.from({ length: 17 }, (_, i) => i / 2) : [0, 0.1, 0.25, 0.5, 0.75, 1, 1.5, 2, 2.5, 3];
 const thresholds = exams ? Array.from({ length: 101 }, (_, i) => (300 + 2 * i) / 100) : Array.from({ length: 66 }, (_, i) => -1 + i / 5);
 const cleanBudget = 50;

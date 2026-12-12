@@ -44,6 +44,8 @@ if (split !== "test" && split !== "dev") throw Error("Use dev or test");
 const frozenPath = split === "test" ? process.env.GRAMMEND_FROZEN_HAN_PAIRS : undefined;
 const frozen = frozenPath ? await Bun.file(frozenPath).text() : undefined;
 const benchmarkDigests = [
+  "7eca9db6e290ae7d92dabc472bf8601e2090d9ddb44bd77b10b857b7feea294c", // National exams
+  "3bc8c5b7bd98a6f7aa41f5aaa3a9e38d8698f664b85cb88e557b75d16c195259", // Constitutional Court
   "b6ff3d87e18e9ebfa4b08d5f442331e482fb88efcff6a7cec6f8bc2433bd9a13", // 115 exam prompts
   "1e3455fc7ae05cc98d46f18a5789270eec9c4529e3be5d97eab48a27432bf953",
   "d9ef5a0ee77bf03f36e21c04a85763d80bdf60f62c6bb2dca3f6db2812577eef",

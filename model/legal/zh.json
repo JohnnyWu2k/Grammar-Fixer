@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "test": 392,
+    "train": 3505
+  },
+  "groups": {
+    "j": {
+      "test": 256,
+      "train": 2798
+    },
+    "e": {
+      "test": 136,
+      "train": 707
+    }
+  },
+  "sha256": "2f3c916ae26227b4b2ef7f8b95e2c3e20919d4252458573d4dcb6d279cfbfb94"
+}

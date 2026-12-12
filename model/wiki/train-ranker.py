@@ -15,10 +15,11 @@ os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[2]
-EXAMS = os.environ.get("GRAMMEND_EXAMS") == "1"
+LEGAL = os.environ.get("GRAMMEND_LEGAL") == "1"
+EXAMS = LEGAL or os.environ.get("GRAMMEND_EXAMS") == "1"
 TAIWAN = os.environ.get("GRAMMEND_TAIWAN") == "1"
 EXPANDED = EXAMS or TAIWAN or os.environ.get("GRAMMEND_EXPANDED") == "1"
-DIRECTORY = "exams/combined" if EXAMS else "taiwan/combined" if TAIWAN else "expanded" if EXPANDED else ""
+DIRECTORY = "legal/combined" if LEGAL else "exams/combined" if EXAMS else "taiwan/combined" if TAIWAN else "expanded" if EXPANDED else ""
 CORPUS = ROOT / "model/.corpus" / DIRECTORY / "sentences.tsv.gz"
 OUTPUT = ROOT / "src/data/wiki-homophone-ranker.json"
 MODEL = ROOT / "src/data/wiki-context.bin"
@@ -167,7 +168,9 @@ def fit(features, labels):
 
 def main():
     report = "model/expanded/zh-corpus.json" if EXPANDED else "model/wiki/corpus-report.json"
-    if EXAMS:
+    if LEGAL:
+        report = "model/legal/combined.json"
+    elif EXAMS:
         report = "model/exams/combined.json"
     elif TAIWAN:
         report = "model/taiwan/combined.json"

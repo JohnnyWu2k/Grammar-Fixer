@@ -3,9 +3,12 @@ import hashlib
 import json
 from pathlib import Path
 import subprocess
+import sys
 
 HERE = Path(__file__).resolve().parent
-RAW = HERE.parent / ".corpus/exams/raw"
+if sys.argv[1:] == ["--legal"]:
+    HERE = HERE.parent / "legal"
+RAW = HERE.parent / ".corpus" / HERE.name / "raw"
 RAW.mkdir(parents=True, exist_ok=True)
 sources = json.loads((HERE / "sources.json").read_text())
 for name, item in sources.items():

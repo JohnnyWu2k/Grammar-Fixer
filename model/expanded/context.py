@@ -13,9 +13,10 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "model/wiki"))
 from train import build_readings, DATA, HAN_RUN
 
-EXAMS = os.environ.get("GRAMMEND_EXAMS") == "1"
+LEGAL = os.environ.get("GRAMMEND_LEGAL") == "1"
+EXAMS = LEGAL or os.environ.get("GRAMMEND_EXAMS") == "1"
 TAIWAN = os.environ.get("GRAMMEND_TAIWAN") == "1"
-RUN = "exams" if EXAMS else "taiwan" if TAIWAN else "expanded"
+RUN = "legal" if LEGAL else "exams" if EXAMS else "taiwan" if TAIWAN else "expanded"
 WORK = ROOT / "model/.corpus" / RUN
 if TAIWAN or EXAMS:
     WORK /= "combined"

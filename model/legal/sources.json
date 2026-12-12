@@ -1,0 +1,1626 @@
+{
+  "j352825": {
+    "year": 115,
+    "label": "115年憲判字第8號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=352825",
+    "sha256": "c5203d10e3e49703b1ac22e16c474c1b5d61008ddabd378f8ab96add45bb62f3",
+    "rows": 72,
+    "split": "test"
+  },
+  "j352187": {
+    "year": 115,
+    "label": "115年憲判字第7號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=352187",
+    "sha256": "8c47dd09315c83f28418fa4962ac92aa68510e79e3ec980ff9cdf59e0470d4ee",
+    "rows": 53,
+    "split": "test"
+  },
+  "j352140": {
+    "year": 115,
+    "label": "115年憲判字第6號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=352140",
+    "sha256": "d20da47cf57efc597e1b03ebbff872a43cfac7cef7d73e8da8a6201c3ce61534",
+    "rows": 25,
+    "split": "test"
+  },
+  "j343661": {
+    "year": 115,
+    "label": "115年憲判字第5號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=343661",
+    "sha256": "6503afa00707ca1928fce78838d29f4a03b4ddf4327a0d73490f3e3d0d86dc38",
+    "rows": 28,
+    "split": "test"
+  },
+  "j351300": {
+    "year": 115,
+    "label": "115年憲判字第4號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=351300",
+    "sha256": "3d07492e643e51498cfdb670420df1304ce0f02098d28b41ab0de1fe3842c9e3",
+    "rows": 13,
+    "split": "test"
+  },
+  "j358150": {
+    "year": 115,
+    "label": "115年憲判字第3號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=358150",
+    "sha256": "5255637b0f2a097c420d15cb607119e07e876a50195528b9cd486e491e2442e6",
+    "rows": 36,
+    "split": "test"
+  },
+  "j343660": {
+    "year": 115,
+    "label": "115年憲判字第2號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=343660",
+    "sha256": "0c13371100423b568a23297b84d12253993d18978c8906e2f1bfa788349452f7",
+    "rows": 20,
+    "split": "test"
+  },
+  "j350743": {
+    "year": 115,
+    "label": "115年憲判字第1號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=350743",
+    "sha256": "a138371c6ff603fe1025b49a6600f820e651cf145a6dff146a3d929d06b1b6a1",
+    "rows": 9,
+    "split": "test"
+  },
+  "e115-00.pdf": {
+    "year": 115,
+    "label": "土地政策",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115140&c=510&s=1504&q=1",
+    "sha256": "8d85607630f304418b37eb2430311ea711a67ea92b1ea494e35a673eca589303",
+    "rows": 14,
+    "split": "test"
+  },
+  "e115-01.pdf": {
+    "year": 115,
+    "label": "交通警察學(包括交通行政與組織、交通法規與執法、交通事故處理與偵查、交通安全策略與宣導)",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115060&c=207&s=0913&q=1",
+    "sha256": "36445100b9d68be957ece557f440efdf9bc919d037f7b21d321fcca45040d859",
+    "rows": 3,
+    "split": "test"
+  },
+  "e115-02.pdf": {
+    "year": 115,
+    "label": "民法物權編概要",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115080&c=426&s=0905&q=1",
+    "sha256": "466188a675ee714b18ee240277ab6ceeefae0780870544b4b07fbe49ca120b4e",
+    "rows": 1,
+    "split": "test"
+  },
+  "e115-03.pdf": {
+    "year": 115,
+    "label": "文化行政與文化法規",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115080&c=312&s=0208&q=1",
+    "sha256": "885a11b1f70b9921e7265ff426de6f699cc441e29675dbfc76d72b9e91dacf01",
+    "rows": 10,
+    "split": "test"
+  },
+  "e115-04.pdf": {
+    "year": 115,
+    "label": "憲法與英文",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115150&c=208&s=0101&q=1",
+    "sha256": "aced0b3f0cc77a6932ff91068b1af2bf60644ca43017b57d09b97fa4321ed8a9",
+    "rows": 4,
+    "split": "test"
+  },
+  "e115-05.pdf": {
+    "year": 115,
+    "label": "建管行政",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115080&c=386&s=3202&q=1",
+    "sha256": "4bea0fbcb71cca0c350e19414a04bdb52919c7be4060cb8bd95778005aeeddf7",
+    "rows": 4,
+    "split": "test"
+  },
+  "e115-06.pdf": {
+    "year": 115,
+    "label": "經濟學研究",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115150&c=206&s=0208&q=1",
+    "sha256": "0d8715b4069049fddd7f78735c797713bd7f063dfabee5b95b257e0db91e9db1",
+    "rows": 14,
+    "split": "test"
+  },
+  "e115-07.pdf": {
+    "year": 115,
+    "label": "社會學",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115120&c=405&s=0801&q=1",
+    "sha256": "51cf25c241d1c3f3ef02cdf3d5606cda9692b7c51b06c02f32dae8c4ac67a3cd",
+    "rows": 6,
+    "split": "test"
+  },
+  "e115-08.pdf": {
+    "year": 115,
+    "label": "施工法（包括土木、建築施工法與工程材料）",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115120&c=108&s=1201&q=1",
+    "sha256": "05541974f303baf0ccde624d67f67fc09e136ca81cb61f945d743ce17a0629fd",
+    "rows": 3,
+    "split": "test"
+  },
+  "e115-09.pdf": {
+    "year": 115,
+    "label": "環境規劃與管理概要",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115190&c=422&s=2303&q=1",
+    "sha256": "85227bd227c0fd96c7c1d4f1c57a64303480ba318f478d16e0459889916db7ef",
+    "rows": 1,
+    "split": "test"
+  },
+  "e115-10.pdf": {
+    "year": 115,
+    "label": "水土保持概要（包括植生工法）",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115190&c=606&s=1809&q=1",
+    "sha256": "121e565f961482645bf7e57ce1800534c90688c376cc38cead8ebb56a62b841f",
+    "rows": 4,
+    "split": "test"
+  },
+  "e115-11.pdf": {
+    "year": 115,
+    "label": "職業安全衛生管理與法規概要（包括應用統計）",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115190&c=437&s=2604&q=1",
+    "sha256": "44760875e7da5b8705777c6e921ec5f687d846ea177b3b544b22aa4a0b58529d",
+    "rows": 5,
+    "split": "test"
+  },
+  "e115-12.pdf": {
+    "year": 115,
+    "label": "心理學",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115190&c=318&s=1001&q=1",
+    "sha256": "fbbf5d97bdc382c7e2888b36665ab1960f78d2be46afe2fcdc15887b78355693",
+    "rows": 4,
+    "split": "test"
+  },
+  "e115-13.pdf": {
+    "year": 115,
+    "label": "教育哲學與比較教育",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115190&c=309&s=1006&q=1",
+    "sha256": "4ddabe2f25611f615eaeacbdf9d8d583a75e67e6f1b14709e0010ea9414780e6",
+    "rows": 1,
+    "split": "test"
+  },
+  "e115-14.pdf": {
+    "year": 115,
+    "label": "新聞學概要",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115080&c=411&s=0314&q=1",
+    "sha256": "f4f5b990933e392a8d3e5e15444c39fc2a221d71721f527fa7c325e924e2dada",
+    "rows": 6,
+    "split": "test"
+  },
+  "e115-15.pdf": {
+    "year": 115,
+    "label": "教育行政學概要",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115040&c=405&s=0704&q=1",
+    "sha256": "a59a5e97494fffbba4d9d333b8394d7e340b6a7e77f0ce706b0e423575ca0847",
+    "rows": 2,
+    "split": "test"
+  },
+  "e115-16.pdf": {
+    "year": 115,
+    "label": "公司法、保險法與證券交易法",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115111&c=305&s=0404&q=1",
+    "sha256": "8637f293ede325c20e5b099b5f51b53e3583ffd06375ece9ebb0eaa2dba2b1fb",
+    "rows": 1,
+    "split": "test"
+  },
+  "e115-17.pdf": {
+    "year": 115,
+    "label": "體育行政與管理",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115190&c=310&s=1008&q=1",
+    "sha256": "021e494d5c2e311100cca973ed7a883c08af826bd0bf34a2fe3bb7fb9c4f3a65",
+    "rows": 5,
+    "split": "test"
+  },
+  "e115-18.pdf": {
+    "year": 115,
+    "label": "公共衛生學研究（包括食品衛生）",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115150&c=101&s=0501&q=1",
+    "sha256": "040d54f94eb819c11007c1c7c616fddbd41cdfc0e6b449359a90ec8d1c10859b",
+    "rows": 8,
+    "split": "test"
+  },
+  "e115-19.pdf": {
+    "year": 115,
+    "label": "公共人力資源管理",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115080&c=318&s=0315&q=1",
+    "sha256": "f1dc8cd7b576ec84559a16260f9507fa5a535ff7b7ac96a0141d10490f778efe",
+    "rows": 3,
+    "split": "test"
+  },
+  "e115-20.pdf": {
+    "year": 115,
+    "label": "強制執行法概要",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115120&c=203&s=0413&q=1",
+    "sha256": "3a88e6ebc38d7f6c18e7bc1291e42a4e8182bb16fa34420f55965aae3808d5a2",
+    "rows": 13,
+    "split": "test"
+  },
+  "e115-21.pdf": {
+    "year": 115,
+    "label": "公共政策",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115190&c=301&s=0507&q=1",
+    "sha256": "33dd564a1f9fadd98b1c23aaaf27d397f1bab3e0a748909c612ad8256bc02518",
+    "rows": 9,
+    "split": "test"
+  },
+  "e115-22.pdf": {
+    "year": 115,
+    "label": "民事訴訟法",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115080&c=321&s=0911&q=1",
+    "sha256": "b8ad6dbcac31f6bf98ceb398f5b4be35f666772e42166bef991c460dea3b3e4e",
+    "rows": 8,
+    "split": "test"
+  },
+  "e115-23.pdf": {
+    "year": 115,
+    "label": "建管行政與法規",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115080&c=391&s=3203&q=1",
+    "sha256": "a628be43d30b0f2d2c9db347dfd42a80e51e213fe9aed65c66db4e12309d4f8e",
+    "rows": 7,
+    "split": "test"
+  },
+  "j355485": {
+    "year": 114,
+    "label": "114年憲判字第1號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=355485",
+    "sha256": "aab508bddad15cb07c0c32d101f3eed008034d0f31c5d5a4ee9a80c92a7ef4a7",
+    "rows": 86,
+    "split": "train"
+  },
+  "e114-00.pdf": {
+    "year": 114,
+    "label": "運輸經濟學概要",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114040&c=408&s=1105&q=1",
+    "sha256": "8910295281f28473b676d4458c6b5f3f683dbafb737da2a2ef8841af7351fdf7",
+    "rows": 3,
+    "split": "train"
+  },
+  "e114-01.pdf": {
+    "year": 114,
+    "label": "商事法",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114160&c=132&s=0513&q=1",
+    "sha256": "84ff74a4c4504c371e9109d02761a471936fd59d128f5898bc5cab91e6b64134",
+    "rows": 6,
+    "split": "train"
+  },
+  "e114-02.pdf": {
+    "year": 114,
+    "label": "財稅法",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114111&c=308&s=0104&q=1",
+    "sha256": "eb3a9e83d1f6c35e8cd87cf055b725e9b22b6a201215441772e840c842ac3619",
+    "rows": 10,
+    "split": "train"
+  },
+  "e114-03.pdf": {
+    "year": 114,
+    "label": "農業發展與政策",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114160&c=136&s=2305&q=1",
+    "sha256": "c213744f85806e79b72e71e7ecbc88dd15f18c3a9c44f9144dd9ee69b1e602aa",
+    "rows": 9,
+    "split": "train"
+  },
+  "e114-04.pdf": {
+    "year": 114,
+    "label": "教育行政學",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114080&c=217&s=0602&q=1",
+    "sha256": "ab1ed44481b6e24887330021720740ffc73289d4d3ac62eff27860579ec68d22",
+    "rows": 9,
+    "split": "train"
+  },
+  "e114-05.pdf": {
+    "year": 114,
+    "label": "新聞學(包括編輯採訪實務與新聞法規)",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114190&c=505&s=0402&q=1",
+    "sha256": "de90a9f2175f2d99cdc819a919cdbfdcea229ea6ba18b67b0855068a24edcff1",
+    "rows": 3,
+    "split": "train"
+  },
+  "e114-06.pdf": {
+    "year": 114,
+    "label": "運動社會學",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114080&c=213&s=0613&q=1",
+    "sha256": "cc6a7f5dec1f14cfa4d3d05a141c16dddc98d6012c69d5303f131a5857ca8b38",
+    "rows": 8,
+    "split": "train"
+  },
+  "e114-07.pdf": {
+    "year": 114,
+    "label": "心理學（包括心理測驗）",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114120&c=102&s=0805&q=1",
+    "sha256": "72c4eaddc7544a8043abaa17e2d0102574f13cf1665dc62a17f3342cfe42e42f",
+    "rows": 3,
+    "split": "train"
+  },
+  "e114-08.pdf": {
+    "year": 114,
+    "label": "環境規劃與管理",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114160&c=185&s=1502&q=1",
+    "sha256": "8cece1fb0f2f3ea9b8307c2d896cb17efea6c8810c14add3d2eebc3fad6ca805",
+    "rows": 5,
+    "split": "train"
+  },
+  "e114-09.pdf": {
+    "year": 114,
+    "label": "農業經濟學",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114080&c=234&s=1202&q=1",
+    "sha256": "ba9c004c80c4a6bbc7541763f40242f5cbd0449ea8d6e066f1ab644acc6c68b0",
+    "rows": 3,
+    "split": "train"
+  },
+  "e114-10.pdf": {
+    "year": 114,
+    "label": "刑事訴訟法與保安處分執行法",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114120&c=102&s=0516&q=1",
+    "sha256": "0742551f226140cf8ddf2246291b64e71715b315dcb52603b0c7b2fbf6575176",
+    "rows": 6,
+    "split": "train"
+  },
+  "e114-11.pdf": {
+    "year": 114,
+    "label": "公共人力資源管理概要",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114080&c=412&s=0319&q=1",
+    "sha256": "893b9b47745a29c26cc3975fcffbc7377a2d8848335aa9e012a605c40678ac52",
+    "rows": 4,
+    "split": "train"
+  },
+  "e114-12.pdf": {
+    "year": 114,
+    "label": "立法程序與技術",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114190&c=315&s=0603&q=1",
+    "sha256": "0930b6bca3589b9ae75a189801225253d40a76ed217d2a4e1abb1bf8a5570cf8",
+    "rows": 6,
+    "split": "train"
+  },
+  "e114-13.pdf": {
+    "year": 114,
+    "label": "引港學（包括海圖應用法、潮流、氣象）",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114050&c=508&s=0906&q=1",
+    "sha256": "124ed6080f725d9fe331d5fef926261695ca02baf24023296a32429ba57c828c",
+    "rows": 2,
+    "split": "train"
+  },
+  "e114-14.pdf": {
+    "year": 114,
+    "label": "教育測驗與統計",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114080&c=212&s=0609&q=1",
+    "sha256": "bc2823a38c15c3de0c06a8c460a353f137bc01f0a02afc0952df7f3629f31d75",
+    "rows": 6,
+    "split": "train"
+  },
+  "e114-15.pdf": {
+    "year": 114,
+    "label": "漁具漁法學概要",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114190&c=428&s=2410&q=1",
+    "sha256": "260dc1d35cac77edcf890169b58fc785ab9a73d11eeaa248fc240dea9684d4e3",
+    "rows": 5,
+    "split": "train"
+  },
+  "e114-16.pdf": {
+    "year": 114,
+    "label": "公共經濟學",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114160&c=132&s=0905&q=1",
+    "sha256": "509d289cac7ffdaed3fd28fc2a548c3dfc8e984c8019580f8b6307b2e8514ed4",
+    "rows": 1,
+    "split": "train"
+  },
+  "e114-17.pdf": {
+    "year": 114,
+    "label": "國際海洋法概要",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114060&c=604&s=0708&q=1",
+    "sha256": "2acadddd3f35ecabd243cd943c528ac8f185b23d436820adea8c8d0f76138ced",
+    "rows": 5,
+    "split": "train"
+  },
+  "e114-18.pdf": {
+    "year": 114,
+    "label": "文化政策與文化研究",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114150&c=202&s=0301&q=1",
+    "sha256": "9dc84b64a8de6a0d6a75fa0cc73bb3f04ef5177671b60ea99149910ec64bfe9c",
+    "rows": 5,
+    "split": "train"
+  },
+  "e114-19.pdf": {
+    "year": 114,
+    "label": "施工法（包括土木、建築施工法與工程材料）",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114120&c=416&s=1201&q=1",
+    "sha256": "1f25e1d5f8cdbcc76059aa28b3fde73a3298aee1a1844dff7ad0bf74c76af0fd",
+    "rows": 6,
+    "split": "train"
+  },
+  "e114-20.pdf": {
+    "year": 114,
+    "label": "國際經濟學(國際貿易理論及實務、國際金融理論)",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114140&c=302&s=1101&q=1",
+    "sha256": "0795b809779115a0e216a606ec99d925bdffb0159c4862df136ad1750026bbb7",
+    "rows": 6,
+    "split": "train"
+  },
+  "e114-21.pdf": {
+    "year": 114,
+    "label": "刑法及犯罪學",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114040&c=804&s=0408&q=1",
+    "sha256": "6e0249e6d6dce9a85ec3a8116890963d4adbef3c8219086bf0d424cf47ae624b",
+    "rows": 7,
+    "split": "train"
+  },
+  "e114-22.pdf": {
+    "year": 114,
+    "label": "新聞學概要",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114190&c=412&s=0403&q=1",
+    "sha256": "5f5d104c7081b927b1f4e773503e9d9edf7c0d46c0ab965153a75aad780fed57",
+    "rows": 9,
+    "split": "train"
+  },
+  "e114-23.pdf": {
+    "year": 114,
+    "label": "臺灣原住民族文化",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=114140&c=505&s=0302&q=1",
+    "sha256": "866377dd6da8e0a8446825b7398f9bb2c93d14e714844c5d7fc622a6174608ce",
+    "rows": 7,
+    "split": "train"
+  },
+  "j349244": {
+    "year": 113,
+    "label": "113年憲判字第11號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=349244",
+    "sha256": "d8d583415cefb0b17918f022a211d9c35924ffc937c40c0b15a8a8691c08cf67",
+    "rows": 83,
+    "split": "train"
+  },
+  "j350658": {
+    "year": 113,
+    "label": "113年憲判字第10號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=350658",
+    "sha256": "046b5883317f6af5985ef785f0ae293cbe446080ef0fec61eb7921c2a2f2706e",
+    "rows": 29,
+    "split": "train"
+  },
+  "j352966": {
+    "year": 113,
+    "label": "113年憲判字第9號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=352966",
+    "sha256": "e79b034c1e508c2031b9279616c0a7e8f4231669b66671932d4472eef81238a7",
+    "rows": 638,
+    "split": "train"
+  },
+  "j351689": {
+    "year": 113,
+    "label": "113年憲判字第8號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=351689",
+    "sha256": "3c6f4f6daf4a477936669a07bf8a2079d210262aab6a8e991e4d295e1de38995",
+    "rows": 124,
+    "split": "train"
+  },
+  "j346206": {
+    "year": 113,
+    "label": "113年憲判字第7號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=346206",
+    "sha256": "b5374f5ef9c332aab5d1c459186037ded69c79a91365215fc943c78882b42148",
+    "rows": 114,
+    "split": "train"
+  },
+  "j349469": {
+    "year": 113,
+    "label": "113年憲判字第6號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=349469",
+    "sha256": "bfc67f05cd743cd470fedfa7d8f0910fa016a2898f1369d41b1fbb4aa69a05dd",
+    "rows": 1,
+    "split": "train"
+  },
+  "j339983": {
+    "year": 113,
+    "label": "113年憲判字第5號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=339983",
+    "sha256": "6a0dff6002badebdf0999c034fe32ee9f9fac84e39132d6c16f059db0f24fecd",
+    "rows": 71,
+    "split": "train"
+  },
+  "j352146": {
+    "year": 113,
+    "label": "113年憲判字第4號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=352146",
+    "sha256": "ec1957a35379137b3c0573a69f20893db789c957f8871e47c9e59d42dacb3289",
+    "rows": 18,
+    "split": "train"
+  },
+  "j340393": {
+    "year": 113,
+    "label": "113年憲判字第3號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=340393",
+    "sha256": "9339d0e64ca2d76080593ffda50c55d21182c485d1cab8135ead9f5954da7930",
+    "rows": 86,
+    "split": "train"
+  },
+  "j309854": {
+    "year": 113,
+    "label": "113年憲判字第2號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=309854",
+    "sha256": "3d75a6e79644cf59770bb3807bcab34ed4735ea65ddec22888c898abc59acfca",
+    "rows": 35,
+    "split": "train"
+  },
+  "j346741": {
+    "year": 113,
+    "label": "113年憲判字第1號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=346741",
+    "sha256": "bf1b3bccd7963ca106b61a21983c6eed08a41e5c954f8e2e7ff500f4f77b27fc",
+    "rows": 97,
+    "split": "train"
+  },
+  "e113-00.pdf": {
+    "year": 113,
+    "label": "政治學",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113200&c=501&s=0501&q=1",
+    "sha256": "12c184008de2a8bd9457bb50ebe6d9e03a083f2bbabd5980b9ba6c0c74a05ed1",
+    "rows": 3,
+    "split": "train"
+  },
+  "e113-01.pdf": {
+    "year": 113,
+    "label": "獸醫傳染病與公共衛生學",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113080&c=387&s=1609&q=1",
+    "sha256": "9b6849f5fd79445605470f610ef21b15acc57962d2919eb2d922427486ca8f24",
+    "rows": 2,
+    "split": "train"
+  },
+  "e113-02.pdf": {
+    "year": 113,
+    "label": "公共人力資源管理",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113140&c=404&s=0404&q=1",
+    "sha256": "17f296439eddf843fcc79afdd1faad564ba243318ca5e8437741f214b9081b2b",
+    "rows": 5,
+    "split": "train"
+  },
+  "e113-03.pdf": {
+    "year": 113,
+    "label": "土地利用法規",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113130&c=905&s=0302&q=1",
+    "sha256": "76ff06bba7e1029203bba63344f8c1381a5b1d38e370185c6665150d389c136f",
+    "rows": 9,
+    "split": "train"
+  },
+  "e113-04.pdf": {
+    "year": 113,
+    "label": "刑法",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113080&c=324&s=1014&q=1",
+    "sha256": "63410fbfe367a6b909ed78500b8729afe71e71e04a227624f32b836dc4aa0f08",
+    "rows": 13,
+    "split": "train"
+  },
+  "e113-05.pdf": {
+    "year": 113,
+    "label": "海洋政策與法規（包括國際公約）",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113080&c=334&s=1703&q=1",
+    "sha256": "7bd8e94cc427c56b447ed075a774d9fed62ad9361aebff6345701f3f27305c17",
+    "rows": 9,
+    "split": "train"
+  },
+  "e113-06.pdf": {
+    "year": 113,
+    "label": "公共政策",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113040&c=301&s=0606&q=1",
+    "sha256": "37a986a8970b594136c7f2dcfc6c949e3d5cac1b95dbe474bd316aae846b66a5",
+    "rows": 2,
+    "split": "train"
+  },
+  "e113-07.pdf": {
+    "year": 113,
+    "label": "教育測驗與統計",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113040&c=303&s=0803&q=1",
+    "sha256": "2e61c5037dc51fc398f76bfd55e796caf27ea827cc252641cda91c4441855dc5",
+    "rows": 6,
+    "split": "train"
+  },
+  "e113-08.pdf": {
+    "year": 113,
+    "label": "民法",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113120&c=106&s=0401&q=1",
+    "sha256": "70f1b80ce9d6b947d7ee4695a4f5c0aca48041196e7965bd07c6391d3c1c1aa9",
+    "rows": 9,
+    "split": "train"
+  },
+  "e113-09.pdf": {
+    "year": 113,
+    "label": "新聞學（包括編輯採訪實務與新聞法規）",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113200&c=310&s=0402&q=1",
+    "sha256": "b0847b0f6a321ad2b86187dffaecc8cd8d995f638db9d9f34fbcffa5205a3c83",
+    "rows": 7,
+    "split": "train"
+  },
+  "e113-10.pdf": {
+    "year": 113,
+    "label": "財稅法",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113111&c=304&s=0104&q=1",
+    "sha256": "51cba79d99b725094aba7fc463afc686d297c4f4408a2002deaab2390ed190d7",
+    "rows": 13,
+    "split": "train"
+  },
+  "e113-11.pdf": {
+    "year": 113,
+    "label": "建管行政與法規",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113200&c=351&s=1601&q=1",
+    "sha256": "1ff53d1942294c1634449746f3d8551aa6c6e5046fc0c711181f177bf3d94818",
+    "rows": 7,
+    "split": "train"
+  },
+  "e113-12.pdf": {
+    "year": 113,
+    "label": "強制執行法與國際私法",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113130&c=904&s=0507&q=1",
+    "sha256": "55cdafb8f75cd29b2b46bf35cc048c4550a9fb354c3e2b04746bff7808eeaca3",
+    "rows": 6,
+    "split": "train"
+  },
+  "e113-13.pdf": {
+    "year": 113,
+    "label": "民法與民事訴訟法(二)",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113111&c=306&s=0204&q=1",
+    "sha256": "5b680b098d803760dcb001a46aca5e2f4542b4eb088bc9efd2cbf310da90ee2e",
+    "rows": 8,
+    "split": "train"
+  },
+  "e113-14.pdf": {
+    "year": 113,
+    "label": "公務員法概要（包括任用、服務、保障、考績、懲戒、交代、行政中立、利益衝突迴避與財產申報）",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113200&c=416&s=0605&q=1",
+    "sha256": "d6a3377f6d4426e6b3f76c3893b01dcaee9aa8c571d2565885a4b9adab6b03d8",
+    "rows": 6,
+    "split": "train"
+  },
+  "e113-15.pdf": {
+    "year": 113,
+    "label": "行政法、營建法規與實務",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113200&c=350&s=1605&q=1",
+    "sha256": "5e367f223de3fabb1cafc89d84202480f03b80ecf2e45711e30092dc5ca7f832",
+    "rows": 4,
+    "split": "train"
+  },
+  "e113-16.pdf": {
+    "year": 113,
+    "label": "環境規劃與管理概要",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113200&c=613&s=2303&q=1",
+    "sha256": "d6c960a436910accd2aab2b9addc11c8f79b57a44f2e9c40244b8f688f1e2589",
+    "rows": 5,
+    "split": "train"
+  },
+  "e113-17.pdf": {
+    "year": 113,
+    "label": "礦業安全衛生法規",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113190&c=031&s=1213&q=1",
+    "sha256": "48bbe71b5230f7e30bccc66aa04d2047349de3273db9d0c895d269b5114fe324",
+    "rows": 5,
+    "split": "train"
+  },
+  "e113-18.pdf": {
+    "year": 113,
+    "label": "憲法與英文",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113150&c=223&s=0101&q=1",
+    "sha256": "7d4e939378494043b45b170c59a4cdddf9485895735aa81348022c86b61b62d0",
+    "rows": 4,
+    "split": "train"
+  },
+  "e113-19.pdf": {
+    "year": 113,
+    "label": "海上犯罪偵查法學",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113060&c=511&s=1108&q=1",
+    "sha256": "22de5d100e407cf88b74c6c39f507fe5c940ed52d2b4f5cf865b16e497f6f8ae",
+    "rows": 6,
+    "split": "train"
+  },
+  "e113-20.pdf": {
+    "year": 113,
+    "label": "家事事件法",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113120&c=104&s=0421&q=1",
+    "sha256": "c0b7bbc65069fede8f54f7812f6711d89ae742ea90d98fa547023379eb5c3d3e",
+    "rows": 12,
+    "split": "train"
+  },
+  "e113-21.pdf": {
+    "year": 113,
+    "label": "農業行政概要",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113080&c=424&s=1306&q=1",
+    "sha256": "906b020e54130f077095e533f9b68434cb28a6b32b6f89b51f8cceacc96a2fdc",
+    "rows": 4,
+    "split": "train"
+  },
+  "e113-22.pdf": {
+    "year": 113,
+    "label": "教育行政學",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113200&c=308&s=1004&q=1",
+    "sha256": "c35eb11fd007712daf65f5bafc6fed7aa968867f086b8c77cc077f84d19d5820",
+    "rows": 5,
+    "split": "train"
+  },
+  "e113-23.pdf": {
+    "year": 113,
+    "label": "陸海空軍刑法與軍事審判法",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=113160&c=101&s=0501&q=1",
+    "sha256": "ac62d59ac4322b16cba9192c761029f13d1bed2583640b21a7c088195b73cda3",
+    "rows": 10,
+    "split": "train"
+  },
+  "j309944": {
+    "year": 112,
+    "label": "112年憲判字第20號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=309944",
+    "sha256": "8e7073efa62e4a381df305503a520cb2125227ba5717dbe174da581353022ba0",
+    "rows": 41,
+    "split": "train"
+  },
+  "j309986": {
+    "year": 112,
+    "label": "112年憲判字第19號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=309986",
+    "sha256": "13ce1eb99fb05023cf1e7dc2ac06dc0f5e84f9d048ad22df1a561e07e6715556",
+    "rows": 23,
+    "split": "train"
+  },
+  "j351004": {
+    "year": 112,
+    "label": "112年憲判字第18號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=351004",
+    "sha256": "9893b3e89942e661c209a987d0f6d0a93d68217c14325deff9e7da43fd37d7a0",
+    "rows": 2,
+    "split": "train"
+  },
+  "j310025": {
+    "year": 112,
+    "label": "112年憲判字第17號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=310025",
+    "sha256": "152673e8b694a79b12795000d2d5331de250409548e6f4874ef5b8b6dd1b0304",
+    "rows": 31,
+    "split": "train"
+  },
+  "j310022": {
+    "year": 112,
+    "label": "112年憲判字第16號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=310022",
+    "sha256": "68e142963c00cf3ed5321e998b0ead93b7525d12f15ea33cdfa7aaf03db5539d",
+    "rows": 29,
+    "split": "train"
+  },
+  "j309832": {
+    "year": 112,
+    "label": "112年憲判字第15號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=309832",
+    "sha256": "941bdd613b6ff6e182ad7b0f63b22e73eb4a14530a88dde47f989eaf02cc545b",
+    "rows": 26,
+    "split": "train"
+  },
+  "j351424": {
+    "year": 112,
+    "label": "112年憲判字第14號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=351424",
+    "sha256": "ffff705fcc5ebf1fa18f2656b446a65f925da9150cf01e3cf2796efc49c1b044",
+    "rows": 128,
+    "split": "train"
+  },
+  "j325399": {
+    "year": 112,
+    "label": "112年憲判字第13號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=325399",
+    "sha256": "4defa5472e103c52ea9443cd815051b5fd62993f24801cf543da2d8983e31be2",
+    "rows": 27,
+    "split": "train"
+  },
+  "j309916": {
+    "year": 112,
+    "label": "112年憲判字第12號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=309916",
+    "sha256": "9b59a4b37a3b5d2e59364a9f9d1ab0a1ac78c6f146791bc080d41f8890d7f4f3",
+    "rows": 7,
+    "split": "train"
+  },
+  "j309954": {
+    "year": 112,
+    "label": "112年憲判字第11號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=309954",
+    "sha256": "d41c80179b10253613aee1805eac2b7b5b2fb44dbc5241463c7cb315a7b5d537",
+    "rows": 97,
+    "split": "train"
+  },
+  "j325406": {
+    "year": 112,
+    "label": "112年憲判字第10號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=325406",
+    "sha256": "da6fa18f7616f1e593b5402748b23649a96253d99724a6a205288b58f1ecfa3b",
+    "rows": 18,
+    "split": "train"
+  },
+  "j345006": {
+    "year": 112,
+    "label": "112年憲判字第9號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=345006",
+    "sha256": "f6b6a4f320ab2a6bae288cad54722112e55ad7756162985fac52cd900f0a7bfc",
+    "rows": 17,
+    "split": "train"
+  },
+  "j340775": {
+    "year": 112,
+    "label": "112年憲判字第8號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=340775",
+    "sha256": "5af4c7215646bc0d064a54634ec8ee76e6ce5949fd301195ce3e1884bce06d2b",
+    "rows": 79,
+    "split": "train"
+  },
+  "j345269": {
+    "year": 112,
+    "label": "112年憲判字第7號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=345269",
+    "sha256": "d3901b51cf6916d34448361b8998ac66eeabdb6ca161bfc5a3fc6dd2167bd085",
+    "rows": 49,
+    "split": "train"
+  },
+  "j310005": {
+    "year": 112,
+    "label": "112年憲判字第6號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=310005",
+    "sha256": "f0132c628ad5f46f246246a550e1a953b4cf5af9fd1357149083b2e9bc018d29",
+    "rows": 18,
+    "split": "train"
+  },
+  "j344513": {
+    "year": 112,
+    "label": "112年憲判字第5號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=344513",
+    "sha256": "61aae9a9b1fc6e283121b1e7ba3cd701ed25dd2acc94c05b3ab31f705a7df9b1",
+    "rows": 33,
+    "split": "train"
+  },
+  "j310013": {
+    "year": 112,
+    "label": "112年憲判字第4號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=310013",
+    "sha256": "60a77b5f238fb7d0aa3838aa52fc981a37405f53b416aa4ee91d59ef4acf5efd",
+    "rows": 46,
+    "split": "train"
+  },
+  "j340469": {
+    "year": 112,
+    "label": "112年憲判字第3號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=340469",
+    "sha256": "70e124eb3251012adaeadf85aaa6e5cfc89dcfe0bb306f5662695dd4cb26fff2",
+    "rows": 101,
+    "split": "train"
+  },
+  "j309945": {
+    "year": 112,
+    "label": "112年憲判字第2號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=309945",
+    "sha256": "3ec20016dd83df60f066469271764b950b95c554a1e26235a1ac4fef4b5dece7",
+    "rows": 30,
+    "split": "train"
+  },
+  "j309875": {
+    "year": 112,
+    "label": "112年憲判字第1號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=309875",
+    "sha256": "f4510f360c9f8033d089ed2d6b235a1abc1ac1d34096f6cfd03f5d3a0acc213c",
+    "rows": 16,
+    "split": "train"
+  },
+  "e112-00.pdf": {
+    "year": 112,
+    "label": "偵查法學",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112070&c=503&s=1406&q=1",
+    "sha256": "c889328411f7bc4a9ac751eb17364f105851035080dd0de55ebdee311652f9c3",
+    "rows": 9,
+    "split": "train"
+  },
+  "e112-01.pdf": {
+    "year": 112,
+    "label": "民法概要與信託法概要",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112060&c=201&s=0501&q=1",
+    "sha256": "57add61454c2cc8142a6de06423931f8067761bd23b89d19f2a55b32a368ad51",
+    "rows": 5,
+    "split": "train"
+  },
+  "e112-02.pdf": {
+    "year": 112,
+    "label": "教育行政學",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112090&c=318&s=0601&q=1",
+    "sha256": "d927c14b9591cc9b24aedfd883959d862dc781353768b624e271a141010e90b6",
+    "rows": 2,
+    "split": "train"
+  },
+  "e112-03.pdf": {
+    "year": 112,
+    "label": "消防法規",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112170&c=193&s=2606&q=1",
+    "sha256": "774a13d12a95897162beef46abbaebda495353de9cfc02132fff552a83a44fde",
+    "rows": 7,
+    "split": "train"
+  },
+  "e112-04.pdf": {
+    "year": 112,
+    "label": "世界文化史",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112090&c=314&s=0210&q=1",
+    "sha256": "0038011827a15e6bffd81b11bbf83a53d650b2baee3ab4c246e2b2c8f1986149",
+    "rows": 8,
+    "split": "train"
+  },
+  "e112-05.pdf": {
+    "year": 112,
+    "label": "憲法與英文",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112160&c=218&s=0101&q=1",
+    "sha256": "69e065c05ae574a773162f7f70b1819ba9e15923f474bf3221cb6025decbdb02",
+    "rows": 7,
+    "split": "train"
+  },
+  "e112-06.pdf": {
+    "year": 112,
+    "label": "社會工作概要",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112050&c=402&s=0703&q=1",
+    "sha256": "44be9a0340764c129b0dcc8d55842ae799a8b24138aa8e1b3c1071aafd2d1b3a",
+    "rows": 4,
+    "split": "train"
+  },
+  "e112-07.pdf": {
+    "year": 112,
+    "label": "關稅法規（包括關稅法、海關緝私條例、懲治走私條例及其相關法規）",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112170&c=303&s=0514&q=1",
+    "sha256": "26f3e0f39cda0aa19f50cd1f58e17286c7e7091da8d39ec80744780364219329",
+    "rows": 1,
+    "split": "train"
+  },
+  "e112-08.pdf": {
+    "year": 112,
+    "label": "法醫毒物學",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112130&c=115&s=1406&q=1",
+    "sha256": "35a76f07dd7b12d16ee4ddf3c88211bccc295c9e8be3a23845eb542602633079",
+    "rows": 5,
+    "split": "train"
+  },
+  "e112-09.pdf": {
+    "year": 112,
+    "label": "政治學",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112170&c=129&s=0302&q=1",
+    "sha256": "ed0e74b33bea921a8b57866bd2c13aaed640aa832a3346ca75d7b65dc2055059",
+    "rows": 4,
+    "split": "train"
+  },
+  "e112-10.pdf": {
+    "year": 112,
+    "label": "農業經濟學概要",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112200&c=417&s=1818&q=1",
+    "sha256": "60cd5c0907547c8b2c82e3bae10dbcb52624e86c6f14324e54eb5fc9948a6cb1",
+    "rows": 10,
+    "split": "train"
+  },
+  "e112-11.pdf": {
+    "year": 112,
+    "label": "國際經濟學(含國際經貿組織)",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112070&c=355&s=2003&q=1",
+    "sha256": "9a12e0252ac14f5eefa2b84a26b4c8b6f2121f6769970f01b5d950d8b9f8dda8",
+    "rows": 1,
+    "split": "train"
+  },
+  "e112-12.pdf": {
+    "year": 112,
+    "label": "土木施工法大意",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112170&c=902&s=1408&q=1",
+    "sha256": "f4b77376d5f324e3a84f502573c3be0aa0543cc1f600c48a93a7055f3ebb2f56",
+    "rows": 4,
+    "split": "train"
+  },
+  "e112-13.pdf": {
+    "year": 112,
+    "label": "教育概要",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112050&c=403&s=0805&q=1",
+    "sha256": "55512c7b56167852429ab1a291b81014976a3006cd19067ed20500376ef6c2c8",
+    "rows": 7,
+    "split": "train"
+  },
+  "e112-14.pdf": {
+    "year": 112,
+    "label": "僑務行政",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112090&c=307&s=0312&q=1",
+    "sha256": "0a4af6ca095da43fb9fa0e4e65bdbe657c4b6960351149cf76728c1010669e38",
+    "rows": 2,
+    "split": "train"
+  },
+  "e112-15.pdf": {
+    "year": 112,
+    "label": "社會工作",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112150&c=503&s=0901&q=1",
+    "sha256": "0b8624fdb24abaa052ede185b884ddad31dfac4b5fb7b062514381931cf997cb",
+    "rows": 5,
+    "split": "train"
+  },
+  "e112-16.pdf": {
+    "year": 112,
+    "label": "關稅法規",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112050&c=102&s=1004&q=1",
+    "sha256": "0d6a481f870244e0edf5cd56f5f31139c1fd81bc507d8fddb05561d6c97b7869",
+    "rows": 11,
+    "split": "train"
+  },
+  "e112-17.pdf": {
+    "year": 112,
+    "label": "客家政治與經濟",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112200&c=303&s=0507&q=1",
+    "sha256": "3cea79016f426b9f12265f49ee25e62489cefe32977ee06f68f75ec7ca85d2b9",
+    "rows": 6,
+    "split": "train"
+  },
+  "e112-18.pdf": {
+    "year": 112,
+    "label": "環境規劃與都市設計",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112170&c=165&s=1106&q=1",
+    "sha256": "11a233a3b756d10e51794165d058394943697a0f255f1f4fc773ea37fe04cb0d",
+    "rows": 5,
+    "split": "train"
+  },
+  "e112-19.pdf": {
+    "year": 112,
+    "label": "行政程序法與行政執行法",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112130&c=104&s=0308&q=1",
+    "sha256": "bc6a6f65891e99fbf6deabd4a44ef237c12d8e9d01b4ad8875b382f02f626d17",
+    "rows": 4,
+    "split": "train"
+  },
+  "e112-20.pdf": {
+    "year": 112,
+    "label": "臺灣原住民族文化",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112200&c=305&s=0310&q=1",
+    "sha256": "30c5162832c73ac1dd3f70c5e8ac200e78fe0e0773df1424d5917752c05e4d8f",
+    "rows": 4,
+    "split": "train"
+  },
+  "e112-21.pdf": {
+    "year": 112,
+    "label": "訴願法與行政訴訟法",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112130&c=104&s=0309&q=1",
+    "sha256": "f6988bd5efeead845c5d678ea5450537efc9d01007b8b1709c3061058090886e",
+    "rows": 2,
+    "split": "train"
+  },
+  "e112-22.pdf": {
+    "year": 112,
+    "label": "社會政策與社會立法",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112070&c=132&s=1002&q=1",
+    "sha256": "f4575d4123e05665094a2b5f68ba218c2b90d619e276132a6bc0923a4ec1dd7f",
+    "rows": 4,
+    "split": "train"
+  },
+  "e112-23.pdf": {
+    "year": 112,
+    "label": "心理學概要(包括諮商與輔導)",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=112150&c=604&s=1010&q=1",
+    "sha256": "b03c9783b289c9e988a23bf2f557dd9ed8653f006e5539dc2af28c39cebf0816",
+    "rows": 1,
+    "split": "train"
+  },
+  "j309995": {
+    "year": 111,
+    "label": "111年憲判字第20號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=309995",
+    "sha256": "93d87d58429215aaa8e1686234f8c2f3b7b9d3fe8ad332eee6a6b7fd73e2d927",
+    "rows": 10,
+    "split": "train"
+  },
+  "j341172": {
+    "year": 111,
+    "label": "111年憲判字第19號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=341172",
+    "sha256": "718cd6d831a4ee74d3f847db5db19c19cfb617cfa78d6cb9961dba0654fe6aa6",
+    "rows": 36,
+    "split": "train"
+  },
+  "j309960": {
+    "year": 111,
+    "label": "111年憲判字第18號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=309960",
+    "sha256": "c8c3dba78f3f08ec11f7010a8c01e1b577b9dba0f46faedcc372a1e941f0229b",
+    "rows": 56,
+    "split": "train"
+  },
+  "j310021": {
+    "year": 111,
+    "label": "111年憲判字第17號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=310021",
+    "sha256": "35d421447da1326cad90302553b7faf2c15b1a4cfd1d44f7cec31de91316083d",
+    "rows": 45,
+    "split": "train"
+  },
+  "j310030": {
+    "year": 111,
+    "label": "111年憲判字第16號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=310030",
+    "sha256": "5a4e80c4616b6841b29ec16cc3a106c9e16031aa23239c9b7c458a01a2267ef6",
+    "rows": 39,
+    "split": "train"
+  },
+  "j310029": {
+    "year": 111,
+    "label": "111年憲判字第15號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=310029",
+    "sha256": "1b7dfc7cd74a2c4360af463893051d24c17d44e5c99dd41135aec164454ce8e7",
+    "rows": 24,
+    "split": "train"
+  },
+  "j325412": {
+    "year": 111,
+    "label": "111年憲判字第14號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=325412",
+    "sha256": "a438dd8671435fc20c2d38ccf2f2540f1ee0c4fc303157f0e59336bbec9e3727",
+    "rows": 98,
+    "split": "train"
+  },
+  "j309956": {
+    "year": 111,
+    "label": "111年憲判字第13號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=309956",
+    "sha256": "7d6fb3519676bab248470f69943503dbe666c92b4353a992b529e312747e9f32",
+    "rows": 48,
+    "split": "train"
+  },
+  "j340615": {
+    "year": 111,
+    "label": "111年憲判字第12號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=340615",
+    "sha256": "b28076ebf4e8afaf367ea2daef26b6a00df44e78ef672dc42e78a1e5c7f5b2cd",
+    "rows": 52,
+    "split": "train"
+  },
+  "j309958": {
+    "year": 111,
+    "label": "111年憲判字第11號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=309958",
+    "sha256": "a55e5cd5e03ee0ef3b4ff2b3992be766bd745c05af1cdfc864b114255e008919",
+    "rows": 15,
+    "split": "train"
+  },
+  "j309974": {
+    "year": 111,
+    "label": "111年憲判字第10號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=309974",
+    "sha256": "d6d0286ecd5ecccff8389e81e24ebfff11aae91aa4332a44e87f3b468c0c627e",
+    "rows": 48,
+    "split": "train"
+  },
+  "j339757": {
+    "year": 111,
+    "label": "111年憲判字第9號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=339757",
+    "sha256": "8db8af1cb572e53ec054980a3549d1289347017de02f1613d317c492e3034e8b",
+    "rows": 3,
+    "split": "train"
+  },
+  "j340546": {
+    "year": 111,
+    "label": "111年憲判字第8號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=340546",
+    "sha256": "b5065884a2089b01d754630c500f645e48627cad3280fbe73a6b68a885e27d5c",
+    "rows": 46,
+    "split": "train"
+  },
+  "j309994": {
+    "year": 111,
+    "label": "111年憲判字第7號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=309994",
+    "sha256": "fdee7e3f58d20ad4309d23755b815286822d611793b39f3e0a8b8dbe1fb66793",
+    "rows": 1,
+    "split": "train"
+  },
+  "j309577": {
+    "year": 111,
+    "label": "111年憲判字第6號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=309577",
+    "sha256": "334415acc33a48fc77a6ddf7f5e18ff7b76efbb8332336fb19a059ae5aa0be96",
+    "rows": 1,
+    "split": "train"
+  },
+  "j309913": {
+    "year": 111,
+    "label": "111年憲判字第5號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=309913",
+    "sha256": "f5c261866702aaebca5d505fce34b10029ec9905baa743ce28666babb299f45b",
+    "rows": 27,
+    "split": "train"
+  },
+  "j309908": {
+    "year": 111,
+    "label": "111年憲判字第4號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=309908",
+    "sha256": "b3f45c0bbfd816d7b8731a3a400223a3fc657e9c97eeb3d42d65d4b0162f4193",
+    "rows": 2,
+    "split": "train"
+  },
+  "j340434": {
+    "year": 111,
+    "label": "111年憲判字第3號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=340434",
+    "sha256": "98c5f5de91c252e5b187f7c4e90aee19a91fa3108efa05e820814205f7164c8c",
+    "rows": 9,
+    "split": "train"
+  },
+  "j309998": {
+    "year": 111,
+    "label": "111年憲判字第2號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=309998",
+    "sha256": "4c054b949fa0a091cf9e70175f3c65c33c53416a646f81c84f1679816a191821",
+    "rows": 35,
+    "split": "train"
+  },
+  "j310024": {
+    "year": 111,
+    "label": "111年憲判字第1號",
+    "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=310024",
+    "sha256": "a3dceffdb2caa1744e3c05981c1972ec6b3803afdf4209197c138a8678e50c49",
+    "rows": 3,
+    "split": "train"
+  },
+  "e111-00.pdf": {
+    "year": 111,
+    "label": "刑法與少年事件處理法",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111130&c=113&s=0506&q=1",
+    "sha256": "99967efdfb26c5ef280137bfe9ac327da22cab81c91846866629bd7886e537ab",
+    "rows": 9,
+    "split": "train"
+  },
+  "e111-01.pdf": {
+    "year": 111,
+    "label": "行政程序法與行政執行法",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111070&c=303&s=0503&q=1",
+    "sha256": "e094c8496852c7d9345637bace7de788e57f825618dca27ed47f7eaea9ec19e9",
+    "rows": 5,
+    "split": "train"
+  },
+  "e111-02.pdf": {
+    "year": 111,
+    "label": "刑法與刑事訴訟法",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111070&c=306&s=0901&q=1",
+    "sha256": "654fe98d97ef36f922ed2b9b3a4adc55efff39a911b3576cf939ee2216a0ec77",
+    "rows": 14,
+    "split": "train"
+  },
+  "e111-03.pdf": {
+    "year": 111,
+    "label": "商事法",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111140&c=904&s=0503&q=1",
+    "sha256": "f2e3e9f51145eeab2b18a40f10ca3cad2d660bcf7050ccbf0584a5d6f546b695",
+    "rows": 1,
+    "split": "train"
+  },
+  "e111-04.pdf": {
+    "year": 111,
+    "label": "文化政策與文化研究",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111160&c=203&s=0301&q=1",
+    "sha256": "17392dd5a367d599d6f016a1bf52c9f805d0a2c11b1edd5fdedba6bfdcfb4009",
+    "rows": 8,
+    "split": "train"
+  },
+  "e111-05.pdf": {
+    "year": 111,
+    "label": "社會工作概要",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111050&c=402&s=0703&q=1",
+    "sha256": "19977d3c3aeaebd6d74a59c6fd8faee52d59822748ebbd383906ca36b6da4283",
+    "rows": 6,
+    "split": "train"
+  },
+  "e111-06.pdf": {
+    "year": 111,
+    "label": "動物保護與防檢疫法規",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111190&c=332&s=2911&q=1",
+    "sha256": "0dde4439e1985207173f98a05c254731e98937c14f8e0a107f6c555e4586c00f",
+    "rows": 8,
+    "split": "train"
+  },
+  "e111-07.pdf": {
+    "year": 111,
+    "label": "民事訴訟法概要與刑事訴訟法概要",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111130&c=201&s=0407&q=1",
+    "sha256": "10330c6a66da4898692cfe6384183bc2857cc760e406aa33adbb182423b7ac7f",
+    "rows": 18,
+    "split": "train"
+  },
+  "e111-08.pdf": {
+    "year": 111,
+    "label": "土地經濟學",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111090&c=338&s=1205&q=1",
+    "sha256": "fc429bf94a2f14d13768a034c23614099ad3222ca40157ce8ae482d6f9d38470",
+    "rows": 8,
+    "split": "train"
+  },
+  "e111-09.pdf": {
+    "year": 111,
+    "label": "農業經濟學概要",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111190&c=421&s=1718&q=1",
+    "sha256": "5f1078f78ad1fb936bf34b045b6388861af0ca2d15c53452b1dcb1029e6b5dc4",
+    "rows": 5,
+    "split": "train"
+  },
+  "e111-10.pdf": {
+    "year": 111,
+    "label": "智慧財產權法",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111130&c=108&s=0419&q=1",
+    "sha256": "6b511aaf4b5a1fae4075f43e0a1f48672a3e12487d4049ce0607bc062321625a",
+    "rows": 14,
+    "split": "train"
+  },
+  "e111-11.pdf": {
+    "year": 111,
+    "label": "憲法與英文",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111160&c=202&s=0102&q=1",
+    "sha256": "41f7d5834543c2414b0e654bdeee4f297166324de1d15e89ffd60b2a07c3e656",
+    "rows": 4,
+    "split": "train"
+  },
+  "e111-12.pdf": {
+    "year": 111,
+    "label": "公證法",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111140&c=904&s=0504&q=1",
+    "sha256": "3006feeac3b776f9c02dfb587b5815a17dd67d50ef81af5eaa5cfa1dadce33e4",
+    "rows": 3,
+    "split": "train"
+  },
+  "e111-13.pdf": {
+    "year": 111,
+    "label": "社會學",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111130&c=407&s=0801&q=1",
+    "sha256": "5f4b132a38d13ac3c28d06714f2664b213ca6766de0f29a58cc7ea0265824a97",
+    "rows": 3,
+    "split": "train"
+  },
+  "e111-14.pdf": {
+    "year": 111,
+    "label": "都市及區域計劃法令與制度",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111190&c=340&s=1103&q=1",
+    "sha256": "7ce9efb655a53f9e89bb911d9ab58f5bac0a0969ae91c0568ff0481919920abb",
+    "rows": 6,
+    "split": "train"
+  },
+  "e111-15.pdf": {
+    "year": 111,
+    "label": "經濟學",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111150&c=303&s=1110&q=1",
+    "sha256": "3a433d070a900f0b703079ea769db67590e21e8808b39cd2b206aafa03c3739c",
+    "rows": 3,
+    "split": "train"
+  },
+  "e111-16.pdf": {
+    "year": 111,
+    "label": "政治學",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111090&c=301&s=0305&q=1",
+    "sha256": "ccdad3fb1b7b78d89076c7294171c40181c1d23dd409c559179988299d73a72c",
+    "rows": 2,
+    "split": "train"
+  },
+  "e111-17.pdf": {
+    "year": 111,
+    "label": "查驗登記審查相關法規",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111090&c=389&s=2217&q=1",
+    "sha256": "8f43985bed94a7c9f44ab10c6fa96e19b71cd67f08fde98de537d59b6c2ede4e",
+    "rows": 5,
+    "split": "train"
+  },
+  "e111-18.pdf": {
+    "year": 111,
+    "label": "人事行政學（包括考銓制度與法規）",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111050&c=803&s=0607&q=1",
+    "sha256": "c61c91fd8f2d1d6519b0c00e6212fe76152668a6540a828939ca20101218d8c7",
+    "rows": 5,
+    "split": "train"
+  },
+  "e111-19.pdf": {
+    "year": 111,
+    "label": "衛生行政與法規",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111190&c=342&s=2607&q=1",
+    "sha256": "5fa7b9088cb9494aee6479c5d0d0fd48ecc529cdfe77e7ab992d1a1d02d33696",
+    "rows": 5,
+    "split": "train"
+  },
+  "e111-20.pdf": {
+    "year": 111,
+    "label": "教育概要",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111090&c=408&s=0602&q=1",
+    "sha256": "71b665619d08c53aab7d2e3a0dd57855b086465e3e1942871152ef55fd8122ba",
+    "rows": 8,
+    "split": "train"
+  },
+  "e111-21.pdf": {
+    "year": 111,
+    "label": "國土安全與國境執法研究",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111130&c=601&s=0601&q=1",
+    "sha256": "d0c57c5a7ee4823c07efe724aa530977e680e0dc041706c401641ccbe1fc053e",
+    "rows": 7,
+    "split": "train"
+  },
+  "e111-22.pdf": {
+    "year": 111,
+    "label": "民法與民事訴訟法(二)",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111121&c=307&s=0204&q=1",
+    "sha256": "fc746f1be170be430492687be5c60c99af044bc99d0429c7dd05cd3d1caea8ad",
+    "rows": 14,
+    "split": "train"
+  },
+  "e111-23.pdf": {
+    "year": 111,
+    "label": "水處理工程（包括相關法規）",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=111190&c=335&s=2714&q=1",
+    "sha256": "532b03e9586c3e38aa3570c1e9222c6627e62388de3a4edab8064001986c6d9b",
+    "rows": 4,
+    "split": "train"
+  },
+  "e110-00.pdf": {
+    "year": 110,
+    "label": "民法與民事訴訟法(一)",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110121&c=306&s=0203&q=1",
+    "sha256": "487328ec1334450853cdf3622d556eedb180f10f2852659a3b7e7f86d3d4d27c",
+    "rows": 7,
+    "split": "train"
+  },
+  "e110-01.pdf": {
+    "year": 110,
+    "label": "民法總則與刑法總則",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110170&c=102&s=0503&q=1",
+    "sha256": "d5f646e3705af8d93146a597a6948873b778b28e3af9c9bf4aa2f011cabd86c2",
+    "rows": 9,
+    "split": "train"
+  },
+  "e110-02.pdf": {
+    "year": 110,
+    "label": "教育行政學研究（包括主要教育法規）",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110160&c=204&s=0304&q=1",
+    "sha256": "1811cdb4595c762f1a8c95b1a68f4d67bffec78d1f70da73db1cae12732ede90",
+    "rows": 6,
+    "split": "train"
+  },
+  "e110-03.pdf": {
+    "year": 110,
+    "label": "教育測驗與統計",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110090&c=314&s=0906&q=1",
+    "sha256": "44405914bd6619f5bd40e3eb82f05ef0560e88ecfa06e3c52443062171e91f5c",
+    "rows": 3,
+    "split": "train"
+  },
+  "e110-04.pdf": {
+    "year": 110,
+    "label": "民事訴訟法",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110130&c=107&s=0405&q=1",
+    "sha256": "8c9439b29243dc9dea6e97fb0b65a127f300c04a30a457ab345fecbecaa4fc04",
+    "rows": 3,
+    "split": "train"
+  },
+  "e110-05.pdf": {
+    "year": 110,
+    "label": "客家歷史與文化",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110090&c=303&s=0201&q=1",
+    "sha256": "77bf3f0e6ed8cdf08ee2cc1be3f15ff166dcd43c515fb84296c29607217183a4",
+    "rows": 2,
+    "split": "train"
+  },
+  "e110-06.pdf": {
+    "year": 110,
+    "label": "刑法與刑事訴訟法",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110070&c=301&s=0901&q=1",
+    "sha256": "3b2692c10383cb70c55a6949fb2d24bae2dabf92b0b15a204c4f010a51f5d59f",
+    "rows": 18,
+    "split": "train"
+  },
+  "e110-07.pdf": {
+    "year": 110,
+    "label": "新聞學(包括編輯採訪實務與新聞法規)",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110090&c=318&s=0518&q=1",
+    "sha256": "4610018888ed3c0703109582b6c0b06e2b218eb929da20ca1d1137a740533567",
+    "rows": 5,
+    "split": "train"
+  },
+  "e110-08.pdf": {
+    "year": 110,
+    "label": "海巡法規(包括海岸巡防法、國家安全法、海洋污染防治法、海關緝私條例、中華民國領海及鄰接區法、懲治走私條例、海岸巡防機關器械使用條例、臺灣地區與大陸地區人民關係條例第2章行政與第5章罰則、中華民國專屬經濟海域及大陸礁層法)",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110170&c=194&s=2714&q=1",
+    "sha256": "1908f058521cdd20f73cc2938072ba2be145c73debd9f9805220b4d3ceb88435",
+    "rows": 4,
+    "split": "train"
+  },
+  "e110-09.pdf": {
+    "year": 110,
+    "label": "引港學（包括海圖應用法、潮流、氣象）",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110060&c=511&s=0910&q=1",
+    "sha256": "e7db611cb85197339214bca0bf3db7c00b07e859f0cf8b324d62d69d7d23bd8a",
+    "rows": 4,
+    "split": "train"
+  },
+  "e110-10.pdf": {
+    "year": 110,
+    "label": "公共政策",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110090&c=303&s=0507&q=1",
+    "sha256": "4e88fe4d366bb7c8b0c992fd29c5cfbd224e7a8c63e1575fccd42b4c6731ec52",
+    "rows": 3,
+    "split": "train"
+  },
+  "e110-11.pdf": {
+    "year": 110,
+    "label": "民法",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110050&c=102&s=0401&q=1",
+    "sha256": "1e1a008c40a65b831dc25a0a8f3fe51bb71360fab430f7f663d744c297d6c676",
+    "rows": 11,
+    "split": "train"
+  },
+  "e110-12.pdf": {
+    "year": 110,
+    "label": "社會學",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110070&c=137&s=1015&q=1",
+    "sha256": "df12acf2b8899b1ab86cc870c8f1ecd2a6608fd37a1b2280a34635ead46c8a69",
+    "rows": 1,
+    "split": "train"
+  },
+  "e110-13.pdf": {
+    "year": 110,
+    "label": "空氣污染與噪音控制技術（包括相關法規）",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110170&c=159&s=1511&q=1",
+    "sha256": "34f7400fe6a04a5192df6f3cf326c4a15f7024c6a9d36a714ca0e99e52fd824d",
+    "rows": 4,
+    "split": "train"
+  },
+  "e110-15.pdf": {
+    "year": 110,
+    "label": "公共衛生政策",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110090&c=390&s=2815&q=1",
+    "sha256": "a9ed1d73a9de25fcd2312bddf6de3441cca6260cfecd3e360da1221f0780c608",
+    "rows": 4,
+    "split": "train"
+  },
+  "e110-16.pdf": {
+    "year": 110,
+    "label": "國際經濟學(含國際經貿組織)",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110070&c=353&s=2003&q=1",
+    "sha256": "9a65d741114f2b3f264b170ba364618aaa4fed4c57eebec7472cdb88d786579f",
+    "rows": 2,
+    "split": "train"
+  },
+  "e110-17.pdf": {
+    "year": 110,
+    "label": "憲法與英文",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110160&c=220&s=0102&q=1",
+    "sha256": "eb23827a8e36f57319d5bd4cf4917b7854a368f8663f0f4f1d2980f12037d96b",
+    "rows": 4,
+    "split": "train"
+  },
+  "e110-18.pdf": {
+    "year": 110,
+    "label": "臺灣原住民族歷史與文化概要",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110090&c=405&s=0211&q=1",
+    "sha256": "48566c7bf23eb1bad8c6e1da577ea477896e5e9a6c1bb8c4cf5620627046f29b",
+    "rows": 6,
+    "split": "train"
+  },
+  "e110-19.pdf": {
+    "year": 110,
+    "label": "運動社會學",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110090&c=315&s=0912&q=1",
+    "sha256": "24e579969fde7c0e3929a7200b8c800eeca8daad01886fc080184e8d92bb1fb6",
+    "rows": 4,
+    "split": "train"
+  },
+  "e110-20.pdf": {
+    "year": 110,
+    "label": "世界貿易組織法規(與貿易有關之智慧財產協定)",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110170&c=137&s=0518&q=1",
+    "sha256": "36477571c1d48dd23177879d1d3d0246504f0a0c5deaeb3c714cfeb82ad37a56",
+    "rows": 2,
+    "split": "train"
+  },
+  "e110-21.pdf": {
+    "year": 110,
+    "label": "職業安全衛生法規與職業安全概論",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110180&c=018&s=0815&q=1",
+    "sha256": "483c2d8d787424fdb31371562924a1ea787dfb344bf2af3fe34ec40a56380163",
+    "rows": 7,
+    "split": "train"
+  },
+  "e110-22.pdf": {
+    "year": 110,
+    "label": "行政法、衛生行政及其相關法規",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110090&c=390&s=2816&q=1",
+    "sha256": "ff5905163cf35172ebeabb56ef6ade1eca50c9396f737462c4f5b3160af05a95",
+    "rows": 9,
+    "split": "train"
+  },
+  "e110-23.pdf": {
+    "year": 110,
+    "label": "刑事訴訟法",
+    "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=110130&c=116&s=0513&q=1",
+    "sha256": "c60067537bba8790900e197da368ddc711105c0a39c3fb6738ed99ea7a7de424",
+    "rows": 12,
+    "split": "train"
+  }
+}

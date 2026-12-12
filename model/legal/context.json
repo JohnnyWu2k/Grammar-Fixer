@@ -1,0 +1,14 @@
+{
+  "training": 2755352,
+  "pairs": 650000,
+  "triples": 2400000,
+  "fourgrams": 1200000,
+  "wiki-context.bin": {
+    "bytes": 20070675,
+    "sha256": "727ed4bcf89f85199fe38ad36f2efe05de85e936c2f073ff536a00d1610e90dd"
+  },
+  "zhuyin-fourgrams.bin": {
+    "bytes": 10800008,
+    "sha256": "7f6c56eef728180d87ab59a3559800a4be58f34f58c2793e5eb08f856bc97a6a"
+  }
+}
