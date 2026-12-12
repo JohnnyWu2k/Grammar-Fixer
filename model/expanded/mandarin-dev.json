@@ -1,0 +1,12 @@
+{
+  "split": "dev",
+  "cleanBudget": 50,
+  "extraBudget": 100,
+  "selected": {
+    "minimumMargin": 0.25,
+    "minimumScore": 4.4,
+    "clean": 50,
+    "extra": 63,
+    "hits": 3695
+  }
+}

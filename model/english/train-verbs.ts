@@ -11,8 +11,9 @@ if (argv.length > 1) throw Error("Optional argument: number of epochs");
 const epochs = Number(argv[0] ?? "2");
 if (!Number.isInteger(epochs) || epochs < 1 || epochs > 10) throw Error("Invalid epoch count");
 
-const cache = new URL("../.corpus/english/", import.meta.url);
-const expected = JSON.parse(await Bun.file(new URL("corpus-report.json", import.meta.url)).text());
+const extend = process.env.GRAMMEND_EXPANDED === "1";
+const cache = new URL(extend ? "../.corpus/expanded/english/" : "../.corpus/english/", import.meta.url);
+const expected = JSON.parse(await Bun.file(new URL(extend ? "../expanded/en-corpus.json" : "corpus-report.json", import.meta.url)).text());
 const source = Bun.file(new URL("sentences.tsv.gz", cache));
 const sourceHash = createHash("sha256").update(readFileSync(new URL("sentences.tsv.gz", cache))).digest("hex");
 if (sourceHash !== expected.sha256) throw Error("Original corpus hash mismatch");
@@ -31,6 +32,17 @@ const previousReport = JSON.parse(await Bun.file(new URL("weights-report.json", 
 if (previousHash !== previousReport.sha256) throw Error("Unexpected preceding English context table");
 
 const weights = new Float32Array(VERB_RANK_BUCKETS);
+const scale = 256;
+const initialHash = createHash("sha256").update(original).digest("hex");
+if (extend) {
+  const trained = await Bun.file(new URL("verb-weights-report.json", import.meta.url)).json();
+  if (initialHash !== trained.sha256 || expected.previous !== trained.sourceSha256 || trained.scale !== scale) {
+    throw Error("Expected the four-million-sentence run as the starting point");
+  }
+  for (let i = 0; i < weights.length; i++) {
+    weights[i] = originalView.getInt16(oldLength + 2 * i, true) / scale;
+  }
+}
 const gradients = new Float32Array(VERB_RANK_BUCKETS);
 const indices = Array.from({ length: 24 }, () => new Int32Array(VERB_FEATURES));
 const scores = new Float64Array(indices.length);
@@ -42,7 +54,7 @@ let alternativesSeen = 0;
 for (let epoch = 0; epoch < epochs; epoch++) {
   let seen = 0;
   let pending = "";
-  const rate = 0.16 / (1 + epoch * 0.3);
+  const rate = (extend ? 0.045 : 0.16) / (1 + epoch * 0.3);
   for await (const block of source.stream().pipeThrough(new DecompressionStream("gzip"))
     .pipeThrough(new TextDecoderStream())) {
     const rows = (pending + block).split("\n");
@@ -91,7 +103,6 @@ for (let epoch = 0; epoch < epochs; epoch++) {
   console.log(JSON.stringify({ epoch: epoch + 1, sentences: seen, positions, alternativesSeen }));
 }
 
-const scale = 256;
 const quantized = new Uint8Array(weights.length * 2);
 const quantizedView = new DataView(quantized.buffer);
 for (let i = 0; i < weights.length; i++) {
@@ -105,9 +116,10 @@ const temporary = new URL("../../src/data/english-context.bin.part", import.meta
 await Bun.write(temporary, combined);
 renameSync(temporary, new URL("../../src/data/english-context.bin", import.meta.url));
 const report = {
+  initialSha256: extend ? initialHash : undefined,
   trainingSentences: expected.counts.train, epochs, maskedVerbPositions: positions,
   alternativesSeen, buckets: weights.length, scale, baseSha256: previousHash, sourceSha256: sourceHash,
   bytes: combined.byteLength, sha256: createHash("sha256").update(combined).digest("hex"),
 };
-await Bun.write(new URL("verb-weights-report.json", import.meta.url), JSON.stringify(report, null, 2) + "\n");
+await Bun.write(new URL(extend ? "../expanded/verbs.json" : "verb-weights-report.json", import.meta.url), JSON.stringify(report, null, 2) + "\n");
 console.log(JSON.stringify(report));

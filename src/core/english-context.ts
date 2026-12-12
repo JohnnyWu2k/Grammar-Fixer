@@ -1,3 +1,4 @@
+import confidence from "../data/english-verb-confidence.json";
 import spellingWeights from "../data/english-spelling-ranker.json";
 import { ENGLISH_VERBS } from "../data/english-verbs";
 import { VERB_FEATURES, VERB_RANK_BUCKETS, scoreVerb, verbContext, verbFeatures, verbForms } from "./english-verb-ranker";
@@ -45,9 +46,23 @@ export interface EnglishVerbPolicy {
   contextMargin: number;
   cueMargin: number;
   runnerUpMargin: number;
+  minimumConfidence?: number;
+  collect?: (range: TextRange, word: string, features: number[]) => void;
 }
 
-const defaultVerbPolicy: EnglishVerbPolicy = { contextMargin: 3.3, cueMargin: 1.45, runnerUpMargin: 0.75 };
+const defaultVerbPolicy: EnglishVerbPolicy = {
+  contextMargin: 0.5, cueMargin: 0.5, runnerUpMargin: 0.1, minimumConfidence: confidence.threshold,
+};
+
+function roleFeatures(role: number): number[] {
+  return [1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096].map(bit => Number(Boolean(role & bit)));
+}
+
+function evidenceFeatures(evidence: Evidence): number[] {
+  const { before, center, after, leftPair, rightPair } = evidence;
+  return [leftPair, rightPair, Math.min(leftPair, rightPair), before, center, after,
+    Math.max(before, center, after), evidence.score];
+}
 const bareVerbCue = /^(?:to|do|does|did|can|could|may|might|must|will|would|shall|should)(?:n't)?$/;
 const perfectCue = /^(?:have|has|had)(?:n't)?$/;
 const beCue = /^(?:am|is|are|was|were|be|been|being)(?:n't)?$/;
@@ -222,6 +237,9 @@ export function readEnglishModel(buffer: ArrayBuffer, verbPolicy = defaultVerbPo
         const before = words.slice(Math.max(0, i - 4), i);
         const after = words.slice(i + 1, i + 5);
         const previous = before.at(-1) ?? "";
+        // Preserve the noun in expressions such as "start work" or "finished work".
+        if (word === "work" && verbs.get(previous)?.some(form =>
+          /^(?:start|finish|resume|stop)$/.test(form.base))) continue;
         const auxiliary = modelAdverb.test(previous) ? (before.at(-2) ?? "") : previous;
         if (perfectCue.test(auxiliary) && after[0] === "to") continue;
         // A modal, infinitive, perfect or passive cue can constrain the slot.
@@ -235,7 +253,7 @@ export function readEnglishModel(buffer: ArrayBuffer, verbPolicy = defaultVerbPo
         const ranked = candidates.filter(form => !slot || form.word === word || form.role & slot).map(form => {
           verbFeatures(context, form, indices);
           const languageEvidence = score(form.word, neighbor, true);
-          return { word: form.word, score: scoreVerb(verbWeights, indices) / 256 + languageEvidence.score * 0.24,
+          return { word: form.word, role: form.role, score: scoreVerb(verbWeights, indices) / 256 + languageEvidence.score * 0.24,
             evidence: languageEvidence };
         }).sort((a, b) => b.score - a.score);
         const best = ranked[0]!;
@@ -252,6 +270,19 @@ export function readEnglishModel(buffer: ArrayBuffer, verbPolicy = defaultVerbPo
           && verbs.get(word)?.some(form => form.base === word && form.past === best.word);
         if ((changesPresentToPast || sameNumberBe.test(word + ":" + best.word))
           && ![...before, ...after].some(token => timeCue.test(token))) continue;
+        if (verbPolicy.collect || verbPolicy.minimumConfidence !== undefined) {
+          const features = [
+            best.score - original.score, best.score - second.score, best.score, original.score,
+            Number(slot !== 0), Number(corroborated), Number(i === 0), Number(i === matches.length - 1),
+            Number(perfectCue.test(auxiliary)), Number(bareVerbCue.test(auxiliary)), Number(beCue.test(auxiliary)),
+            Number(/^(?:he|she|it|i|we|they|you)$/.test(previous)),
+            ...roleFeatures(original.role), ...roleFeatures(best.role),
+            ...evidenceFeatures(original.evidence), ...evidenceFeatures(best.evidence),
+          ];
+          verbPolicy.collect?.(range, best.word, features);
+          const logit = confidence.weights.reduce((sum, weight, j) => sum + weight * features[j]!, confidence.intercept);
+          if (logit < (verbPolicy.minimumConfidence ?? -Infinity)) continue;
+        }
         yield { ...range, replacements: [matchCase(typed, best.word)], category: "grammar", confidence: "medium",
           reviewOnly: true, message: "本機英文模型依前後文建議動詞形式。" };
       }

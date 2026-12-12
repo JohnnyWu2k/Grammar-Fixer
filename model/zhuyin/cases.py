@@ -12,7 +12,8 @@ import re
 ROOT = Path(__file__).resolve().parents[2]
 WORK = ROOT / "model/.corpus"
 HAN = re.compile("[一-鿿]+")
-TARGETS = {"train": 2400, "dev": 720, "test": 1440}
+EXPANDED = os.environ.get("GRAMMEND_EXPANDED") == "1"
+TARGETS = {"train": 4800 if EXPANDED else 2400, "dev": 720, "test": 1440}
 LENGTHS = [2, 3, 4, 6, 8, 12]
 STYLES = ["marked", "joined", "unmarked"]
 
@@ -63,7 +64,8 @@ def main():
     # preferring early pages in the downloaded shards.
     pools = {split: [[] for _ in range(18)] for split in TARGETS}
     cap = 4 * max(TARGETS.values())
-    with gzip.open(WORK / "sentences.tsv.gz", "rt") as corpus:
+    directory = WORK / "expanded" if EXPANDED else WORK
+    with gzip.open(directory / "sentences.tsv.gz", "rt") as corpus:
         for row in corpus:
             split, article, text = row.rstrip("\n").split("\t", 2)
             runs = [run for run in HAN.findall(text) if len(run) >= 2]
@@ -94,7 +96,7 @@ def main():
     metrics = {}
     for split in ("test", "dev", "train"):
         counts = Counter()
-        destination = WORK / f"zhuyin-{split}.jsonl"
+        destination = directory / f"zhuyin-{split}.jsonl"
         with destination.open("w") as out:
             for i, bucket in enumerate(pools[split]):
                 goal = (TARGETS[split] + i) // len(pools[split])

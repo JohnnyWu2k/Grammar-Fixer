@@ -3,7 +3,8 @@ import { installZhuyinDictionary, zhuyinRankingPool } from "../../src/core/zhuyi
 import { rankingFeatures, withZhuyinFourgrams } from "../../src/core/zhuyin-ranking";
 
 const assets = new URL("../../src/data/", import.meta.url);
-const casesUrl = new URL("../.corpus/zhuyin-train.jsonl", import.meta.url);
+const casesUrl = new URL(process.env.GRAMMEND_EXPANDED === "1"
+  ? "../.corpus/expanded/zhuyin-train.jsonl" : "../.corpus/zhuyin-train.jsonl", import.meta.url);
 const corpus = (await Bun.file(casesUrl).text()).trim().split("\n");
 const wiki = readWikiModel(await Bun.file(new URL("wiki-context.bin", assets)).arrayBuffer());
 const model = withZhuyinFourgrams(wiki, await Bun.file(new URL("zhuyin-fourgrams.bin", assets)).arrayBuffer());

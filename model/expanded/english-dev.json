@@ -1,0 +1,157 @@
+{
+  "selected": {
+    "total": 10000,
+    "exactFirst": 7004,
+    "exactAny": 7195,
+    "misses": 2996,
+    "wrongEdits": 2782,
+    "rowsWithWrongEdits": 2322,
+    "clean": 10000,
+    "untouched": 8225,
+    "flaggedClean": 1775,
+    "suggestionsOnClean": 2118,
+    "policy": {
+      "contextMargin": 3.3,
+      "cueMargin": 1.45,
+      "runnerUpMargin": 0.75
+    }
+  },
+  "trials": [
+    {
+      "total": 10000,
+      "exactFirst": 7004,
+      "exactAny": 7195,
+      "misses": 2996,
+      "wrongEdits": 2782,
+      "rowsWithWrongEdits": 2322,
+      "clean": 10000,
+      "untouched": 8225,
+      "flaggedClean": 1775,
+      "suggestionsOnClean": 2118,
+      "policy": {
+        "contextMargin": 3.3,
+        "cueMargin": 1.45,
+        "runnerUpMargin": 0.75
+      }
+    },
+    {
+      "total": 10000,
+      "exactFirst": 7038,
+      "exactAny": 7229,
+      "misses": 2962,
+      "wrongEdits": 2841,
+      "rowsWithWrongEdits": 2364,
+      "clean": 10000,
+      "untouched": 8182,
+      "flaggedClean": 1818,
+      "suggestionsOnClean": 2176,
+      "policy": {
+        "contextMargin": 3.1,
+        "cueMargin": 1.45,
+        "runnerUpMargin": 0.75
+      }
+    },
+    {
+      "total": 10000,
+      "exactFirst": 6994,
+      "exactAny": 7185,
+      "misses": 3006,
+      "wrongEdits": 2763,
+      "rowsWithWrongEdits": 2305,
+      "clean": 10000,
+      "untouched": 8269,
+      "flaggedClean": 1731,
+      "suggestionsOnClean": 2067,
+      "policy": {
+        "contextMargin": 3.5,
+        "cueMargin": 1.1,
+        "runnerUpMargin": 0.6
+      }
+    },
+    {
+      "total": 10000,
+      "exactFirst": 7053,
+      "exactAny": 7244,
+      "misses": 2947,
+      "wrongEdits": 2834,
+      "rowsWithWrongEdits": 2361,
+      "clean": 10000,
+      "untouched": 8216,
+      "flaggedClean": 1784,
+      "suggestionsOnClean": 2135,
+      "policy": {
+        "contextMargin": 3.3,
+        "cueMargin": 1.0,
+        "runnerUpMargin": 0.55
+      }
+    },
+    {
+      "total": 10000,
+      "exactFirst": 7075,
+      "exactAny": 7266,
+      "misses": 2925,
+      "wrongEdits": 2883,
+      "rowsWithWrongEdits": 2395,
+      "clean": 10000,
+      "untouched": 8175,
+      "flaggedClean": 1825,
+      "suggestionsOnClean": 2190,
+      "policy": {
+        "contextMargin": 3.1,
+        "cueMargin": 1.0,
+        "runnerUpMargin": 0.6
+      }
+    },
+    {
+      "total": 10000,
+      "exactFirst": 7001,
+      "exactAny": 7192,
+      "misses": 2999,
+      "wrongEdits": 2752,
+      "rowsWithWrongEdits": 2300,
+      "clean": 10000,
+      "untouched": 8283,
+      "flaggedClean": 1717,
+      "suggestionsOnClean": 2045,
+      "policy": {
+        "contextMargin": 3.6,
+        "cueMargin": 1.0,
+        "runnerUpMargin": 0.5
+      }
+    },
+    {
+      "total": 10000,
+      "exactFirst": 6931,
+      "exactAny": 7122,
+      "misses": 3069,
+      "wrongEdits": 2687,
+      "rowsWithWrongEdits": 2244,
+      "clean": 10000,
+      "untouched": 8333,
+      "flaggedClean": 1667,
+      "suggestionsOnClean": 1985,
+      "policy": {
+        "contextMargin": 3.8,
+        "cueMargin": 1.1,
+        "runnerUpMargin": 0.6
+      }
+    },
+    {
+      "total": 10000,
+      "exactFirst": 7099,
+      "exactAny": 7290,
+      "misses": 2901,
+      "wrongEdits": 2881,
+      "rowsWithWrongEdits": 2393,
+      "clean": 10000,
+      "untouched": 8202,
+      "flaggedClean": 1798,
+      "suggestionsOnClean": 2151,
+      "policy": {
+        "contextMargin": 3.3,
+        "cueMargin": 0.9,
+        "runnerUpMargin": 0.4
+      }
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 """Fit the spelling ranker to near-neighbor choices from training articles."""
+import gzip
 import hashlib
 import json
 import os
@@ -57,22 +58,32 @@ def read_evidence():
 
 
 def main():
-    source = WORK / "sentences.tsv.gz"
-    report = json.loads((ROOT / "model/english/corpus-report.json").read_text())
+    extended = os.environ.get("GRAMMEND_EXPANDED") == "1"
+    directory = ROOT / "model/.corpus/expanded/english" if extended else WORK
+    source = directory / "sentences.tsv.gz"
+    report_path = "model/expanded/en-corpus.json" if extended else "model/english/corpus-report.json"
+    report = json.loads((ROOT / report_path).read_text())
     with source.open("rb") as file:
         source_hash = hashlib.file_digest(file, "sha256").hexdigest()
     if source_hash != report["sha256"]:
         raise ValueError("Original corpus hash mismatch")
 
     vocabulary, unigram, pairs, triples, prior = read_evidence()
+    if extended:
+        previous = json.loads((ROOT / "model/english/spelling-weights-report.json").read_text())
+        weights_file = ROOT / "src/data/english-spelling-ranker.json"
+        if hashlib.sha256(weights_file.read_bytes()).hexdigest() != previous["sha256"]:
+            raise ValueError("Expected the original spelling weights")
+        prior = json.loads(weights_file.read_text())
     original_vocabulary, forms = inputs()
     index = spelling_index(original_vocabulary)
     randomizer = random.Random(SEED)
     accepted = 0
     comparisons = []
     sentences = 0
-    sample_stride = max(1, round(report["counts"]["train"] / TRAIN_SENTENCES))
-    for split, _, sentence in corpus():
+    target = 500_000 if extended else TRAIN_SENTENCES
+    sample_stride = max(1, round(report["counts"]["train"] / target))
+    for split, _, sentence in corpus(directory):
         if split != "train":
             continue
         # Interleave deterministic samples across all corpus shards.
@@ -93,7 +104,7 @@ def main():
                 alternative_features = features(vocabulary[alternative], neighbors, 0, unigram, pairs, triples)[:WIDTH]
                 comparisons.append(winner - alternative_features)
             accepted += 1
-        if sentences == TRAIN_SENTENCES:
+        if sentences == target:
             break
 
     matrix = np.asarray(comparisons, dtype=np.float32)
@@ -109,7 +120,12 @@ def main():
     (ROOT / "src/data/english-spelling-ranker.json").write_text(payload)
     result = {"trainingSentences": sentences, "ambiguousCases": accepted, "rankComparisons": len(comparisons),
               "sourceSha256": source_hash, "sha256": hashlib.sha256(payload.encode()).hexdigest()}
-    (ROOT / "model/english/spelling-weights-report.json").write_text(json.dumps(result, indent=2) + "\n")
+    if extended:
+        result["initialSha256"] = previous["sha256"]
+        (ROOT / "public/english-context-articles.txt.gz").write_bytes(
+            gzip.compress((directory / "articles.txt").read_bytes(), mtime=0))
+    destination = "model/expanded/spelling.json" if extended else "model/english/spelling-weights-report.json"
+    (ROOT / destination).write_text(json.dumps(result, indent=2) + "\n")
     print(json.dumps(result, indent=2))
 
 

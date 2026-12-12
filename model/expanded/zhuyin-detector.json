@@ -1,0 +1,7 @@
+{
+  "trainPositive": 1600,
+  "trainNegative": 230,
+  "epochs": 18,
+  "bytes": 192,
+  "sha256": "abb2ce7e74a73821ad3ca69fe9cf6971d47a7e1f559e9f4da5af5c89df954624"
+}

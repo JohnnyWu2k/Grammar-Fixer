@@ -15,7 +15,8 @@ os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[2]
-CORPUS = ROOT / "model/.corpus/sentences.tsv.gz"
+EXPANDED = os.environ.get("GRAMMEND_EXPANDED") == "1"
+CORPUS = ROOT / "model/.corpus" / ("expanded" if EXPANDED else "") / "sentences.tsv.gz"
 OUTPUT = ROOT / "src/data/wiki-homophone-ranker.json"
 MODEL = ROOT / "src/data/wiki-context.bin"
 SAMPLE_STRIDE = 12
@@ -43,6 +44,11 @@ def read_count_tables():
 
 def training_evidence(groups, pairs, triples, rng):
     unigram, exact_pairs, exact_triples = (Counter() for _ in range(3))
+    if EXPANDED:
+        # Exact counts are saved in the packed tables' key order for leave-one-out training.
+        unigram = np.load(CORPUS.parent / "counts-1.npy").tolist()
+        exact_pairs = dict(zip(pairs, np.load(CORPUS.parent / "counts-2.npy").tolist(), strict=True))
+        exact_triples = dict(zip(triples, np.load(CORPUS.parent / "counts-3.npy").tolist(), strict=True))
     samples = []
     train_count = 0
     with gzip_open(CORPUS, "rt", encoding="utf-8") as corpus:
@@ -51,18 +57,21 @@ def training_evidence(groups, pairs, triples, rng):
             if split != "train":
                 continue
             train_count += 1
+            if EXPANDED and train_count % SAMPLE_STRIDE:
+                continue
             runs = HAN.findall(sentence)
-            for run in runs:
-                codes = tuple(map(ord, run))
-                unigram.update(codes)
-                for left, right in zip(codes, codes[1:]):
-                    key = left * BASE + right
-                    if key in pairs:
-                        exact_pairs[key] += 1
-                for left, center, right in zip(codes, codes[1:], codes[2:]):
-                    key = (left * BASE + center) * BASE + right
-                    if key in triples:
-                        exact_triples[key] += 1
+            if not EXPANDED:
+                for run in runs:
+                    codes = tuple(map(ord, run))
+                    unigram.update(codes)
+                    for left, right in zip(codes, codes[1:]):
+                        key = left * BASE + right
+                        if key in pairs:
+                            exact_pairs[key] += 1
+                    for left, center, right in zip(codes, codes[1:], codes[2:]):
+                        key = (left * BASE + center) * BASE + right
+                        if key in triples:
+                            exact_triples[key] += 1
             if train_count % SAMPLE_STRIDE == 0:
                 options = [(run, i) for run in runs for i in range(1, len(run) - 1) if run[i] in groups]
                 if options:
@@ -154,7 +163,8 @@ def fit(features, labels):
 
 
 def main():
-    expected = json.loads((ROOT / "model/wiki/corpus-report.json").read_text())
+    report = "model/expanded/zh-corpus.json" if EXPANDED else "model/wiki/corpus-report.json"
+    expected = json.loads((ROOT / report).read_text())
     with CORPUS.open("rb") as source:
         actual_hash = file_digest(source, "sha256").hexdigest()
     if actual_hash != expected["sha256"]:

@@ -7,7 +7,8 @@ const assets = new URL("../../src/data/", import.meta.url);
 const wiki = readWikiModel(await Bun.file(new URL("wiki-context.bin", assets)).arrayBuffer());
 const model = withZhuyinFourgrams(wiki, await Bun.file(new URL("zhuyin-fourgrams.bin", assets)).arrayBuffer());
 installZhuyinDictionary(await Bun.file(new URL("mcbopomofo.generated.txt", assets)).text());
-const cases = (await Bun.file(new URL("../.corpus/zhuyin-train.jsonl", import.meta.url)).text()).trim().split("\n");
+const cases = (await Bun.file(new URL(process.env.GRAMMEND_EXPANDED === "1"
+  ? "../.corpus/expanded/zhuyin-train.jsonl" : "../.corpus/zhuyin-train.jsonl", import.meta.url)).text()).trim().split("\n");
 const words = FREQUENCY_WORDS.filter((word, index) => index % 15 >= 3 && /^[a-z]{4,11}$/.test(word));
 
 function sample(label: number, keys: string, before: string, after: string) {

@@ -11,8 +11,8 @@ TOKEN = re.compile(r"[A-Za-z]+(?:'[A-Za-z]+)*")
 CHUNKS = re.compile(r"[A-Za-z']+(?:[ \t]+[A-Za-z']+)*")
 
 
-def corpus():
-    with gzip.open(WORK / "sentences.tsv.gz", "rt") as source:
+def corpus(directory=WORK):
+    with gzip.open(directory / "sentences.tsv.gz", "rt") as source:
         for line in source:
             split, article, sentence = line.rstrip("\n").split("\t", 2)
             yield split, article, sentence
