@@ -2,6 +2,7 @@
 import gzip
 import hashlib
 import json
+import os
 from pathlib import Path
 import struct
 import sys
@@ -12,7 +13,8 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "model/wiki"))
 from train import build_readings, DATA, HAN_RUN
 
-WORK = ROOT / "model/.corpus/expanded"
+TAIWAN = os.environ.get("GRAMMEND_TAIWAN") == "1"
+WORK = ROOT / "model/.corpus" / ("taiwan/combined" if TAIWAN else "expanded")
 
 
 def characters():
@@ -81,7 +83,7 @@ def main():
     for name, table in tables.items():
         (DATA / name).write_bytes(table)
         report[name] = dict(bytes=len(table), sha256=hashlib.sha256(table).hexdigest())
-    (ROOT / "model/expanded/context.json").write_text(json.dumps(report, indent=2) + "\n")
+    (ROOT / "model" / ("taiwan" if TAIWAN else "expanded") / "context.json").write_text(json.dumps(report, indent=2) + "\n")
     (ROOT / "public/wiki-context-articles.txt.gz").write_bytes(
         gzip.compress((WORK / "articles.txt").read_bytes(), mtime=0))
     print(report, flush=True)

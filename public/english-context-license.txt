@@ -26,3 +26,20 @@ characters, counted text sequences and generated synthetic correction cases.
 Derived tables are shared under CC BY-SA 3.0.
 https://creativecommons.org/licenses/by-sa/3.0/
 See the dictionary notices bundled with the project for lexical resources.
+
+Taiwan public-sector contributions, retrieved 2026-12-12
+The prefix data.gov.tw:ID:HASH gives the dataset ID and a BLAKE2b-128
+fingerprint of the normalized source body. The following agencies provided
+the texts. The experiment removed markup and duplicate sentences and used
+the remaining training split to update model weights. Changes are by the
+Grammend project. The agencies do not endorse this project.
+Government Open Data License v1.0 https://data.gov.tw/license
+CC0 https://creativecommons.org/publicdomain/zero/1.0/
+行政院 — 行政院英文網站新聞稿 — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/9500
+行政院 — 行政院消費者保護會-消費者保護新聞稿(英文版) — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/48485
+數位發展部 — 數位發展部新聞發布（英文） — 公眾領域貢獻宣告(CC0)
+https://data.gov.tw/dataset/172812
+外交部 — 外交部全球資訊網-英文版-新聞稿(Press Releases) — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/32221

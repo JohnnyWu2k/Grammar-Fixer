@@ -1,0 +1,238 @@
+{
+  "counts": {
+    "train": 133239,
+    "dev": 16825,
+    "test": 17078
+  },
+  "trainingDocuments": 19403,
+  "byDataset": {
+    "6420": {
+      "counts": {
+        "train": 5823,
+        "dev": 611,
+        "test": 752
+      },
+      "bodySha256": "08fafe3637e6abc3f4ee79b6a3b0d87b46891367553298fe1f2f6397dab75519"
+    },
+    "6421": {
+      "counts": {
+        "train": 616,
+        "dev": 78,
+        "test": 92
+      },
+      "bodySha256": "edc6a84180bb651fed74aeab96a6fd0ea94e5d17c55b9e60faddae48c1369c14"
+    },
+    "30143": {
+      "counts": {
+        "train": 5834,
+        "test": 701,
+        "dev": 714
+      },
+      "bodySha256": "3fa890fc0e6f5302f8b11d343c4a53c0aca5268dc76da4726f0c30acbccc7886"
+    },
+    "48504": {
+      "counts": {
+        "train": 1868,
+        "test": 260,
+        "dev": 295
+      },
+      "bodySha256": "26a1a9cf4d499c519f49e3d3670a4bc10425d02fc849ea5e2bef5aabf14d128f"
+    },
+    "48659": {
+      "counts": {
+        "dev": 380,
+        "train": 3196,
+        "test": 379
+      },
+      "bodySha256": "9fb0231dc3de9b41355a4497f9a24b1332516fb3f2e93829599beaa92ec50d97"
+    },
+    "48672": {
+      "counts": {
+        "train": 90,
+        "test": 9,
+        "dev": 2
+      },
+      "bodySha256": "6a84cf8465aac5a3046ea83a2b6532f1d1ffa5aaba54201dc87cedccf6032573"
+    },
+    "128337": {
+      "counts": {
+        "train": 297,
+        "dev": 43,
+        "test": 54
+      },
+      "bodySha256": "e8093d025509a09045413b3a5027defc0a8e02878a63f85db0f23e6f6d96c731"
+    },
+    "166117": {
+      "counts": {
+        "dev": 5,
+        "train": 37
+      },
+      "bodySha256": "0a0b3642134e2932bd41a5fcbb451332729024275c1e3ec92afa731d2686a673"
+    },
+    "17148": {
+      "counts": {
+        "dev": 243,
+        "train": 2186,
+        "test": 220
+      },
+      "bodySha256": "224d6c598cb393e1b04bd7e6b7baf7282273738e57558ff05a6efaa992496594"
+    },
+    "11060": {
+      "counts": {
+        "train": 19208,
+        "dev": 2350,
+        "test": 2493
+      },
+      "bodySha256": "e23cb867cb56995ada9d089d7dfd66f0ebe441624b5e8d984a9b7673964ab9bf"
+    },
+    "22927": {
+      "counts": {
+        "train": 1107,
+        "test": 103,
+        "dev": 118
+      },
+      "bodySha256": "9060528cfbf40cfa86b72e1b9c06b99de8590370dcaa25b4a8a1e2df6266764d"
+    },
+    "163760": {
+      "counts": {
+        "train": 2864,
+        "dev": 348,
+        "test": 451
+      },
+      "bodySha256": "ea8baa2c2fbc81af16fe4cc107fea6373be5a5bb81f093cd6a1fd76d8f3c6950"
+    },
+    "163761": {
+      "counts": {
+        "train": 52
+      },
+      "bodySha256": "d6d64e29e47ef15ee9fc8a3715b3d427f2666ef118c79f4f02362016dfebb76e"
+    },
+    "175337": {
+      "counts": {
+        "train": 687,
+        "dev": 81,
+        "test": 57
+      },
+      "bodySha256": "9cbbd75d100c82dbce9079f11d7b2bdac5135c8961db93f1af199a8b69d2cbb7"
+    },
+    "94024": {
+      "counts": {
+        "dev": 1603,
+        "train": 15223,
+        "test": 2184
+      },
+      "bodySha256": "c2e9c6a1c24422950d1e7165260602da2c759c4f5a213799f3a62ae09e2a351f"
+    },
+    "160949": {
+      "counts": {
+        "train": 1272,
+        "test": 149,
+        "dev": 160
+      },
+      "bodySha256": "3ac1ab3e02bbbf6c2cb54ccecb6f7fad59e3ccf1bc18f2fff20bb486c34ef5df"
+    },
+    "166658": {
+      "counts": {
+        "train": 148,
+        "dev": 9,
+        "test": 30
+      },
+      "bodySha256": "61a439fcbfaa10138d686b9f341f68dc66620ba6e2ee29b1261810d75a64f92f"
+    },
+    "139722": {
+      "counts": {
+        "train": 55797,
+        "dev": 7504,
+        "test": 6914
+      },
+      "bodySha256": "1828478c8cffbb01109f5dbf021a957b5e5c0d196949e80caff3f507c0fb747d"
+    },
+    "122908": {
+      "counts": {
+        "train": 1938,
+        "test": 241,
+        "dev": 278
+      },
+      "bodySha256": "db36afe48ef6ee80d2a7cd10d33b2035f86712622185bb820978f28976cdaf57"
+    },
+    "147821": {
+      "counts": {
+        "train": 338,
+        "dev": 10,
+        "test": 48
+      },
+      "bodySha256": "a355707331489a17d045acc8fa04ab713cf714685ecb2221ba37ab47711c0133"
+    },
+    "178226": {
+      "counts": {
+        "train": 2460,
+        "dev": 376,
+        "test": 196
+      },
+      "bodySha256": "e55d9bb0c42675717c71b7ba32d8529412229c4123d643feaf1e68a9147509f0"
+    },
+    "6040": {
+      "counts": {
+        "train": 2588,
+        "test": 422,
+        "dev": 364
+      },
+      "bodySha256": "bb9a360e4243f2fa28bccad25b4ef6462bafe58128c36d979676b37ee13934ee"
+    },
+    "7308": {
+      "counts": {
+        "train": 65
+      },
+      "bodySha256": "63e00e66c20dcde551855c139e00e082b54515176771f631cfddaeef81440d33"
+    },
+    "8372": {
+      "counts": {
+        "train": 4499,
+        "test": 611,
+        "dev": 525
+      },
+      "bodySha256": "8f19f46b7217cba7fa3bcd6f2bf4375703707d9ce0036a0096520a2401bfc297"
+    },
+    "46112": {
+      "counts": {
+        "train": 141,
+        "test": 34,
+        "dev": 73
+      },
+      "bodySha256": "fcdbf305cf9726ea076d3a20797a50da86066a54ab7ebd03db30aa2dd486f6b7"
+    },
+    "175903": {
+      "counts": {
+        "train": 2958,
+        "dev": 386,
+        "test": 396
+      },
+      "bodySha256": "4f57f35e3d38046ae21bff776eb5de32bd6f16bbabc4217693afc2467e30bd68"
+    },
+    "173797": {
+      "counts": {
+        "train": 1509,
+        "test": 221,
+        "dev": 230
+      },
+      "bodySha256": "b21a816b16b30a9899606d3adc0ec8a88bb654aed86c3b10ccc9fb3cc9049e6a"
+    },
+    "11205": {
+      "counts": {
+        "train": 405,
+        "dev": 35,
+        "test": 58
+      },
+      "bodySha256": "3b51fd019d877235ef4ec71b483368cd88d13148afa7d2ff72487b8ef8fd974f"
+    },
+    "179010": {
+      "counts": {
+        "train": 33,
+        "test": 3,
+        "dev": 4
+      },
+      "bodySha256": "d5ea4948426da8db1d135204a787b6b3362068dc64e919f34d8f2f609c7c3ff0"
+    }
+  },
+  "sha256": "6e5a6aa88a0e503277279bbc67572aee74c11cdbb2188247bc341c2ae8bedf9c"
+}

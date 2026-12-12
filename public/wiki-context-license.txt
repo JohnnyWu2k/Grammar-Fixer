@@ -26,3 +26,70 @@ characters, counted text sequences and generated synthetic correction cases.
 Derived tables are shared under CC BY-SA 3.0.
 https://creativecommons.org/licenses/by-sa/3.0/
 See the dictionary notices bundled with the project for lexical resources.
+
+Taiwan public-sector contributions, retrieved 2026-12-12
+The prefix data.gov.tw:ID:HASH gives the dataset ID and a BLAKE2b-128
+fingerprint of the normalized source body. The following agencies provided
+the texts. The experiment removed markup and duplicate sentences and used
+the remaining training split to update model weights. Changes are by the
+Grammend project. The agencies do not endorse this project.
+Government Open Data License v1.0 https://data.gov.tw/license
+CC0 https://creativecommons.org/publicdomain/zero/1.0/
+行政院 — 行政院即時新聞 — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/6420
+行政院 — 行政院消費者保護會-消費者保護新聞稿 — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/6421
+外交部 — 外交部全球資訊網-中文版-新聞稿 — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/30143
+行政院 — 行政院雲嘉南區聯合服務中心-焦點新聞 — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/48504
+行政院 — 行政院南部聯合服務中心-中心新聞 — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/48659
+行政院 — 行政院東部聯合服務中心-焦點新聞 — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/48672
+臺北市政府資訊局 — 臺北市市政網站整合平台之新聞稿 — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/128337
+國家文官學院 — 國家文官學院新聞稿 — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/166117
+衛生福利部食品藥物管理署 — 食藥闢謠專區資料集 — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/17148
+衛生福利部食品藥物管理署 — 本署新聞公告資料集 — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/11060
+國家發展委員會 — 國家發展委員會新聞稿 — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/22927
+數位發展部 — 數位發展部新聞發布 — 公眾領域貢獻宣告(CC0)
+https://data.gov.tw/dataset/163760
+數位發展部 — 數位發展部新聞參考資料 — 公眾領域貢獻宣告(CC0)
+https://data.gov.tw/dataset/163761
+數位發展部 — 數位發展部資通安全署新聞稿 — 公眾領域貢獻宣告(CC0)
+https://data.gov.tw/dataset/175337
+資訊服務處 — 中央研究院院新聞稿 — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/94024
+資訊處 — 考試院新聞 — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/160949
+考選部 — 考選部新聞 — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/166658
+新北市政府研究發展考核委員會 — 新北市政府新聞稿_下載附件版 — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/139722
+新北市政府觀光旅遊局 — 新北市觀光旅遊景點(中文) — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/122908
+新北市政府研究發展考核委員會 — 新北市政府焦點新聞 — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/147821
+客家委員會 — 客家委員會新聞稿(語料庫) — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/178226
+金融監督管理委員會 — 金管會新聞稿 — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/6040
+交通部 — 交通新聞稿 — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/7308
+財政部 — 財政部各單位暨所屬機關新聞稿 — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/8372
+總統府 — 總統府新聞 — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/46112
+台灣中油股份有限公司 — 台灣中油公司新聞稿 — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/175903
+國立科學工藝博物館 — 國立科學工藝博物館即時新聞 — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/173797
+勞動部勞動力發展署 — 勞動力發展署─新聞稿 — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/11205
+原住民族委員會 — 原住民族委員會新聞稿 — 政府資料開放授權條款-第1版
+https://data.gov.tw/dataset/179010

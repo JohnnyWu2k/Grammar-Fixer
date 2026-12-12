@@ -1,6 +1,8 @@
 # 本機校正模型
 
-最新的 762 萬句訓練結果與重現步驟見[擴充訓練](expanded/README.md)。
+台灣政府公開資料的語料來源及訓練結果見[台灣語料實驗](taiwan/README.md)。
+
+前一輪 762 萬句訓練結果與重現步驟見[擴充訓練](expanded/README.md)。
 
 上輪多來源訓練的結果見[四百萬句實驗](fresh/results.md)，語料來源與訓練步驟見[實驗說明](fresh/README.md)。舊版三組模型的比較見[封存評估](recall-evaluation.md)。
 

@@ -11,13 +11,15 @@ from training_data import WORK, corpus, corruption, inputs, segments
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("split", choices=["dev", "test"])
+    parser.add_argument("--taiwan", action="store_true")
     args = parser.parse_args()
+    directory = WORK.parent / "taiwan/en" if args.taiwan else WORK
     vocab, forms = inputs()
     rng = random.Random(74132)
     counts = Counter()
-    filename = WORK / f"cases-{args.split}.jsonl"
+    filename = directory / f"cases-{args.split}.jsonl"
     with filename.open("w") as out:
-        for split, article, sentence in corpus():
+        for split, article, sentence in corpus(directory):
             if split != args.split:
                 continue
             category = "spelling" if counts["spelling"] == counts["verb"] else "verb"

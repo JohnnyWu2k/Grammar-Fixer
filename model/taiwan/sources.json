@@ -1,0 +1,334 @@
+{
+  "6420": {
+    "name": "行政院即時新聞",
+    "provider": "行政院",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://www.ey.gov.tw/NewOpenData/JSON/154",
+    "format": "JSON",
+    "field": "內容",
+    "language": "zh",
+    "sha256": "a0be55c7a25641f752bbf2a8ba55fb5ab191a7a054a8f5d347ea871c22b10206"
+  },
+  "6421": {
+    "name": "行政院消費者保護會-消費者保護新聞稿",
+    "provider": "行政院",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://www.ey.gov.tw/NewOpenData/JSON/185",
+    "format": "JSON",
+    "field": "內容",
+    "language": "zh",
+    "sha256": "df47e2526e1d11787f808117c00009145e9347bd140cd9bce8e8f9411a71fa8a"
+  },
+  "9500": {
+    "name": "行政院英文網站新聞稿",
+    "provider": "行政院",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://www.ey.gov.tw/NewOpenData/JSON/157",
+    "format": "JSON",
+    "field": "內容",
+    "language": "en",
+    "sha256": "03d9b5fed58b51ab8e1b12d07b661600d6fbec0d0c0f12d5a55354047f4d45de"
+  },
+  "30143": {
+    "name": "外交部全球資訊網-中文版-新聞稿",
+    "provider": "外交部",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://www.mofa.gov.tw/OpenData.aspx?SN=EE2F7076AA496A86",
+    "format": "JSON",
+    "field": "內容",
+    "language": "zh",
+    "sha256": "433508d3a0778e7a7d9d4358f28cfbbf651f988ac26ee2042f873d18239c6ffc"
+  },
+  "48485": {
+    "name": "行政院消費者保護會-消費者保護新聞稿(英文版)",
+    "provider": "行政院",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://www.ey.gov.tw/NewOpenData/JSON/128",
+    "format": "JSON",
+    "field": "內容",
+    "language": "en",
+    "sha256": "6318adfe63f3cc95863d331b7f7d3ce12a306e3392f4df1f18e5a9cb14a7a7ba"
+  },
+  "48504": {
+    "name": "行政院雲嘉南區聯合服務中心-焦點新聞",
+    "provider": "行政院",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://www.ey.gov.tw/NewOpenData/JSON/88",
+    "format": "JSON",
+    "field": "內容",
+    "language": "zh",
+    "sha256": "72236e806885091cf9997757ed318be8c0a2a44c51ee52c4d002c8bb3a026493"
+  },
+  "48659": {
+    "name": "行政院南部聯合服務中心-中心新聞",
+    "provider": "行政院",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://www.ey.gov.tw/NewOpenData/JSON/74",
+    "format": "JSON",
+    "field": "內容",
+    "language": "zh",
+    "sha256": "0dff31133a389c9454d90a842703b71766ad34e1aebd63456bb48d8a79fdfecc"
+  },
+  "48672": {
+    "name": "行政院東部聯合服務中心-焦點新聞",
+    "provider": "行政院",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://www.ey.gov.tw/NewOpenData/JSON/51",
+    "format": "JSON",
+    "field": "內容",
+    "language": "zh",
+    "sha256": "cd054a4651633eb835aa2ba22544d4cde42e37bed69eccff037981f972949f2d"
+  },
+  "128337": {
+    "name": "臺北市市政網站整合平台之新聞稿",
+    "provider": "臺北市政府資訊局",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://www.gov.taipei/OpenData.aspx?SN=ABBF62618F53F8DE",
+    "format": "JSON",
+    "field": "內容",
+    "language": "zh",
+    "sha256": "a781666102ce177825f35538fa219579829bda93782b0a79c9be5f8883c7d841"
+  },
+  "166117": {
+    "name": "國家文官學院新聞稿",
+    "provider": "國家文官學院",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://www.nacs.gov.tw/OpenData.aspx?SN=38F3F9325113076C",
+    "format": "JSON",
+    "field": "內容",
+    "language": "zh",
+    "sha256": "bd0b29609209cbd2555cdb35b7643785e63b671d214b69b8139d65228bf95f0e"
+  },
+  "17148": {
+    "name": "食藥闢謠專區資料集",
+    "provider": "衛生福利部食品藥物管理署",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://data.fda.gov.tw/data/opendata/export/159/json",
+    "format": "JSON",
+    "field": "內容",
+    "language": "zh",
+    "sha256": "1024b3e361a6fe66e52ca8ab4ed43290f4f562ec28233cb45d2920d190b56ff5"
+  },
+  "11060": {
+    "name": "本署新聞公告資料集",
+    "provider": "衛生福利部食品藥物管理署",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://data.fda.gov.tw/data/opendata/export/120/json",
+    "format": "JSON",
+    "field": "內容",
+    "language": "zh",
+    "sha256": "9df59d7f7ee870ccc7407ef1800a71a50b362772881146d694a5f6933ec3a44c"
+  },
+  "22927": {
+    "name": "國家發展委員會新聞稿",
+    "provider": "國家發展委員會",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://www.ndc.gov.tw/OpenData.aspx?SN=99606AC2FCD53A3A",
+    "format": "CSV",
+    "field": "內容",
+    "language": "zh",
+    "sha256": "7c51ffa00c9a9c58581ec0f8a9c566112da6ec3ed22d8b930e213a58619c0014"
+  },
+  "163760": {
+    "name": "數位發展部新聞發布",
+    "provider": "數位發展部",
+    "license": "公眾領域貢獻宣告(CC0)",
+    "url": "https://www-api.moda.gov.tw/OpenData/json/9",
+    "format": "JSON",
+    "field": "網頁內容",
+    "language": "zh",
+    "sha256": "015a027705fdaf90d5ff3abfd88f4c657a9cc90fc7385d890ad0f4e6a70cf4ab"
+  },
+  "163761": {
+    "name": "數位發展部新聞參考資料",
+    "provider": "數位發展部",
+    "license": "公眾領域貢獻宣告(CC0)",
+    "url": "https://www-api.moda.gov.tw/OpenData/json/10",
+    "format": "JSON",
+    "field": "網頁內容",
+    "language": "zh",
+    "sha256": "a0ecf62999ac0807eb803cb6c3812ffea5b766a71098b054426ad02817699d2b"
+  },
+  "172812": {
+    "name": "數位發展部新聞發布（英文）",
+    "provider": "數位發展部",
+    "license": "公眾領域貢獻宣告(CC0)",
+    "url": "https://www-api.moda.gov.tw/OpenData/json/22",
+    "format": "JSON",
+    "field": "網頁內容",
+    "language": "en",
+    "sha256": "2dba609d5aabf7bdf59ae6752fcb904e4761c885248bec650c095311288e9eaa"
+  },
+  "175337": {
+    "name": "數位發展部資通安全署新聞稿",
+    "provider": "數位發展部",
+    "license": "公眾領域貢獻宣告(CC0)",
+    "url": "https://www-api.moda.gov.tw/OpenData/json/23",
+    "format": "JSON",
+    "field": "網頁內容",
+    "language": "zh",
+    "sha256": "6bb73ad9c51eb48e32446723360a986a2521345be30ff62206ec4341f1e7c38b"
+  },
+  "94024": {
+    "name": "中央研究院院新聞稿",
+    "provider": "資訊服務處",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://file.apps.sinica.edu.tw/filepool/opendata/news_ch.json",
+    "format": "JSON",
+    "field": "網頁內容",
+    "language": "zh",
+    "sha256": "45adba855d043d9c66abad8207ad179ed3e2d04b79e5ffd24110c28cda67a98a"
+  },
+  "160949": {
+    "name": "考試院新聞",
+    "provider": "資訊處",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://www.exam.gov.tw/OpenData.aspx?SN=24474215983F6554",
+    "format": "JSON",
+    "field": "內文",
+    "language": "zh",
+    "sha256": "529b6b7df046aef7e797f6dedc92ef3625817d72ed8668d08ca6c86ef7368478"
+  },
+  "166658": {
+    "name": "考選部新聞",
+    "provider": "考選部",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://wwwc.moex.gov.tw/main/news/wfrmNewsJsonDetail.aspx",
+    "format": "JSON",
+    "field": "內文",
+    "language": "zh",
+    "sha256": "c2911f896b6df3213f7c1b7f2112ad029fcd904faea9893eabc400d73606fdc7"
+  },
+  "32221": {
+    "name": "外交部全球資訊網-英文版-新聞稿(Press Releases)",
+    "provider": "外交部",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://en.mofa.gov.tw/OpenData.aspx?SN=086AB1BAE8BA7AA1",
+    "format": "JSON",
+    "field": "Text",
+    "language": "en",
+    "sha256": "a3f3e2030e75790cb52e90a3a9ef9e6c55fb14a2492c30ee9c76000e57cde5e8"
+  },
+  "139722": {
+    "name": "新北市政府新聞稿_下載附件版",
+    "provider": "新北市政府研究發展考核委員會",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://data.ntpc.gov.tw/api/datasets/a862c802-13c7-4a67-a759-e99a1ec5e553/csv/file",
+    "format": "CSV",
+    "field": "Content",
+    "language": "zh",
+    "sample": 12000,
+    "bodySha256": "1828478c8cffbb01109f5dbf021a957b5e5c0d196949e80caff3f507c0fb747d"
+  },
+  "122908": {
+    "name": "新北市觀光旅遊景點(中文)",
+    "provider": "新北市政府觀光旅遊局",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://data.ntpc.gov.tw/api/datasets/b3a30a19-4b89-4da2-8d99-18200dc5dfde/csv/file",
+    "format": "CSV",
+    "field": "Toldescribe",
+    "language": "zh",
+    "sha256": "70350cd871473c49de03ebc135322162837cba8e078472ff239f67b23df2042c"
+  },
+  "147821": {
+    "name": "新北市政府焦點新聞",
+    "provider": "新北市政府研究發展考核委員會",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://data.ntpc.gov.tw/api/datasets/0516bc87-2c1e-4c73-bb7b-78538024eef4/csv/file",
+    "format": "CSV",
+    "field": "description",
+    "language": "zh",
+    "sha256": "0b8e7b9a502ad5b643b1144d2a6ec2f22cfc15e8275e02f4b9d54a9990a3f9ee"
+  },
+  "178226": {
+    "name": "客家委員會新聞稿(語料庫)",
+    "provider": "客家委員會",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://cloud.hakka.gov.tw/Pub/Opendata/DTST20260700004.json",
+    "format": "JSON",
+    "field": "description",
+    "language": "zh",
+    "sample": 400,
+    "bodySha256": "e55d9bb0c42675717c71b7ba32d8529412229c4123d643feaf1e68a9147509f0"
+  },
+  "6040": {
+    "name": "金管會新聞稿",
+    "provider": "金融監督管理委員會",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://www.fsc.gov.tw/RSS/Messages?serno=201202290009&language=chinese",
+    "format": "XML",
+    "field": "description",
+    "language": "zh",
+    "sha256": "6b67a16a36f6434b8909a9b841c1451bc86e4b50a32b65b670d25fa71a3aa71c"
+  },
+  "7308": {
+    "name": "交通新聞稿",
+    "provider": "交通部",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://www.motc.gov.tw/ch/app/rss/News",
+    "format": "XML",
+    "field": "description",
+    "language": "zh",
+    "sha256": "bad1e3062a79ea5c91adcd4636dd71253ae46ad3807b119252e14c1c51b463b3"
+  },
+  "8372": {
+    "name": "財政部各單位暨所屬機關新聞稿",
+    "provider": "財政部",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://www.mof.gov.tw/Rss/384fb3077bb349ea973e7fc6f13b6974",
+    "format": "XML",
+    "field": "description",
+    "language": "zh",
+    "sha256": "f9cb49a480107f347ef8d69603be5503586cd734e4931803639c7e9639155742"
+  },
+  "46112": {
+    "name": "總統府新聞",
+    "provider": "總統府",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://www.president.gov.tw/Handler/GetNews.ashx",
+    "format": "JSON",
+    "field": "Description",
+    "language": "zh",
+    "sha256": "249bc9233771dac1a6fa6b240c371c1a5d413532dbc2ea0ecb685a7beed71a09"
+  },
+  "175903": {
+    "name": "台灣中油公司新聞稿",
+    "provider": "台灣中油股份有限公司",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://www3.cpc.com.tw/opendata_a06/台灣中油公司新聞稿.csv",
+    "format": "CSV",
+    "field": "新聞稿內文",
+    "language": "zh",
+    "sha256": "9f7298eae613b0b1162e23bcde3ab9aa050aae61cba00b06183c050814a1de30"
+  },
+  "173797": {
+    "name": "國立科學工藝博物館即時新聞",
+    "provider": "國立科學工藝博物館",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://websrv.nstm.gov.tw/otherinfo/opendata/NewsOpenData.ashx",
+    "format": "JSON",
+    "field": "內容說明",
+    "language": "zh",
+    "sha256": "6f036b789014f0ff1ad311c20d92bf2332e7e305ae9b8afc533081ca20cb0c69"
+  },
+  "11205": {
+    "name": "勞動力發展署─新聞稿",
+    "provider": "勞動部勞動力發展署",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://apiservice.mol.gov.tw/OdService/download/A17040000J-000001-U5R",
+    "format": "JSON",
+    "field": "description（描述）",
+    "language": "zh",
+    "sha256": "61a34866f0cf2e276cb748dd1b5bc0f3df915a3ebb219888e33261d476726208"
+  },
+  "179010": {
+    "name": "原住民族委員會新聞稿",
+    "provider": "原住民族委員會",
+    "license": "政府資料開放授權條款-第1版",
+    "url": "https://data.cip.gov.tw/API/v1/dump/datastore/A53000000A-115085-001",
+    "format": "JSON",
+    "field": "摘要描述",
+    "language": "zh",
+    "sha256": "9bad5c847862ab91df7a45e8a87e4202645b92c7286a342e50d6682b1e72aa33"
+  }
+}

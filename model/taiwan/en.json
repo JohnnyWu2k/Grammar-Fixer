@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "dev": 1013,
+    "test": 1224,
+    "train": 9545
+  },
+  "trainingDocuments": 1262,
+  "byDataset": {
+    "9500": {
+      "counts": {
+        "dev": 114,
+        "test": 85,
+        "train": 729
+      },
+      "bodySha256": "94b4032b47c51bccf12d9bb6548448b86afbc18b3bb68a902291cbe745950453"
+    },
+    "48485": {
+      "counts": {
+        "train": 121,
+        "dev": 7
+      },
+      "bodySha256": "57bbf223505c7d8982faf8c663c0e8d359de0fb0752beedc86871566f0dde2f9"
+    },
+    "172812": {
+      "counts": {
+        "train": 1364,
+        "dev": 182,
+        "test": 192
+      },
+      "bodySha256": "b0e9d525ddf026b31f860be2e83d37a382a24893b102965f4995562f056f6244"
+    },
+    "32221": {
+      "counts": {
+        "train": 7331,
+        "test": 947,
+        "dev": 710
+      },
+      "bodySha256": "976561119b9a4cba9e83bff479722fd7eed8d3b9c38f194bc6f17a85f5a62335"
+    }
+  },
+  "sha256": "7cd216d86c06678cf8ea1862cd27e9a58d7445d3e13fbc4145cac937c7a558ad"
+}

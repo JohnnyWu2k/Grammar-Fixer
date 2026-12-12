@@ -1,13 +1,14 @@
 const root = new URL("../", import.meta.url);
 
-export async function benchmark(split: "dev" | "test", homophones: ReadonlyMap<string, string>) {
+export async function benchmark(split: "dev" | "test", homophones: ReadonlyMap<string, string>,
+  source = new URL(".corpus/sentences.tsv.gz", root)) {
   // The seeded error generation and denominator are unchanged from 697aef4.
   let state = 93745;
   function randomIndex(length: number) {
     state = (Math.imul(1664525, state) + 1013904223) >>> 0;
     return Math.floor(length * (state / 2 ** 32));
   }
-  const compressed = await Bun.file(new URL(".corpus/sentences.tsv.gz", root)).bytes();
+  const compressed = await Bun.file(source).bytes();
   const rows: Array<readonly [string, string]> = [];
   for (const row of new TextDecoder().decode(Bun.gunzipSync(compressed)).split("\n")) {
     if (!row.startsWith(split + "\t")) continue;

@@ -1,0 +1,8 @@
+{
+  "trainSentences": 2633239,
+  "sampledSpans": 218870,
+  "examples": 377845,
+  "positiveExamples": 196807,
+  "coefficientCount": 22,
+  "seed": 834978
+}

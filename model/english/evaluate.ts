@@ -10,8 +10,11 @@ const file = multisource ?? (split === "handwritten" ? new URL("handwritten.json
 const data = await Bun.file(file).text();
 if (split === "test") {
   const frozen = await Bun.file(new URL("test-cases-report.json", import.meta.url)).json();
-  const expectedHash = multisource ? "dfa8244fcbf1a0ef70dd46f56d9125775eaa22ec82d74e35572256aae502281e" : frozen.sha256;
-  if (Bun.CryptoHasher.hash("sha256", data, "hex") !== expectedHash) throw Error("Frozen test hash mismatch");
+  const expectedHashes = multisource ? [
+    "dfa8244fcbf1a0ef70dd46f56d9125775eaa22ec82d74e35572256aae502281e",
+    "0757f901239558519081e3acd06ac6685ff62dea97386006261c19c5e6b1e1b2",
+  ] : [frozen.sha256];
+  if (!expectedHashes.includes(Bun.CryptoHasher.hash("sha256", data, "hex"))) throw Error("Frozen test hash mismatch");
 }
 const rows = data.trim().split("\n").map(row => JSON.parse(row) as
   [kind: string, input: string, expected: string, source?: string]);
