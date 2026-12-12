@@ -111,7 +111,7 @@ function paint(canvas: HTMLCanvasElement, colors: string[], time: number) {
 
 export function mountSunset() {
   const canvas = document.querySelector<HTMLCanvasElement>(".sunset-scene")!;
-  const select = document.querySelector<HTMLSelectElement>("#sunset-palette")!;
+  const controls = document.querySelectorAll<HTMLInputElement>('input[name="sunset-palette"]');
   const motion = matchMedia("(prefers-reduced-motion: reduce)");
   let visible = false;
   let palette: Palette = "amber";
@@ -120,7 +120,7 @@ export function mountSunset() {
     const saved = localStorage.getItem("sunset-palette");
     if (saved && Object.hasOwn(palettes, saved)) palette = saved as Palette;
   } catch { /* Browser storage is optional. */ }
-  select.value = palette;
+  for (const control of controls) control.checked = control.value === palette;
   function render() {
     clearTimeout(timer);
     if (document.hidden || !visible) return;
@@ -136,11 +136,12 @@ export function mountSunset() {
     render();
   }).observe(canvas);
   new ResizeObserver(render).observe(canvas);
-  select.onchange = () => {
-    palette = select.value as Palette;
+  for (const control of controls) control.addEventListener("change", () => {
+    if (!control.checked || !Object.hasOwn(palettes, control.value)) return;
+    palette = control.value as Palette;
     try { localStorage.setItem("sunset-palette", palette); } catch { /* Optional. */ }
     render();
-  };
+  });
   motion.addEventListener("change", render);
   document.addEventListener("visibilitychange", render);
 }

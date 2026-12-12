@@ -1,3 +1,4 @@
+import { t, suggestionMessage } from "./locale";
 import type { RichEditor } from "./rich-editor";
 import type { Suggestion } from "../core/types";
 import { placeAnnotations } from "./annotation-layout";
@@ -12,7 +13,7 @@ interface Annotation {
 }
 
 export function visibleReplacement(text: string): string {
-  return text === " " ? "插入空格" : text || "刪除";
+  return text === " " ? t("插入空格") : text || t("刪除");
 }
 
 export class EditorHighlights {
@@ -69,9 +70,9 @@ export class EditorHighlights {
       button.dataset.confidence = confidence;
       const multiple = confidence !== "high" && replacements.length > 1;
       const label = visibleReplacement(replacements[0]);
-      const action = multiple ? `查看「${original}」的 ${replacements.length} 個候選` : `套用${original ? `「${original}」→「${label}」` : label}`;
-      button.setAttribute("aria-label", `${confidenceLabel(confidence)}：${action}`);
-      button.title = `${action}。${message}`;
+      const action = multiple ? t("查看「{original}」的 {count} 個候選", { original, count: replacements.length }) : t("套用{change}", { change: original ? `「${original}」→「${label}」` : label });
+      button.setAttribute("aria-label", `${confidenceLabel(confidence)} · ${action}`);
+      button.title = `${action} · ${suggestionMessage(message)}`;
       button.textContent = label;
       if (multiple) {
         button.setAttribute("aria-haspopup", "dialog");
@@ -171,7 +172,7 @@ export class EditorHighlights {
     this.closeMenu();
     const heading = document.createElement("p");
     heading.className = "inline-menu-heading";
-    heading.textContent = `「${suggestion.original}」的候選`;
+    heading.textContent = t("「{original}」的候選", { original: suggestion.original });
     this.menu.replaceChildren(heading);
     for (const replacement of suggestion.replacements) {
       const option = document.createElement("button");
@@ -246,5 +247,5 @@ export class EditorHighlights {
 }
 
 export function confidenceLabel(confidence: Suggestion["confidence"]): string {
-  return confidenceName[confidence];
+  return t(confidenceName[confidence]);
 }

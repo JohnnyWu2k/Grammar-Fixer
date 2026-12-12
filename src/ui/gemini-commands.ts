@@ -1,3 +1,4 @@
+import { t, onLocaleChange } from "./locale";
 import type { AccountSession } from "./firebase-account";
 
 const STORAGE_KEY = "grammend:gemini-commands:v1";
@@ -18,7 +19,7 @@ function readCommands(): string[] {
 
 export function mountGeminiCommands(
   trigger: HTMLButtonElement,
-  onOpen: () => void,
+  onToggle: (open: boolean) => void,
   execute: (instruction: string) => void,
 ) {
   const panel = document.querySelector<HTMLElement>("#gemini-commands")!;
@@ -53,13 +54,10 @@ export function mountGeminiCommands(
     const edit = document.createElement("button");
     edit.type = "button";
     edit.className = "quiet-button";
-    edit.textContent = "編輯";
-    edit.setAttribute("aria-label", `編輯指令 ${index + 1}`);
     action.addEventListener("click", () => {
       const instruction = commands[index];
       if (instruction) {
         close();
-        trigger.focus({ preventScroll: true });
         execute(instruction);
       } else openForm(index);
     });
@@ -77,12 +75,14 @@ export function mountGeminiCommands(
         instruction && instruction.length <= input.maxLength && !commands[index]);
     importButton.disabled = saving;
     for (const control of [input, save, remove, cancel]) control.disabled = saving;
-    storage.textContent = account ? cloudMessage : "訪客指令儲存在此瀏覽器。";
+    storage.textContent = t(account ? cloudMessage : "訪客指令儲存在此瀏覽器。");
     for (const [index, { action, edit }] of slots.entries()) {
       const instruction = commands[index] ?? "";
-      action.textContent = instruction.split("\n", 1)[0] || `＋ 新增指令 ${index + 1}`;
+      action.textContent = instruction.split("\n", 1)[0] || t("＋ 新增指令 {slot}", { slot: index + 1 });
       action.title = instruction;
       action.disabled = saving || (!!instruction && !canRun);
+      edit.textContent = t("編輯");
+      edit.setAttribute("aria-label", t("編輯指令 {slot}", { slot: index + 1 }));
       edit.hidden = !instruction;
       edit.disabled = saving;
     }
@@ -101,7 +101,7 @@ export function mountGeminiCommands(
   function openForm(index: number) {
     editing = index;
     input.value = commands[index] ?? "";
-    label.textContent = `系統指令 ${index + 1}`;
+    label.textContent = t("系統指令 {slot}", { slot: index + 1 });
     remove.hidden = !input.value;
     form.hidden = false;
     renderSlots();
@@ -148,7 +148,7 @@ export function mountGeminiCommands(
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
     } catch {
-      status.textContent = "瀏覽器無法儲存指令，請確認儲存空間設定後再試。";
+      status.textContent = t("瀏覽器無法儲存指令，請確認儲存空間設定後再試。");
       return;
     }
     commands = guestCommands = next;
@@ -160,12 +160,12 @@ export function mountGeminiCommands(
     event.preventDefault();
     const instruction = input.value.trim();
     if (!instruction) {
-      input.setCustomValidity("請輸入系統指令。");
+      input.setCustomValidity(t("請輸入系統指令。"));
       input.reportValidity();
       return;
     }
     if (instruction.length > input.maxLength) {
-      input.setCustomValidity(`系統指令最多 ${input.maxLength} 個字元。`);
+      input.setCustomValidity(t("系統指令最多 {count} 個字元。", { count: input.maxLength }));
       input.reportValidity();
       return;
     }
@@ -182,17 +182,19 @@ export function mountGeminiCommands(
 
   function open() {
     if (!panel.hidden) return;
-    onOpen();
     guestCommands = readCommands();
     if (!account) commands = guestCommands;
     panel.hidden = false;
     trigger.setAttribute("aria-expanded", "true");
+    onToggle(true);
     showList();
   }
 
   function close() {
+    if (panel.hidden) return;
     panel.hidden = true;
     trigger.setAttribute("aria-expanded", "false");
+    onToggle(false);
   }
 
   function clearPress() {
@@ -239,18 +241,7 @@ export function mountGeminiCommands(
     event.preventDefault();
     open();
   });
-  for (const control of [trigger, panel]) {
-    control.addEventListener("keydown", (event) => {
-      if (event.key !== "Escape" || panel.hidden) return;
-      event.preventDefault();
-      close();
-      trigger.focus({ preventScroll: true });
-    });
-  }
-  document.addEventListener("pointerdown", (event) => {
-    if (event.target instanceof Node && !panel.contains(event.target) && !trigger.contains(event.target)) close();
-  });
-
+  onLocaleChange(renderSlots);
   return {
     open,
     close,
