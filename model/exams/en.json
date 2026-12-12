@@ -1,0 +1,81 @@
+{
+  "counts": {
+    "train": 40195,
+    "test": 22
+  },
+  "bySource": {
+    "cap109en.pdf": {
+      "train": 12
+    },
+    "cap110en.pdf": {
+      "train": 14
+    },
+    "cap111en.pdf": {
+      "train": 13
+    },
+    "cap112en.pdf": {
+      "train": 12
+    },
+    "cap113en.pdf": {
+      "train": 12
+    },
+    "cap114en.pdf": {
+      "train": 12
+    },
+    "cap115en.pdf": {
+      "test": 14
+    },
+    "gsat109en.pdf": {
+      "train": 11
+    },
+    "gsat115en.pdf": {
+      "test": 8
+    },
+    "gsat110en.pdf": {
+      "train": 12
+    },
+    "gsat111en.pdf": {
+      "train": 10
+    },
+    "gsat112en.pdf": {
+      "train": 11
+    },
+    "gsat113en.pdf": {
+      "train": 8
+    },
+    "gsat114en.pdf": {
+      "train": 7
+    },
+    "pg11": {
+      "train": 731
+    },
+    "pg1342": {
+      "train": 4758
+    },
+    "pg1400": {
+      "train": 6314
+    },
+    "pg1661": {
+      "train": 4706
+    },
+    "pg174": {
+      "train": 4974
+    },
+    "pg2701": {
+      "train": 4827
+    },
+    "pg345": {
+      "train": 6510
+    },
+    "pg35": {
+      "train": 1492
+    },
+    "pg76": {
+      "train": 3293
+    },
+    "pg84": {
+      "train": 2456
+    }
+  },
+  "sha256": "9761cc4417cb16a7529a47e5e0182d0465690d93944e3b5eb78ac10ca970db27"
+}

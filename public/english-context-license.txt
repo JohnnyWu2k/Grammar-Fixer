@@ -43,3 +43,26 @@ https://data.gov.tw/dataset/48485
 https://data.gov.tw/dataset/172812
 外交部 — 外交部全球資訊網-英文版-新聞稿(Press Releases) — 政府資料開放授權條款-第1版
 https://data.gov.tw/dataset/32221
+
+Exam edition
+Selected English question stems, 109–114, from the College Entrance Examination
+Center and the Research Center for Psychological and Educational Testing, NTNU.
+https://www.ceec.edu.tw/xmfile?xsmsid=0J052424829869345634
+https://cap.rcpet.edu.tw/examination.html
+Taiwan Copyright Act, article 9, paragraph 1, item 5
+https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=9
+No rights are claimed in third-party passages or illustrations.
+
+Public domain literary works obtained via Project Gutenberg. The training
+process removed distribution notices and selected sentences for inflection
+ranking. The original texts are not bundled. Authors and book links follow.
+Lewis Carroll — Alice's Adventures in Wonderland — https://www.gutenberg.org/cache/epub/11/pg11.txt
+Jane Austen — Pride and Prejudice — https://www.gutenberg.org/cache/epub/1342/pg1342.txt
+Charles Dickens — Great Expectations — https://www.gutenberg.org/cache/epub/1400/pg1400.txt
+Arthur Conan Doyle — The Adventures of Sherlock Holmes — https://www.gutenberg.org/cache/epub/1661/pg1661.txt
+Oscar Wilde — The Picture of Dorian Gray — https://www.gutenberg.org/cache/epub/174/pg174.txt
+Herman Melville — Moby Dick; Or, The Whale — https://www.gutenberg.org/cache/epub/2701/pg2701.txt
+Bram Stoker — Dracula — https://www.gutenberg.org/cache/epub/345/pg345.txt
+H. G. Wells — The Time Machine — https://www.gutenberg.org/cache/epub/35/pg35.txt
+Mark Twain — Adventures of Huckleberry Finn — https://www.gutenberg.org/cache/epub/76/pg76.txt
+Mary Wollstonecraft Shelley — Frankenstein; or, The modern Prometheus — https://www.gutenberg.org/cache/epub/84/pg84.txt

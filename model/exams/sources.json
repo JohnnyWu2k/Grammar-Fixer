@@ -1,0 +1,290 @@
+{
+  "books.bz2": {
+    "url": "https://dumps.wikimedia.org/zhwikibooks/latest/zhwikibooks-latest-pages-articles.xml.bz2",
+    "sha256": "0785730e9e456edea99a75350f7d1540c67f3057017568ba3993b56bab0ea1a2"
+  },
+  "cap109en.pdf": {
+    "url": "https://drive.google.com/uc?export=download&id=14uTgONqVcy8uRMe0rgRWr7CRBvkp5TJ1",
+    "sha256": "c58b3c45898650b0a4a198a18fb88d852a3bcc1e89ed3ff159d5bf536bc7f35d"
+  },
+  "cap109sc.pdf": {
+    "url": "https://drive.google.com/uc?export=download&id=1nDVCh0u-MAApDFlv0kTVhFr_v7VKNVgP",
+    "sha256": "5f8a385125a843c03ccc4d09ca565b43a79bc41fdb5abf2dbfda97358ef9a59a"
+  },
+  "cap109so.pdf": {
+    "url": "https://drive.google.com/uc?export=download&id=1y_1Sc8yH-iHtS6eBcLOCm_9fnmL2aFjf",
+    "sha256": "b9ac19dd62632f5fafe42618b92809e6e665986f25427c8b9e186fd521729ebe"
+  },
+  "cap109zh.pdf": {
+    "url": "https://drive.google.com/uc?export=download&id=1RpB4Y6I7FE2ADaTm-lKQYFLZU8LLjRhx",
+    "sha256": "584f4aac574c5c76c6b3983be567ecb54b2b1a56c76a25b1642bb66aa9629859"
+  },
+  "cap110en.pdf": {
+    "url": "https://drive.google.com/uc?export=download&id=1jeGXKMm5auA68Z7SGzQo-bXq1opG6Knt",
+    "sha256": "a2d417515b2d9dd1f22e16652052f0c24b3d6defeb31a2e848b0485821c65602"
+  },
+  "cap110sc.pdf": {
+    "url": "https://drive.google.com/uc?export=download&id=124Y-9HcPGeNzpQPe6Osl4X7A_xNIT0UA",
+    "sha256": "47b3abe7c2d90e7237a2ed8c2c6144928c462ed98f047392ae93b6930007d2ce"
+  },
+  "cap110so.pdf": {
+    "url": "https://drive.google.com/uc?export=download&id=1pBrjHnXMCyTGmZgThvLVBpBlZaQkyU9t",
+    "sha256": "a6965f61b81328b340afedcf57b0b5d442f47e868bdaccd5e67e0bfd00884b78"
+  },
+  "cap110zh.pdf": {
+    "url": "https://drive.google.com/uc?export=download&id=1z5dk4Ar0QaZT_6dPsu2ZVP8_OBwe6LnS",
+    "sha256": "7ff9acb19434a947f3de72ffa517e2c20d4176fbc6e81d46ee51a720eaf69b21"
+  },
+  "cap111en.pdf": {
+    "url": "https://drive.google.com/uc?export=download&id=1IyJBtIjySeyVAisE1YiCclYsSldQpHBf",
+    "sha256": "2d1e139a9dbf2405cf5e6282577eb73b359f3090f120d1f0074825e990b11f60"
+  },
+  "cap111sc.pdf": {
+    "url": "https://drive.google.com/uc?export=download&id=1OiQVdqtDQauNW_qwlCFTWLmcfBHuCjdm",
+    "sha256": "95b049363641f811497a0437018abab0b02566c3b3f41b66eb5d1d22d05dfe2e"
+  },
+  "cap111so.pdf": {
+    "url": "https://drive.google.com/uc?export=download&id=1th-vb5HCBAhIv65OKXY646kHYbyggwQu",
+    "sha256": "a38c703d43c241875765d86c54927aa8396e95702def31a01ec88be2928e4b1b"
+  },
+  "cap111zh.pdf": {
+    "url": "https://drive.google.com/uc?export=download&id=174XqqVxF7_kIR7aqRaHpDe9m8-YJBFzY",
+    "sha256": "ea3d6d0f797cc8e0dba21e974d27d954e9616faf1b0ce0baf6b14dda978e5483"
+  },
+  "cap112en.pdf": {
+    "url": "https://drive.google.com/uc?export=download&id=1SXbjT6B_F8eQh2GZEvB6KmgR0k2lDK8A",
+    "sha256": "73a550eda589821945c27e7643b039f2bf644dc342e236f79dfba4645e9ce32e"
+  },
+  "cap112sc.pdf": {
+    "url": "https://drive.google.com/uc?export=download&id=1Bo87vJFakmGzyUqqjHzTCF-fv75DFgx_",
+    "sha256": "b967fb7fa6e41c3e2ad5fcddcd10fadf5942f67bba8156c86058022ca5f5bce6"
+  },
+  "cap112so.pdf": {
+    "url": "https://drive.google.com/uc?export=download&id=1vIVX90btDzk3XnNVfSQv0wRTw2A6omjL",
+    "sha256": "959e3401780050e0a53daa03c1e66896131d7f550b889a9670335a902f3823f6"
+  },
+  "cap112zh.pdf": {
+    "url": "https://drive.google.com/uc?export=download&id=1dy9SuFFJro5R8SOIZRbA8ytq2Ol-UnZ9",
+    "sha256": "ba329ce6048e2339fb5682d49c61a9f7e610bed40b0fa41f14a6c1f704b71415"
+  },
+  "cap113en.pdf": {
+    "url": "https://drive.google.com/uc?export=download&id=1ZU8SG-4jdV1DGvPzpgzoi_hhRiD4NT3S",
+    "sha256": "624781df6ffe7fec5c4cd57f6238e53c65ddedfdadd9b491190074dd0c7fa0cd"
+  },
+  "cap113sc.pdf": {
+    "url": "https://drive.google.com/uc?export=download&id=1lO1_3Iq62BmTHR8m29or7I8VtS8qZdDR",
+    "sha256": "ba16d7042b7c509044b007bf17ac9de860a89ed2ce897587bf8467400a099d5f"
+  },
+  "cap113so.pdf": {
+    "url": "https://drive.google.com/uc?export=download&id=1NJYibw-N2mHZP5lL8-rOhirWv_ZFQNiz",
+    "sha256": "9e5054c37d3013a884d7810bb3c7032ae6cc50c7997769f85f01dba8ad5e2397"
+  },
+  "cap113zh.pdf": {
+    "url": "https://drive.google.com/uc?export=download&id=1Xr5AwMNQipYZblCEbZadyBvLVcT_8XSv",
+    "sha256": "ad10d9e62b116651f59cbc43ba96f83e596cbd401e9eaf75e7e50c66425be5b7"
+  },
+  "cap114en.pdf": {
+    "url": "https://drive.google.com/uc?export=download&id=1Or0bC16Jn2hA0uAF2zrryHoY46ywIQjK",
+    "sha256": "4a6c3d1d6e3ee6a92e6e720a2b722bbb6d3e53d67e64018dd90df63b2711996f"
+  },
+  "cap114sc.pdf": {
+    "url": "https://drive.google.com/uc?export=download&id=18_lHom7zYhyOoMvxHt4hKJS_CynFOoZ1",
+    "sha256": "beb483b619deed702ffd8cd3320bd3a32e9921a168315ff6e14583790eb7bdb9"
+  },
+  "cap114so.pdf": {
+    "url": "https://drive.google.com/uc?export=download&id=1vFl3qctoBXYcCtWbAqKUqhekIMgV6q-m",
+    "sha256": "c7497b467a4183ac67dda0379c66839360da87e80fbb94be2db35646edaded44"
+  },
+  "cap114zh.pdf": {
+    "url": "https://drive.google.com/uc?export=download&id=102j8F3hoCvGgMCVP6x6oHN9cCd0R6_Ii",
+    "sha256": "c576e7899a8c55cfa0cb4c6953b966e75938264496ae9fc7ddee3b7a6a9f01d4"
+  },
+  "cap115en.pdf": {
+    "url": "https://drive.google.com/uc?export=download&id=1pzRZpkZEBg4x7GNTAIrdfGJCxNSKgok-",
+    "sha256": "ea42dfe799b2838fdb72ed6c3c539bea3ebc9732271ef7fe7df6221d92e6ebc8"
+  },
+  "cap115sc.pdf": {
+    "url": "https://drive.google.com/uc?export=download&id=1ZJNPG9Wz3zuI8UkPGUY50URejxxZYmQ8",
+    "sha256": "d6a4d8ad98fb7dd5bafd8a69741d0c9d8b80a80a240becf96300bcdfc4dd96f6"
+  },
+  "cap115so.pdf": {
+    "url": "https://drive.google.com/uc?export=download&id=1ITxBlFhNSIbg1u1C7FrU2ODk951wt-RT",
+    "sha256": "da47c86bab2e2c18eecbba29556901fbfb4f0cf79e9efad73c8385b48dbf5755"
+  },
+  "cap115zh.pdf": {
+    "url": "https://drive.google.com/uc?export=download&id=1FQtq4_a4GTsTKURdzPhDkKmONKRXtTJ9",
+    "sha256": "35135cc2e3ed5f8dbf25760790217aa19a9e6eec8434753290a8de7e588c7959"
+  },
+  "gsat109en.pdf": {
+    "url": "https://www.ceec.edu.tw/files/file_pool/1/0k050359836694452838/02-109%e5%ad%b8%e6%b8%ac%e8%8b%b1%e6%96%87%e8%a9%a6%e5%8d%b7-%e5%ae%9a%e7%a8%bf.pdf",
+    "sha256": "515aae9676a3a603749b012885acdeceeb471f161281838b7c72047308a9c354"
+  },
+  "gsat109sc.pdf": {
+    "url": "https://www.ceec.edu.tw/files/file_pool/1/0k050345289916081725/05-109%e5%ad%b8%e6%b8%ac%e8%87%aa%e7%84%b6%e8%a9%a6%e5%8d%b7%e5%ae%9a%e7%a8%bf.pdf",
+    "sha256": "031ea3f6b90035eed600a918decbd79425f05e025d93815e6d2059e9c0b2095e"
+  },
+  "gsat109so.pdf": {
+    "url": "https://www.ceec.edu.tw/files/file_pool/1/0k050349970904242355/04-109%e5%ad%b8%e6%b8%ac%e7%a4%be%e6%9c%83%e7%a7%91-%e5%ae%9a%e7%a8%bf.pdf",
+    "sha256": "958e73b6354c7ad8803508fdd101f7b041f8f3b60162bc5d0dd70d26739981e6"
+  },
+  "gsat109zh.pdf": {
+    "url": "https://www.ceec.edu.tw/files/file_pool/1/0k050365403832359411/01-109%e5%ad%b8%e6%b8%ac%e5%9c%8b%e6%96%87%28%e9%81%b8%e6%93%87%e9%a1%8c%29%e8%a9%a6%e5%8d%b7%e5%ae%9a%e7%a8%bf.pdf",
+    "sha256": "2cd7db89c658ec8473befa5c2c83cfd616778eea3733c6336511b1815997ca6e"
+  },
+  "gsat110en.pdf": {
+    "url": "https://www.ceec.edu.tw/files/file_pool/1/0l069608312283063557/110%e5%ad%b8%e6%b8%ac%e8%8b%b1%e6%96%87%e8%a9%a6%e5%8d%b7%20.pdf",
+    "sha256": "fe2e9350c9c03d23fd8eb24e6644c7f6f49dd57dae9549b12c12d06e28f86278"
+  },
+  "gsat110sc.pdf": {
+    "url": "https://www.ceec.edu.tw/files/file_pool/1/0l069603548708753986/110%e5%ad%b8%e6%b8%ac%e8%87%aa%e7%84%b6%e8%a9%a6%e5%8d%b7.pdf",
+    "sha256": "4af5fa3a959d02a6dc5bf1f509aa78ab334b55ee4cd3a3a4f34eb915a8242468"
+  },
+  "gsat110so.pdf": {
+    "url": "https://www.ceec.edu.tw/files/file_pool/1/0l069606123954085532/110%e5%ad%b8%e6%b8%ac%e7%a4%be%e6%9c%83%e8%a9%a6%e5%8d%b7.pdf",
+    "sha256": "f8391a03d671bb26a68c3a9cfe2287c512c00c091d2b0a6db99388c86d146d41"
+  },
+  "gsat110zh.pdf": {
+    "url": "https://www.ceec.edu.tw/files/file_pool/1/0l069610597439395113/110%e5%ad%b8%e6%b8%ac%e5%9c%8b%e6%96%87%e8%a9%a6%e5%8d%b7.pdf",
+    "sha256": "02ea4a85cbf5fbc2240d451e765faa6a65b897748077a54546f1e1b7a1bec620"
+  },
+  "gsat111en.pdf": {
+    "url": "https://www.ceec.edu.tw/files/file_pool/1/0m053357638065462325/02-111%e5%ad%b8%e6%b8%ac%e8%8b%b1%e6%96%87%e8%a9%a6%e5%8d%b7.pdf",
+    "sha256": "5877adb44710601bd1e9580e063d00f702acd7229a0fa97425290fe90044c358"
+  },
+  "gsat111sc.pdf": {
+    "url": "https://www.ceec.edu.tw/files/file_pool/1/0m053364692537358519/06-111%e5%ad%b8%e6%b8%ac%e8%87%aa%e7%84%b6%e8%a9%a6%e5%8d%b7.pdf",
+    "sha256": "68f14585f9bdfa659579dbcdfe8ee26e48226ecbf069c84b3ff575d3ba46e857"
+  },
+  "gsat111so.pdf": {
+    "url": "https://www.ceec.edu.tw/files/file_pool/1/0m053364108279287592/05-111%e5%ad%b8%e6%b8%ac%e7%a4%be%e6%9c%83%e8%a9%a6%e5%8d%b7.pdf",
+    "sha256": "434fcf740bad86eb9da73f28b85c9a6f740401eb2074b64ff36c45e7ffbf8937"
+  },
+  "gsat111zh.pdf": {
+    "url": "https://www.ceec.edu.tw/files/file_pool/1/0m053395009167828203/01-1-111%e5%ad%b8%e6%b8%ac%e5%9c%8b%e7%b6%9c%e8%a9%a6%e5%8d%b7.pdf",
+    "sha256": "b798418f7d09ffe0ee529bfa1fd6a6568b25105deb0b23101a8a40698506d1e6"
+  },
+  "gsat112en.pdf": {
+    "url": "https://www.ceec.edu.tw/files/file_pool/1/0n045359274947649605/02-112%e5%ad%b8%e6%b8%ac%e8%8b%b1%e6%96%87%e8%a9%a6%e5%8d%b7.pdf",
+    "sha256": "79f8f0a5822b9fbdc424cccbf88fdff124c80b9cf0bd8a56913901cd1bb0f741"
+  },
+  "gsat112sc.pdf": {
+    "url": "https://www.ceec.edu.tw/files/file_pool/1/0n045354345199955411/06-112%e5%ad%b8%e6%b8%ac%e8%87%aa%e7%84%b6%e8%a9%a6%e5%8d%b7.pdf",
+    "sha256": "32e11be7ffbe9dda7a5b4e331b3c9b8e72385fc25bbb93d82f084531b5112b1d"
+  },
+  "gsat112so.pdf": {
+    "url": "https://www.ceec.edu.tw/files/file_pool/1/0n045355860270752519/05-112%e5%ad%b8%e6%b8%ac%e7%a4%be%e6%9c%83%e8%a9%a6%e5%8d%b7.pdf",
+    "sha256": "1f657289579fdd7ffbc1e792e6d94aeb7548049567dbd774e6256c28cfdb1fe6"
+  },
+  "gsat112zh.pdf": {
+    "url": "https://www.ceec.edu.tw/files/file_pool/1/0n045361284386617720/01-1-112%e5%ad%b8%e6%b8%ac%e5%9c%8b%e6%96%87%28%e5%9c%8b%e7%b6%9c%29%e8%a9%a6%e5%8d%b7.pdf",
+    "sha256": "b5a3cef4fe9de7fab6195c02655bd2ae452a4215375e9b7a85ab5a10707dcb46"
+  },
+  "gsat113en.pdf": {
+    "url": "https://www.ceec.edu.tw/files/file_pool/1/0o051427482769341323/02-113%e5%ad%b8%e6%b8%ac%e8%8b%b1%e6%96%87%e7%a7%91%e5%ae%9a%e7%a8%bf.pdf",
+    "sha256": "09d35c2ed8561e0845dbbe305e12f5342b27f209fb44d801ff7f9f1f9e519ecf"
+  },
+  "gsat113sc.pdf": {
+    "url": "https://www.ceec.edu.tw/files/file_pool/1/0o051419133380092609/06-113%e5%ad%b8%e6%b8%ac%e8%87%aa%e7%84%b6%e8%a9%a6%e9%a1%8c%e5%ae%9a%e7%a8%bf.pdf",
+    "sha256": "479080cff932826975e9490218281b746e6740156f98b65637d1a43aeb0f8562"
+  },
+  "gsat113so.pdf": {
+    "url": "https://www.ceec.edu.tw/files/file_pool/1/0o051421699906768624/05-113%e5%ad%b8%e6%b8%ac%e7%a4%be%e6%9c%83%e7%a7%91%e8%a9%a6%e9%a1%8c%e5%ae%9a%e7%a8%bf.pdf",
+    "sha256": "74a0026042bb4ad13044dfebb468e909b4293ebffc5b0e7f0d49a2b5ae6aa06c"
+  },
+  "gsat113zh.pdf": {
+    "url": "https://www.ceec.edu.tw/files/file_pool/1/0o051429609806157906/01-113%e5%ad%b8%e6%b8%ac%e5%9c%8b%e7%b6%9c%e8%a9%a6%e9%a1%8c%e5%ae%9a%e7%a8%bf.pdf",
+    "sha256": "f0a9043fca96e76b4e01cc532a64df58f447a3773f6dae54bdf940cc63229783"
+  },
+  "gsat114en.pdf": {
+    "url": "https://www.ceec.edu.tw/files/file_pool/1/0p056425554473267580/02-114%e5%ad%b8%e6%b8%ac%e8%8b%b1%e6%96%87%e8%a9%a6%e9%a1%8c.pdf",
+    "sha256": "51c8d9f7c2715adf74cae808bde4906cfadee19d0ec379df3b33881c35960a78"
+  },
+  "gsat114sc.pdf": {
+    "url": "https://www.ceec.edu.tw/files/file_pool/1/0p080497875174268441/114%e5%ad%b8%e6%b8%ac%e8%87%aa%e7%84%b6%e8%a9%a6%e9%a1%8c%e5%ae%9a%e7%a8%bf.pdf",
+    "sha256": "62b238bd109907dac0efb5dd4e019de1a59a3b283f031e90ae50fb32aafff136"
+  },
+  "gsat114so.pdf": {
+    "url": "https://www.ceec.edu.tw/files/file_pool/1/0p056429479567292230/05-114%e5%ad%b8%e6%b8%ac%e7%a4%be%e6%9c%83%e8%a9%a6%e9%a1%8c.pdf",
+    "sha256": "1d1340c4aa079aa5afd9b37f7ac564d9b13b99c2e629238d6f6c17179d47a505"
+  },
+  "gsat114zh.pdf": {
+    "url": "https://www.ceec.edu.tw/files/file_pool/1/0p056424313827932684/01-114%e5%ad%b8%e6%b8%ac%e5%9c%8b%e7%b6%9c%e8%a9%a6%e9%a1%8c.pdf",
+    "sha256": "ad9878a480fb11e6c6a386b42deff9db52481e3a4f30542b94b4895a7388cd02"
+  },
+  "gsat115en.pdf": {
+    "url": "https://www.ceec.edu.tw/files/file_pool/1/0q054532302653501476/02-115%e5%ad%b8%e6%b8%ac%e8%8b%b1%e6%96%87%e8%a9%a6%e5%8d%b7.pdf",
+    "sha256": "e5a644f0133482a86f0befb3dfd9aaa2161be2685a00620950581db7ad6bc3f2"
+  },
+  "gsat115sc.pdf": {
+    "url": "https://www.ceec.edu.tw/files/file_pool/1/0q054346117821958325/06-115%e5%ad%b8%e6%b8%ac%e8%87%aa%e7%84%b6%e8%a9%a6%e5%8d%b7.pdf",
+    "sha256": "9381c4030a413dc47c2e5072f6955b67e0aef6098e3fee8cf13ca3b81feabd41"
+  },
+  "gsat115so.pdf": {
+    "url": "https://www.ceec.edu.tw/files/file_pool/1/0q054534130270752519/05-115%e5%ad%b8%e6%b8%ac%e7%a4%be%e6%9c%83%e8%a9%a6%e5%8d%b7.pdf",
+    "sha256": "e4af275a5fbea2493a37181f6b885cb9c10af2aa9f4bec3e13c6e9dff1771fe0"
+  },
+  "gsat115zh.pdf": {
+    "url": "https://www.ceec.edu.tw/files/file_pool/1/0q054337448417166461/01-115%e5%ad%b8%e6%b8%ac%e5%9c%8b%e7%b6%9c%e8%a9%a6%e5%8d%b7.pdf",
+    "sha256": "9cee75fa62ccaf13e1eb41804b8da1e35ccb9ef73c57651079f0def73e13e1e7"
+  },
+  "pg11": {
+    "url": "https://www.gutenberg.org/cache/epub/11/pg11.txt",
+    "sha256": "01b38ea4c710a84bc18d0bd41271a5a1a92b94e97b2812f4dece97d4a694725e",
+    "title": "Alice's Adventures in Wonderland",
+    "author": "Lewis Carroll"
+  },
+  "pg1342": {
+    "url": "https://www.gutenberg.org/cache/epub/1342/pg1342.txt",
+    "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen"
+  },
+  "pg1400": {
+    "url": "https://www.gutenberg.org/cache/epub/1400/pg1400.txt",
+    "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8",
+    "title": "Great Expectations",
+    "author": "Charles Dickens"
+  },
+  "pg1661": {
+    "url": "https://www.gutenberg.org/cache/epub/1661/pg1661.txt",
+    "sha256": "922e2a12ccb43a4c9544c260b2166c6ad2097aeb5957faeee113f173bb857cd0",
+    "title": "The Adventures of Sherlock Holmes",
+    "author": "Arthur Conan Doyle"
+  },
+  "pg174": {
+    "url": "https://www.gutenberg.org/cache/epub/174/pg174.txt",
+    "sha256": "38f36b510417177aa87a6a24c968e3ec63a447b7df36a9c1a7c5a3f2d9e51547",
+    "title": "The Picture of Dorian Gray",
+    "author": "Oscar Wilde"
+  },
+  "pg2701": {
+    "url": "https://www.gutenberg.org/cache/epub/2701/pg2701.txt",
+    "sha256": "b5e88b71a1cda068e9ab1d94344c9d932338ba6da1a66def97a1aecd9cfcc87d",
+    "title": "Moby Dick; Or, The Whale",
+    "author": "Herman Melville"
+  },
+  "pg345": {
+    "url": "https://www.gutenberg.org/cache/epub/345/pg345.txt",
+    "sha256": "96cd16eacdbfebae8fdda5591f66e0cc8ee76be18e0cd1aca02bc00615782d28",
+    "title": "Dracula",
+    "author": "Bram Stoker"
+  },
+  "pg35": {
+    "url": "https://www.gutenberg.org/cache/epub/35/pg35.txt",
+    "sha256": "2892e919000e17c83e1dac51b30f4675db50536b644d7579fe8a89bb399a9bdc",
+    "title": "The Time Machine",
+    "author": "H. G. Wells"
+  },
+  "pg76": {
+    "url": "https://www.gutenberg.org/cache/epub/76/pg76.txt",
+    "sha256": "d617a37aa7ae1e1a93dcde2634db2bccb86824e31e29a55230bdbf77d6872d59",
+    "title": "Adventures of Huckleberry Finn",
+    "author": "Mark Twain"
+  },
+  "pg84": {
+    "url": "https://www.gutenberg.org/cache/epub/84/pg84.txt",
+    "sha256": "2b97b7f8aad508649481d8dd4f6b54f9b965ddb3ba634e9151c815f537b49e42",
+    "title": "Frankenstein; or, The modern Prometheus",
+    "author": "Mary Wollstonecraft Shelley"
+  }
+}

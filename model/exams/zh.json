@@ -1,0 +1,138 @@
+{
+  "counts": {
+    "train": 118608,
+    "test": 167
+  },
+  "bySource": {
+    "books.bz2": {
+      "train": 117541
+    },
+    "cap109sc.pdf": {
+      "train": 34
+    },
+    "cap109so.pdf": {
+      "train": 39
+    },
+    "cap109zh.pdf": {
+      "train": 23
+    },
+    "cap115zh.pdf": {
+      "test": 15
+    },
+    "cap110sc.pdf": {
+      "train": 33
+    },
+    "cap110so.pdf": {
+      "train": 38
+    },
+    "cap115so.pdf": {
+      "test": 32
+    },
+    "cap110zh.pdf": {
+      "train": 19
+    },
+    "cap111sc.pdf": {
+      "train": 34
+    },
+    "cap115sc.pdf": {
+      "test": 30
+    },
+    "cap111so.pdf": {
+      "train": 39
+    },
+    "cap111zh.pdf": {
+      "train": 22
+    },
+    "cap112sc.pdf": {
+      "train": 30
+    },
+    "cap112so.pdf": {
+      "train": 35
+    },
+    "cap112zh.pdf": {
+      "train": 19
+    },
+    "cap113sc.pdf": {
+      "train": 27
+    },
+    "cap113so.pdf": {
+      "train": 34
+    },
+    "cap113zh.pdf": {
+      "train": 23
+    },
+    "cap114sc.pdf": {
+      "train": 32
+    },
+    "cap114so.pdf": {
+      "train": 39
+    },
+    "cap114zh.pdf": {
+      "train": 17
+    },
+    "gsat109sc.pdf": {
+      "train": 47
+    },
+    "gsat115sc.pdf": {
+      "test": 39
+    },
+    "gsat109so.pdf": {
+      "train": 43
+    },
+    "gsat115zh.pdf": {
+      "test": 8
+    },
+    "gsat109zh.pdf": {
+      "train": 16
+    },
+    "gsat110sc.pdf": {
+      "train": 55
+    },
+    "gsat110so.pdf": {
+      "train": 24
+    },
+    "gsat110zh.pdf": {
+      "train": 7
+    },
+    "gsat111sc.pdf": {
+      "train": 39
+    },
+    "gsat111so.pdf": {
+      "train": 40
+    },
+    "gsat111zh.pdf": {
+      "train": 9
+    },
+    "gsat112sc.pdf": {
+      "train": 33
+    },
+    "gsat112so.pdf": {
+      "train": 42
+    },
+    "gsat112zh.pdf": {
+      "train": 7
+    },
+    "gsat113sc.pdf": {
+      "train": 38
+    },
+    "gsat113so.pdf": {
+      "train": 36
+    },
+    "gsat113zh.pdf": {
+      "train": 6
+    },
+    "gsat114sc.pdf": {
+      "train": 40
+    },
+    "gsat114so.pdf": {
+      "train": 42
+    },
+    "gsat114zh.pdf": {
+      "train": 6
+    },
+    "gsat115so.pdf": {
+      "test": 43
+    }
+  },
+  "sha256": "f6acd9dfeb8553e06a447c0da9cca479db3cae698c29fd73c3b4f4e62cd5b0ee"
+}

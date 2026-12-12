@@ -5,12 +5,14 @@ import { readEnglishModel } from "../../src/core/english-context";
 const split = process.argv[2] ?? "test";
 if (!["test", "dev", "handwritten"].includes(split)) throw Error("Use dev, test, or handwritten");
 const multisource = split === "test" ? process.env.GRAMMEND_MULTISOURCE_ENGLISH_CASES : undefined;
-const file = multisource ?? (split === "handwritten" ? new URL("handwritten.jsonl", import.meta.url)
+const extraDev = split === "dev" && process.env.GRAMMEND_TAIWAN === "1" ? new URL("../.corpus/taiwan/en/cases-dev.jsonl", import.meta.url) : undefined;
+const file = extraDev ?? multisource ?? (split === "handwritten" ? new URL("handwritten.jsonl", import.meta.url)
   : new URL(`../.corpus/english/cases-${split}.jsonl`, import.meta.url));
 const data = await Bun.file(file).text();
 if (split === "test") {
   const frozen = await Bun.file(new URL("test-cases-report.json", import.meta.url)).json();
   const expectedHashes = multisource ? [
+    "ae3c7adb1f0e34abd1927958807c9e6537369f2d79c6e4943f7ce6d249ad5437", // 115 exam prompts
     "dfa8244fcbf1a0ef70dd46f56d9125775eaa22ec82d74e35572256aae502281e",
     "0757f901239558519081e3acd06ac6685ff62dea97386006261c19c5e6b1e1b2",
   ] : [frozen.sha256];

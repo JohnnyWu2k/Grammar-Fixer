@@ -1,0 +1,159 @@
+{
+  "selected": 0.00015,
+  "runs": [
+    {
+      "rate": 0,
+      "mixed": {
+        "total": 10000,
+        "exactFirst": 7048,
+        "flaggedClean": 1772
+      },
+      "taiwan": {
+        "total": 1013,
+        "exactFirst": 759,
+        "flaggedClean": 189
+      },
+      "score": 0.5451425468904245
+    },
+    {
+      "rate": 0.0001,
+      "mixed": {
+        "total": 10000,
+        "exactFirst": 7053,
+        "flaggedClean": 1777
+      },
+      "taiwan": {
+        "total": 1013,
+        "exactFirst": 757,
+        "flaggedClean": 187
+      },
+      "score": 0.5451425468904245
+    },
+    {
+      "rate": 0.00015,
+      "mixed": {
+        "total": 10000,
+        "exactFirst": 7063,
+        "flaggedClean": 1777
+      },
+      "taiwan": {
+        "total": 1013,
+        "exactFirst": 758,
+        "flaggedClean": 188
+      },
+      "score": 0.5456425468904245
+    },
+    {
+      "rate": 0.0002,
+      "mixed": {
+        "total": 10000,
+        "exactFirst": 7068,
+        "flaggedClean": 1782
+      },
+      "taiwan": {
+        "total": 1013,
+        "exactFirst": 758,
+        "flaggedClean": 189
+      },
+      "score": 0.5451489634748272
+    },
+    {
+      "rate": 0.00025,
+      "mixed": {
+        "total": 10000,
+        "exactFirst": 7071,
+        "flaggedClean": 1787
+      },
+      "taiwan": {
+        "total": 1013,
+        "exactFirst": 758,
+        "flaggedClean": 190
+      },
+      "score": 0.54455538005923
+    },
+    {
+      "rate": 0.00035,
+      "mixed": {
+        "total": 10000,
+        "exactFirst": 7054,
+        "flaggedClean": 1790
+      },
+      "taiwan": {
+        "total": 1013,
+        "exactFirst": 756,
+        "flaggedClean": 190
+      },
+      "score": 0.5425682132280355
+    },
+    {
+      "rate": 0.0005,
+      "mixed": {
+        "total": 10000,
+        "exactFirst": 7058,
+        "flaggedClean": 1792
+      },
+      "taiwan": {
+        "total": 1013,
+        "exactFirst": 756,
+        "flaggedClean": 192
+      },
+      "score": 0.5416810463968411
+    },
+    {
+      "rate": 0.00075,
+      "mixed": {
+        "total": 10000,
+        "exactFirst": 7047,
+        "flaggedClean": 1808
+      },
+      "taiwan": {
+        "total": 1013,
+        "exactFirst": 755,
+        "flaggedClean": 194
+      },
+      "score": 0.5388502961500494
+    },
+    {
+      "rate": 0.0015,
+      "mixed": {
+        "total": 10000,
+        "exactFirst": 7029,
+        "flaggedClean": 1834
+      },
+      "taiwan": {
+        "total": 1013,
+        "exactFirst": 748,
+        "flaggedClean": 202
+      },
+      "score": 0.5292465449160908
+    },
+    {
+      "rate": 0.003,
+      "mixed": {
+        "total": 10000,
+        "exactFirst": 7043,
+        "flaggedClean": 1871
+      },
+      "taiwan": {
+        "total": 1013,
+        "exactFirst": 738,
+        "flaggedClean": 211
+      },
+      "score": 0.5187184600197433
+    },
+    {
+      "rate": 0.006,
+      "mixed": {
+        "total": 10000,
+        "exactFirst": 7026,
+        "flaggedClean": 1891
+      },
+      "taiwan": {
+        "total": 1013,
+        "exactFirst": 736,
+        "flaggedClean": 216
+      },
+      "score": 0.5134133761105626
+    }
+  ]
+}

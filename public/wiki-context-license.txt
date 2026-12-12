@@ -23,7 +23,7 @@ MDN prose is licensed under CC BY-SA 2.5.
 
 The experiment deduplicated text, converted Mandarin to Taiwan traditional
 characters, counted text sequences and generated synthetic correction cases.
-Derived tables are shared under CC BY-SA 3.0.
+The earlier tables were shared under CC BY-SA 3.0.
 https://creativecommons.org/licenses/by-sa/3.0/
 See the dictionary notices bundled with the project for lexical resources.
 
@@ -93,3 +93,19 @@ https://data.gov.tw/dataset/173797
 https://data.gov.tw/dataset/11205
 原住民族委員會 — 原住民族委員會新聞稿 — 政府資料開放授權條款-第1版
 https://data.gov.tw/dataset/179010
+
+Exam edition
+Chinese Wikibooks contributors, https://zh.wikibooks.org/ .
+The revision URLs in wiki-context-articles.txt.gz link to the original pages
+and their author histories. Text was filtered, converted with OpenCC, split,
+deduplicated and counted. Chinese Wikibooks text and these updated Chinese
+tables are shared under CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Selected Mandarin question stems, 109–114, from the College Entrance Examination
+Center and the Research Center for Psychological and Educational Testing, NTNU.
+https://www.ceec.edu.tw/xmfile?xsmsid=0J052424829869345634
+https://cap.rcpet.edu.tw/examination.html
+Taiwan Copyright Act, article 9, paragraph 1, item 5
+https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=9
+No rights are claimed in third-party passages or illustrations.

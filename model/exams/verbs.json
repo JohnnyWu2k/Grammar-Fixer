@@ -1,0 +1,14 @@
+{
+  "examRate": 0.00015,
+  "initialSha256": "2c30af15a4d3a2fcb208e44c9dc89ad17254a66ad3cbd5ab245594d80907ab87",
+  "trainingSentences": 40195,
+  "epochs": 1,
+  "maskedVerbPositions": 102356,
+  "alternativesSeen": 428671,
+  "buckets": 1048576,
+  "scale": 256,
+  "baseSha256": "4f04e9718e24b4c311d98888f84be2fef1eb2833914840e232dcb6e17ee8f6c4",
+  "sourceSha256": "9761cc4417cb16a7529a47e5e0182d0465690d93944e3b5eb78ac10ca970db27",
+  "bytes": 5851875,
+  "sha256": "477ade3b9b30fe0f09c1b081e0e5fbb7ff223f7b2478162ffa37bdb35a3e16df"
+}

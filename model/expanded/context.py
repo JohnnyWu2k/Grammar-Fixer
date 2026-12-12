@@ -13,8 +13,12 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "model/wiki"))
 from train import build_readings, DATA, HAN_RUN
 
+EXAMS = os.environ.get("GRAMMEND_EXAMS") == "1"
 TAIWAN = os.environ.get("GRAMMEND_TAIWAN") == "1"
-WORK = ROOT / "model/.corpus" / ("taiwan/combined" if TAIWAN else "expanded")
+RUN = "exams" if EXAMS else "taiwan" if TAIWAN else "expanded"
+WORK = ROOT / "model/.corpus" / RUN
+if TAIWAN or EXAMS:
+    WORK /= "combined"
 
 
 def characters():
@@ -72,9 +76,9 @@ def main():
     np.save(WORK / "counts-1.npy", unigrams)
     _, groups = build_readings(unigrams)
     lookup = json.dumps(groups, ensure_ascii=False, separators=(",", ":")).encode()
-    pairs, n2 = packed(chars, 2, 420_000)
-    triples, n3 = packed(chars, 3, 1_200_000)
-    fourgrams, n4 = packed(chars, 4, 420_000)
+    pairs, n2 = packed(chars, 2, 650_000 if EXAMS else 420_000)
+    triples, n3 = packed(chars, 3, 2_400_000 if EXAMS else 1_200_000)
+    fourgrams, n4 = packed(chars, 4, 1_200_000 if EXAMS else 420_000)
     tables = {
         "wiki-context.bin": struct.pack(">4sIII", b"ZH01", len(lookup), n2, n3) + lookup + pairs + triples,
         "zhuyin-fourgrams.bin": struct.pack(">4sI", b"ZY41", n4) + fourgrams,
@@ -83,7 +87,7 @@ def main():
     for name, table in tables.items():
         (DATA / name).write_bytes(table)
         report[name] = dict(bytes=len(table), sha256=hashlib.sha256(table).hexdigest())
-    (ROOT / "model" / ("taiwan" if TAIWAN else "expanded") / "context.json").write_text(json.dumps(report, indent=2) + "\n")
+    (ROOT / "model" / RUN / "context.json").write_text(json.dumps(report, indent=2) + "\n")
     (ROOT / "public/wiki-context-articles.txt.gz").write_bytes(
         gzip.compress((WORK / "articles.txt").read_bytes(), mtime=0))
     print(report, flush=True)
