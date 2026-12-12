@@ -26,3 +26,20 @@ test("learned English respects protected text, possessive have, and explicit lan
     undefined, undefined, model).suggestions.filter(item => item.category === "grammar")).toEqual([]);
   expect(() => readEnglishModel(bytes.slice(0, bytes.byteLength - 1))).toThrow("Invalid English model length");
 });
+
+test("English verb trees use the exported feature layout and valid child indices", async () => {
+  const { default: data } = await import("../../src/data/english-verb-trees.json");
+  let width = 0;
+  const probe = readEnglishModel(bytes, {
+    contextMargin: 0, cueMargin: 0, runnerUpMargin: 0, useTrees: true,
+    collect(_range, _word, features) { width = features.length; },
+  });
+  Array.from(probe.verbChanges("The company had open a branch in London.", []));
+  expect(width).toBe(66);
+  expect(data.trees.length).toBeGreaterThan(0);
+  for (const tree of data.trees) {
+    expect(tree.every((node, i) => node.every(Number.isFinite) && (node.length === 1
+      || (node.length === 4 && Number.isInteger(node[0]) && node[0]! >= 0 && node[0]! < width
+        && node.slice(2).every(child => Number.isInteger(child) && child > i && child < tree.length))))).toBe(true);
+  }
+});

@@ -66,3 +66,12 @@ Bram Stoker — Dracula — https://www.gutenberg.org/cache/epub/345/pg345.txt
 H. G. Wells — The Time Machine — https://www.gutenberg.org/cache/epub/35/pg35.txt
 Mark Twain — Adventures of Huckleberry Finn — https://www.gutenberg.org/cache/epub/76/pg76.txt
 Mary Wollstonecraft Shelley — Frankenstein; or, The modern Prometheus — https://www.gutenberg.org/cache/epub/84/pg84.txt
+
+England national curriculum assessments, Standards and Testing Agency.
+Selected English grammar questions, spelling dictation and mathematics
+reasoning prompts from Key Stages 1 and 2, 2024–2025. © Crown copyright.
+Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+Sources and SHA-256 digests are listed in model/uk/sources.json.
+The 2026 materials were reserved for evaluation. Logos, illustrations and
+reading passages are excluded.

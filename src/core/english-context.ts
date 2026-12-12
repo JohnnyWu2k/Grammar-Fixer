@@ -1,3 +1,4 @@
+import verbTrees from "../data/english-verb-trees.json";
 import confidence from "../data/english-verb-confidence.json";
 import spellingWeights from "../data/english-spelling-ranker.json";
 import { ENGLISH_VERBS } from "../data/english-verbs";
@@ -47,12 +48,28 @@ export interface EnglishVerbPolicy {
   cueMargin: number;
   runnerUpMargin: number;
   minimumConfidence?: number;
+  useTrees?: boolean;
   collect?: (range: TextRange, word: string, features: number[]) => void;
 }
 
 const defaultVerbPolicy: EnglishVerbPolicy = {
-  contextMargin: 0.5, cueMargin: 0.5, runnerUpMargin: 0.1, minimumConfidence: confidence.threshold,
+  contextMargin: 0, cueMargin: 0, runnerUpMargin: 0, minimumConfidence: verbTrees.threshold, useTrees: true,
 };
+
+// Training exports each leaf as [contribution], each split as [feature, cutoff, left, right].
+function treeConfidence(features: number[]): number {
+  const values = features.map(Math.fround);
+  let score = verbTrees.bias;
+  for (const tree of verbTrees.trees) {
+    let node = tree[0]!;
+    while (node.length > 1) {
+      const branch = values[node[0]!]! <= node[1]! ? 2 : 3;
+      node = tree[node[branch]!]!;
+    }
+    score += node[0]!;
+  }
+  return score;
+}
 
 function roleFeatures(role: number): number[] {
   return [1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096].map(bit => Number(Boolean(role & bit)));
@@ -279,8 +296,17 @@ export function readEnglishModel(buffer: ArrayBuffer, verbPolicy = defaultVerbPo
             ...roleFeatures(original.role), ...roleFeatures(best.role),
             ...evidenceFeatures(original.evidence), ...evidenceFeatures(best.evidence),
           ];
+          if (verbPolicy.useTrees) {
+            const unigram = (w: string) => view.getUint8(uniStart + id(w));
+            features.push(unigram(word), unigram(best.word), unigram(previous), unigram(after[0] ?? ""),
+              unigram(word) - unigram(best.word), candidates.length, before.length, after.length,
+              Number(previous.endsWith("s")), Number(after[0]?.endsWith("s") ?? false),
+              Number(modelAdverb.test(previous)), Number(typed !== word));
+          }
           verbPolicy.collect?.(range, best.word, features);
-          const logit = confidence.weights.reduce((sum, weight, j) => sum + weight * features[j]!, confidence.intercept);
+          // Explicit legacy policies keep the linear scale used by earlier calibration scripts.
+          const logit = verbPolicy.useTrees ? treeConfidence(features)
+            : confidence.weights.reduce((sum, weight, j) => sum + weight * features[j]!, confidence.intercept);
           if (logit < (verbPolicy.minimumConfidence ?? -Infinity)) continue;
         }
         yield { ...range, replacements: [matchCase(typed, best.word)], category: "grammar", confidence: "medium",
