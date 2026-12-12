@@ -1,6 +1,6 @@
 # 本機校正模型
 
-本輪訓練的統一比較見[三組召回率評估](recall-evaluation.md)。
+本次多來源訓練的結果見[四百萬句實驗](fresh/results.md)，語料來源與訓練步驟見[實驗說明](fresh/README.md)。舊版三組模型的比較見[封存評估](recall-evaluation.md)。
 
 目前的維基百科訓練版本見 [50 萬句注音同音校正模型](wiki/README.md)和[英文鍵盤注音還原模型](zhuyin/README.md)。
 英文用字見[英文拼字與動詞形式聯合模型](english/README.md)。

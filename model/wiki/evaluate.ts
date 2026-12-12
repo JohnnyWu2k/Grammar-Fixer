@@ -41,7 +41,17 @@ function evaluate(rows: Array<readonly [string, string]>, name: string) {
 
 const split = process.argv[2] ?? "test";
 if (split !== "test" && split !== "dev") throw Error("Use dev or test");
-evaluate(await benchmark(split, previous.homophones), split);
+const frozenPath = split === "test" ? process.env.GRAMMEND_FROZEN_HAN_PAIRS : undefined;
+const frozen = frozenPath ? await Bun.file(frozenPath).text() : undefined;
+const benchmarkDigests = [
+  "d9ef5a0ee77bf03f36e21c04a85763d80bdf60f62c6bb2dca3f6db2812577eef",
+  "5b5ece99de3285d79e45e121a039e8a7fa26d913d6609b10a775b646fe01053e",
+];
+if (frozen !== undefined && !benchmarkDigests.includes(Bun.CryptoHasher.hash("sha256", frozen, "hex"))) {
+  throw Error("Unrecognized Mandarin benchmark pairs");
+}
+const rows = frozen !== undefined ? JSON.parse(frozen) : await benchmark(split, previous.homophones);
+evaluate(rows, split);
 if (split === "test") {
   const fixed = await handwritten();
   evaluate(fixed, "handwritten");

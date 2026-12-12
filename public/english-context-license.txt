@@ -1,17 +1,28 @@
-Grammend experimental joint English spelling and verb-form context model
+Grammend experimental multisource correction weights
 
-Text contributors: English Wikipedia contributors. Source snapshot:
-https://huggingface.co/datasets/wikimedia/wikipedia/tree/ad5752b5e625abfcdeefe5ae0ad2c3721c4b2619/20231101.en
-The snapshot is described by its publisher as CC BY-SA 3.0 and GFDL.
-The derived Wikipedia model data in english-context.bin is distributed under
-CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
+The original contributors retain their rights in source text. The source index
+in english-context-articles.txt.gz uses the following prefixes.
 
-english-context-articles.txt.gz contains decimal page IDs, one per line.
-Resolve each ID N through https://en.wikipedia.org/?curid=N to reach the
-article and contributor history. Consult the pinned snapshot for source text.
-The training pipeline filtered and deduplicated sentences, measured token
-co-occurrences, and fitted a ranker using simulated spelling and verb-form
-errors. No source article text is bundled with the model.
+wikipedia: The numeric page ID identifies the article and author history at
+https://en.wikipedia.org/?curid=ID . The pinned Wikimedia snapshot is
+described as CC BY-SA 3.0 and GFDL. See the snapshot and shard hashes in model/fresh.
 
-The seed vocabulary uses the project's English dictionary. See
-english-dictionary-license.txt for the dictionary's upstream notices.
+tatoeba: Sentence ID followed by contributor username. See
+https://tatoeba.org/en/sentences/show/ID and https://tatoeba.org/en/terms_of_use .
+The sentence collection is available under CC BY 2.0 FR, with some sentences
+also available under CC0.
+
+globalvoices: English article document identifier from the OPUS GlobalVoices
+2018Q4 en-zht alignment. See the article and byline on https://globalvoices.org/
+and https://globalvoices.org/about/republish/ for attribution and source terms.
+Corpus citation: J. Tiedemann, Parallel Data, Tools and Interfaces in OPUS, LREC 2012.
+
+mdn: MDN Contributors. The locale/page path identifies the source and its
+history in https://github.com/mdn/content/tree/be35405059b9fb289689a9c168e0833fb76faa29/files .
+MDN prose is licensed under CC BY-SA 2.5.
+
+The experiment deduplicated text, converted Mandarin to Taiwan traditional
+characters, counted text sequences and generated synthetic correction cases.
+Derived tables are shared under CC BY-SA 3.0.
+https://creativecommons.org/licenses/by-sa/3.0/
+See the dictionary notices bundled with the project for lexical resources.

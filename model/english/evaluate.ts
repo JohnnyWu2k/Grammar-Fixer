@@ -4,12 +4,14 @@ import { readEnglishModel } from "../../src/core/english-context";
 
 const split = process.argv[2] ?? "test";
 if (!["test", "dev", "handwritten"].includes(split)) throw Error("Use dev, test, or handwritten");
-const file = split === "handwritten" ? new URL("handwritten.jsonl", import.meta.url)
-  : new URL(`../.corpus/english/cases-${split}.jsonl`, import.meta.url);
+const multisource = split === "test" ? process.env.GRAMMEND_MULTISOURCE_ENGLISH_CASES : undefined;
+const file = multisource ?? (split === "handwritten" ? new URL("handwritten.jsonl", import.meta.url)
+  : new URL(`../.corpus/english/cases-${split}.jsonl`, import.meta.url));
 const data = await Bun.file(file).text();
 if (split === "test") {
   const frozen = await Bun.file(new URL("test-cases-report.json", import.meta.url)).json();
-  if (Bun.CryptoHasher.hash("sha256", data, "hex") !== frozen.sha256) throw Error("Frozen test hash mismatch");
+  const expectedHash = multisource ? "dfa8244fcbf1a0ef70dd46f56d9125775eaa22ec82d74e35572256aae502281e" : frozen.sha256;
+  if (Bun.CryptoHasher.hash("sha256", data, "hex") !== expectedHash) throw Error("Frozen test hash mismatch");
 }
 const rows = data.trim().split("\n").map(row => JSON.parse(row) as
   [kind: string, input: string, expected: string, source?: string]);

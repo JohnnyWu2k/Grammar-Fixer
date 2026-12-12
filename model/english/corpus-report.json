@@ -1,15 +1,31 @@
 {
-  "snapshot": "ad5752b5e625abfcdeefe5ae0ad2c3721c4b2619",
   "counts": {
-    "train": 1000000,
-    "test": 15000,
-    "dev": 15000
+    "train": 3500000,
+    "test": 10000,
+    "dev": 10000
   },
-  "trainingArticles": 171278,
-  "trainingPerShard": {
-    "train-00022-of-00041.parquet": 333333,
-    "train-00028-of-00041.parquet": 333333,
-    "train-00035-of-00041.parquet": 333334
+  "by_source": {
+    "globalvoices": {
+      "train": 90733,
+      "dev": 1200,
+      "test": 1200
+    },
+    "mdn": {
+      "train": 33865,
+      "dev": 1200,
+      "test": 1200
+    },
+    "tatoeba": {
+      "train": 1146278,
+      "dev": 1200,
+      "test": 1200
+    },
+    "wikipedia": {
+      "train": 2229124,
+      "dev": 6400,
+      "test": 6400
+    }
   },
-  "sha256": "f891800c856ebcf4f68f51c372a47db4345ca3103e72fc118912722c05d5cb14"
+  "sha256": "e92618de97a797cd1b19165b03ad60a992382aeeb2217494673d196953c78c7a",
+  "baseline_excluded": "f891800c856ebcf4f68f51c372a47db4345ca3103e72fc118912722c05d5cb14"
 }

@@ -1,12 +1,12 @@
 {
-  "trainingSentences": 1000000,
-  "labelledSpelling": 500000,
-  "labelledVerbForm": 500000,
-  "rankComparisons": 1190786,
-  "vocabulary": 22779,
-  "learnedWords": 7669,
+  "trainingSentences": 3500000,
+  "labelledSpelling": 1750000,
+  "labelledVerbForm": 1750000,
+  "rankComparisons": 4239375,
+  "vocabulary": 30110,
+  "learnedWords": 15000,
   "bigrams": 190000,
   "trigrams": 350000,
-  "bytes": 3663247,
-  "sha256": "d967cfe12c1447f3f412a0f0270407f16c476c83afbc4f6e173a4f73d708f1b7"
+  "bytes": 3754723,
+  "sha256": "4f04e9718e24b4c311d98888f84be2fef1eb2833914840e232dcb6e17ee8f6c4"
 }

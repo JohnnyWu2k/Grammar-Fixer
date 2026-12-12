@@ -71,11 +71,12 @@ def main():
     accepted = 0
     comparisons = []
     sentences = 0
+    sample_stride = max(1, round(report["counts"]["train"] / TRAIN_SENTENCES))
     for split, _, sentence in corpus():
         if split != "train":
             continue
         # Interleave deterministic samples across all corpus shards.
-        if randomizer.randrange(4):
+        if randomizer.randrange(sample_stride):
             continue
         sentences += 1
         chunk, i, raw, wrong, _ = corruption(segments(sentence), original_vocabulary, forms, "spelling", randomizer)

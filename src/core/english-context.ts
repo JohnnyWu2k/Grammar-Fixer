@@ -147,8 +147,11 @@ export function readEnglishModel(buffer: ArrayBuffer, verbPolicy = defaultVerbPo
       && Math.max(typed.center, typed.before, typed.after) >= 0.6) return [];
     const baseline = candidates.slice(0, 3);
     if (candidates.length <= 1) return baseline;
+    // A pruned trigram can still have strong support on both sides of the gap.
+    const supportedByBothSides = hasVerbRanker && Math.min(best.leftPair, best.rightPair) >= 2
+      && Math.min(initial.leftPair, initial.rightPair) === 0;
     if (best.score - initial.score < 0.3
-      || Math.max(best.before, best.center, best.after) < 0.42
+      || (!supportedByBothSides && Math.max(best.before, best.center, best.after) < 0.42)
       || (best.leftPair === 0 && best.rightPair === 0)) return baseline;
     return ranking.slice(0, 3).map(({ word }) => word);
   }
@@ -244,7 +247,11 @@ export function readEnglishModel(buffer: ArrayBuffer, verbPolicy = defaultVerbPo
         const margin = slot ? verbPolicy.cueMargin : verbPolicy.contextMargin - (corroborated ? 1.1 : 0);
         if (best.word === word || !second || best.score - second.score < verbPolicy.runnerUpMargin
           || best.score - original.score < margin) continue;
-        if (sameNumberBe.test(word + ":" + best.word) && ![...before, ...after].some(token => timeCue.test(token))) continue;
+        // With a compatible subject, a present-to-past change can alter the intended time.
+        const changesPresentToPast = /^(?:i|we|you|they)$/.test(previous)
+          && verbs.get(word)?.some(form => form.base === word && form.past === best.word);
+        if ((changesPresentToPast || sameNumberBe.test(word + ":" + best.word))
+          && ![...before, ...after].some(token => timeCue.test(token))) continue;
         yield { ...range, replacements: [matchCase(typed, best.word)], category: "grammar", confidence: "medium",
           reviewOnly: true, message: "本機英文模型依前後文建議動詞形式。" };
       }

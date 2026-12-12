@@ -1,18 +1,28 @@
-Grammend experimental Mandarin homophone and Zhuyin context models
+Grammend experimental multisource correction weights
 
-Text contributors: Chinese Wikipedia contributors. Source snapshot:
-https://huggingface.co/datasets/wikimedia/wikipedia/tree/5428a5d9ebb8d68732fc1227ebc5e8d5cec28592/20231101.zh
-This snapshot is described by its publisher as CC BY-SA 3.0 and GFDL.
-The derived Wikipedia frequency tables wiki-context.bin and
-zhuyin-fourgrams.bin are distributed under CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
+The original contributors retain their rights in source text. The source index
+in wiki-context-articles.txt.gz uses the following prefixes.
 
-wiki-context-articles.txt.gz contains the decimal page IDs of articles that
-supplied training sentences, one ID per line. Resolve each ID N through
-https://zh.wikipedia.org/?curid=N to reach the article and contributor history;
-consult the pinned snapshot for the source text. The training process selected
-and deduplicated short sentences, converted them with OpenCC Taiwan phrasing,
-counted two-, three-, and four-character sequences, and quantized the frequencies.
-No source article text is bundled with the model.
+wikipedia: The numeric page ID identifies the article and author history at
+https://zh.wikipedia.org/?curid=ID . The pinned Wikimedia snapshot is
+described as CC BY-SA 3.0 and GFDL. See the snapshot and shard hashes in model/fresh.
 
-The model's tone groups come from the McBopomofo dictionary bundled with this
-project. See mcbopomofo-license.txt for its copyright and MIT license.
+tatoeba: Sentence ID followed by contributor username. See
+https://tatoeba.org/en/sentences/show/ID and https://tatoeba.org/en/terms_of_use .
+The sentence collection is available under CC BY 2.0 FR, with some sentences
+also available under CC0.
+
+globalvoices: English article document identifier from the OPUS GlobalVoices
+2018Q4 en-zht alignment. See the article and byline on https://globalvoices.org/
+and https://globalvoices.org/about/republish/ for attribution and source terms.
+Corpus citation: J. Tiedemann, Parallel Data, Tools and Interfaces in OPUS, LREC 2012.
+
+mdn: MDN Contributors. The locale/page path identifies the source and its
+history in https://github.com/mdn/translated-content/tree/6d899d5c248f7f9efed1d130370a2683221b88eb/files .
+MDN prose is licensed under CC BY-SA 2.5.
+
+The experiment deduplicated text, converted Mandarin to Taiwan traditional
+characters, counted text sequences and generated synthetic correction cases.
+Derived tables are shared under CC BY-SA 3.0.
+https://creativecommons.org/licenses/by-sa/3.0/
+See the dictionary notices bundled with the project for lexical resources.

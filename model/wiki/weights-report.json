@@ -1,10 +1,10 @@
 {
   "trainingSentences": 500000,
   "readingCharacters": 6014,
-  "toneGroups": 738,
-  "candidateCharacters": 3896,
+  "toneGroups": 715,
+  "candidateCharacters": 3573,
   "bigrams": 180000,
   "trigrams": 420000,
-  "bytes": 3858395,
-  "sha256": "6da4d8b8ff00dc47daa7e52bb2a87348aea0fb1b10e1739e4f4f654c5caf6d5b"
+  "bytes": 3857221,
+  "sha256": "2c1e9b4c28634e8576a01902097203b86e521d0c7d4f658b5a3354f98656a6dc"
 }

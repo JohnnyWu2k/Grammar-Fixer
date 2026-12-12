@@ -3,6 +3,7 @@ from collections import Counter
 import gzip
 import hashlib
 import heapq
+import os
 import json
 from pathlib import Path
 import random
@@ -84,6 +85,12 @@ def main():
     # Choose the independent test items first; exclude identical text+input
     # from dev and train even when a phrase appears in different articles.
     seen = set()
+    previous_dir = os.environ.get("ZHUYIN_EXCLUDE_CASES")
+    if previous_dir:
+        for split in TARGETS:
+            for row in (Path(previous_dir) / f"zhuyin-{split}.jsonl").read_text().splitlines():
+                _, _, keys, _, target, _ = json.loads(row)
+                seen.add((keys, target))
     metrics = {}
     for split in ("test", "dev", "train"):
         counts = Counter()

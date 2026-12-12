@@ -1,8 +1,8 @@
 {
   "trainSentences": 500000,
-  "sampledSpans": 41648,
-  "examples": 50341,
-  "positiveExamples": 33275,
+  "sampledSpans": 41139,
+  "examples": 52478,
+  "positiveExamples": 34564,
   "coefficientCount": 22,
   "seed": 834978,
   "calibration": {
@@ -10,13 +10,13 @@
     "cleanBudget": 50,
     "extraBudget": 100,
     "selected": {
-      "minimumMargin": 2.5,
-      "minimumScore": 2.6,
+      "minimumMargin": 1,
+      "minimumScore": 4.4,
       "clean": 50,
       "extra": 57,
-      "hits": 4774
+      "hits": 3232
     }
   },
-  "weightsBytes": 38214,
-  "weightsSha256": "68290b5554420d08320543a8e60ba42ecaab5a52ecce4c852eabf9f50d73e93e"
+  "weightsBytes": 34961,
+  "weightsSha256": "5839798f0cf197a1cd7eca33bddf2b14760895d54856a62afc256e5fb16684f7"
 }

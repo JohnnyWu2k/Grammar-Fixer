@@ -10,8 +10,10 @@ const model = withZhuyinFourgrams(wiki, await Bun.file(new URL("zhuyin-fourgrams
 installZhuyinDictionary(await Bun.file(new URL("mcbopomofo.generated.txt", assets)).text());
 const split = process.argv[2] ?? "test";
 if (split !== "dev" && split !== "test") throw Error("Use dev or test");
-const data = await Bun.file(new URL(`../.corpus/zhuyin-${split}.jsonl`, import.meta.url)).text();
-const report = await Bun.file(new URL("cases-report.json", import.meta.url)).json();
+const baseline = split === "test" ? process.env.GRAMMEND_BASELINE_ROOT : undefined;
+const data = await Bun.file(baseline ? baseline + "/model/.corpus/zhuyin-test.jsonl"
+  : new URL(`../.corpus/zhuyin-${split}.jsonl`, import.meta.url)).text();
+const report = await Bun.file(baseline ? baseline + "/model/zhuyin/cases-report.json" : new URL("cases-report.json", import.meta.url)).json();
 if (Bun.CryptoHasher.hash("sha256", data, "hex") !== report[split].sha256) {
   throw Error("Frozen Zhuyin case hash mismatch");
 }
