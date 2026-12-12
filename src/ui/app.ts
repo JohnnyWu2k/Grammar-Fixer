@@ -1,3 +1,4 @@
+import { t, onLocaleChange, suggestionMessage } from "./locale";
 import { geminiPreferences, makeCorrection, manualFeedback, type Correction, withCorrectionMemory } from "../core/correction-memory";
 import { geminiSuggestions, restoreZhuyinKeys } from "../core/gemini-edits";
 import { protectedRanges } from "../core/protected";
@@ -33,7 +34,7 @@ function required<T extends HTMLElement>(selector: string): T {
 }
 
 function visibleText(text: string): string {
-  return text === "" ? "缺少空格" : text === " " ? "空格" : text;
+  return text === "" ? t("缺少空格") : text === " " ? t("空格") : text;
 }
 
 export function mountApp(): void {
@@ -177,7 +178,7 @@ export function mountApp(): void {
       updateEditor(selection);
       rememberCandidates([{ suggestion, replacement }]);
       rememberCorrections(previous, before, [{ suggestion, replacement }]);
-      notify("已套用 1 項修正。");
+      notify(t("已套用 1 項修正。"));
       if (category === "gemini") {
         const shift = replacement.length - (end - start);
         suggestions = suggestions.filter(item => item.id !== id).map(item =>
@@ -190,7 +191,7 @@ export function mountApp(): void {
       }
       refresh(0);
     } catch (error) {
-      notify(error instanceof RangeError ? "修正後會超過字元上限。" : "文字已更新，正在重新檢查。");
+      notify(error instanceof RangeError ? t("修正後會超過字元上限。") : t("文字已更新，正在重新檢查。"));
       refresh(0);
     }
   }
@@ -200,15 +201,15 @@ export function mountApp(): void {
     card.dataset.category = suggestion.category;
     card.dataset.confidence = suggestion.confidence;
     const top = element("div", "suggestion-top");
-    top.append(element("span", "category-label", LABELS[suggestion.category]));
+    top.append(element("span", "category-label", t(LABELS[suggestion.category])));
     top.append(element("span", "confidence-label", confidenceLabel(suggestion.confidence)));
     const original = element("button", "suggestion-original", visibleText(suggestion.original));
     original.type = "button";
-    original.setAttribute("aria-label", `定位「${visibleText(suggestion.original)}」`);
+    original.setAttribute("aria-label", t("定位「{text}」", { text: visibleText(suggestion.original) }));
     original.addEventListener("click", () => highlights.reveal(suggestion));
     const needsChoice = suggestion.reviewOnly && suggestion.replacements.length > 1;
     let replacement = selections.get(suggestion.id) ?? (needsChoice ? undefined : suggestion.replacements[0]);
-    const proposed = element("span", "suggestion-replacement", replacement === undefined ? "請選擇候選" : suggestion.category === "gemini"
+    const proposed = element("span", "suggestion-replacement", replacement === undefined ? t("請選擇候選") : suggestion.category === "gemini"
       ? visibleReplacement(replacement) : visibleText(replacement));
     const edit = element("div", "suggestion-edit");
     edit.append(original, proposed);
@@ -216,11 +217,11 @@ export function mountApp(): void {
     const contextEnd = Math.min(state.text.length, suggestion.end + 16);
     const context = `${contextStart > 0 ? "…" : ""}${state.text.slice(contextStart, contextEnd)}${contextEnd < state.text.length ? "…" : ""}`;
     card.append(top, edit, element("p", "suggestion-context", context),
-      element("p", "suggestion-message", suggestion.message));
+      element("p", "suggestion-message", suggestionMessage(suggestion.message)));
     if (suggestion.replacements.length > 1) {
       const candidates = element("div", "candidate-options");
       candidates.setAttribute("role", "group");
-      candidates.setAttribute("aria-label", `${suggestion.original} 的候選字`);
+      candidates.setAttribute("aria-label", t("{text} 的候選字", { text: suggestion.original }));
       for (const candidate of suggestion.replacements) {
         const button = element("button", "", candidate);
         button.type = "button";
@@ -239,18 +240,18 @@ export function mountApp(): void {
       card.append(candidates);
     }
     const actions = element("div", "suggestion-actions");
-    const ignore = element("button", "quiet-button", "忽略");
+    const ignore = element("button", "quiet-button", t("忽略"));
     ignore.type = "button";
     ignore.addEventListener("click", () => {
       state.ignore(suggestion);
       renderSuggestions();
       (grid.querySelector<HTMLButtonElement>("button") ?? recheck).focus({ preventScroll: true });
     });
-    const accept = element("button", "suggestion-apply", "套用");
+    const accept = element("button", "suggestion-apply", t("套用"));
     accept.type = "button";
     accept.disabled = replacement === undefined;
-    accept.setAttribute("aria-label", suggestion.original ? `套用「${suggestion.original}」的修正`
-      : `套用「${visibleReplacement(replacement ?? "")}」的建議`);
+    accept.setAttribute("aria-label", suggestion.original ? t("套用「{text}」的修正", { text: suggestion.original })
+      : t("套用「{text}」的建議", { text: visibleReplacement(replacement ?? "") }));
     accept.addEventListener("click", () => applySuggestion(suggestion));
     actions.append(ignore, accept);
     card.append(actions);
@@ -270,7 +271,7 @@ export function mountApp(): void {
     grid.inert = busy;
     if (busy) {
       highlights.render(state.text, []);
-      status.textContent = composing ? "輸入法組字中" : "檢查中…";
+      status.textContent = composing ? t("輸入法組字中") : t("檢查中…");
       return;
     }
     const visible = available.slice(0, MAX_SUGGESTIONS);
@@ -278,10 +279,10 @@ export function mountApp(): void {
     highlights.render(state.text, visible);
     details.hidden = !visible.length;
     renderDetails(visible);
-    status.textContent = !state.text.trim() ? "等待輸入"
-      : limited || available.length > MAX_SUGGESTIONS ? "建議過多，顯示前 80 項"
-        : visible.length ? "點文字下方的建議即可替換"
-          : localAnalysisPaused ? "本機校正已暫停，編輯文字後會恢復。" : "目前沒有建議";
+    status.textContent = !state.text.trim() ? t("等待輸入")
+      : limited || available.length > MAX_SUGGESTIONS ? t("建議過多，顯示前 80 項")
+        : visible.length ? t("點文字下方的建議即可替換")
+          : localAnalysisPaused ? t("本機校正已暫停，編輯文字後會恢復。") : t("目前沒有建議");
   }
 
   function renderDetails(visible: Suggestion[]): void {
@@ -313,7 +314,7 @@ export function mountApp(): void {
         if (current !== revision) return;
         pending = false;
         renderSuggestions();
-        status.textContent = "無法完成檢查，可使用「重新檢查」再試一次。";
+        status.textContent = t("無法完成檢查，可使用「重新檢查」再試一次。");
       });
     }, delay);
   }
@@ -323,7 +324,7 @@ export function mountApp(): void {
     const value = fit(source.value);
     if (value !== source.value) {
       source.value = value;
-      notify("已保留字元上限以內的內容。");
+      notify(t("已保留字元上限以內的內容。"));
     }
     const time = performance.now();
     const joinsTyping = /^(insertText|deleteContentBackward|deleteContentForward)$/.test(kind);
@@ -349,7 +350,7 @@ export function mountApp(): void {
       ?? (state.text ? state.text + (state.text.endsWith("\n") ? "\n" : "\n\n") : "");
     const text = prefix + example.text;
     if (text.length > MAX_TEXT_LENGTH) {
-      notify("空間不足，未加入範例。");
+      notify(t("空間不足，未加入範例。"));
       return;
     }
     typing = undefined;
@@ -361,7 +362,7 @@ export function mountApp(): void {
     updateEditor({ start: end, end }, { reveal: choice !== "random" });
     source.scrollTop = source.scrollHeight;
     refresh(0);
-    if (prefix && !previousSample) notify("範例已附加在文末。");
+    if (prefix && !previousSample) notify(t("範例已附加在文末。"));
     if (choice === "random") {
       document.querySelector("#workspace")?.scrollIntoView({
         block: "start",
@@ -386,7 +387,7 @@ export function mountApp(): void {
     typing = undefined;
     updateEditor(selection);
     refresh(0);
-    notify(direction === "undo" ? "已復原上一步。" : "已重做上一步。");
+    notify(direction === "undo" ? t("已復原上一步。") : t("已重做上一步。"));
   }
 
   function updatePreferences(value: Preferences): void {
@@ -481,10 +482,10 @@ export function mountApp(): void {
       updateEditor(selection);
       rememberCandidates(applied);
       rememberCorrections(previous, before, applied);
-      notify(`已套用 ${edits.length} 項修正。`);
+      notify(t("已套用 {count} 項修正。", { count: edits.length }));
       refresh(0);
     } catch (error) {
-      notify(error instanceof RangeError ? "修正後會超過字元上限。" : "文字已更新，正在重新檢查。");
+      notify(error instanceof RangeError ? t("修正後會超過字元上限。") : t("文字已更新，正在重新檢查。"));
       if (!(error instanceof RangeError)) refresh(0);
     }
   });
@@ -498,15 +499,16 @@ export function mountApp(): void {
             "text/html": new Blob(['<div style="white-space:pre-wrap">' + source.innerHTML + "</div>"], { type: "text/html" }),
           })]);
         } else await navigator.clipboard.writeText(state.text);
-        notify("已複製文字。");
+        notify(t("已複製文字。"));
       } catch {
         source.focus({ preventScroll: true });
         source.select();
-        notify("已選取文字，可使用系統複製。");
+        notify(t("已選取文字，可使用系統複製。"));
       }
     })();
   });
-  const gemini = mountGemini({
+  const settings = required<HTMLDialogElement>("#app-settings");
+  const gemini = mountGemini(settings, {
     readDraft: () => composing ? "" : state.text,
     async prepareDraft(text) {
       const { suggestions: rules } = await analyzer.analyze(text, {
@@ -545,6 +547,7 @@ export function mountApp(): void {
       correctionMemory.setAccount(session);
     },
   );
+  onLocaleChange(renderSuggestions);
   // Respect browser-restored drafts without persisting any text ourselves.
   updateEditor();
   refresh();

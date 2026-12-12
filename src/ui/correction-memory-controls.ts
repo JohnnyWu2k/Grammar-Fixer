@@ -1,3 +1,4 @@
+import { t, onLocaleChange } from "./locale";
 import type { Correction, SavedCorrection } from "../core/correction-memory";
 import type { AccountSession } from "./firebase-account";
 
@@ -19,23 +20,23 @@ export function mountCorrectionMemory(root: HTMLElement, changed: () => void, no
     toggle.checked = enabled;
     share.disabled = !active();
     if (!enabled) share.checked = false;
-    status.textContent = !session ? "登入 Google 後即可啟用。"
-      : failed ? "目前無法讀取修正記錄。"
-        : !ready ? "正在讀取修正記錄…"
-          : records.length ? `最近 ${records.length} 筆修正` : "目前沒有修正記錄。";
+    status.textContent = !session ? t("登入 Google 後即可啟用。")
+      : failed ? t("目前無法讀取修正記錄。")
+        : !ready ? t("正在讀取修正記錄…")
+          : records.length ? t("最近 {count} 筆修正", { count: records.length }) : t("目前沒有修正記錄。");
     list.replaceChildren(...records.map(record => {
       const row = document.createElement("li");
       const text = document.createElement("span");
-      text.textContent = `${record.left}「${record.before}」${record.right} ${record.source === "reverted" ? "曾改回，取消採用" : "→"} ${record.after}`;
+      text.textContent = `${record.left}「${record.before}」${record.right} ${record.source === "reverted" ? t("曾改回，取消採用") : "→"} ${record.after}`;
       const remove = document.createElement("button");
       remove.type = "button";
       remove.className = "quiet-button";
-      remove.textContent = "清除記錄";
+      remove.textContent = t("清除記錄");
       remove.addEventListener("click", () => {
         remove.disabled = true;
         void session?.deleteCorrection(record.id).catch(() => {
           remove.disabled = false;
-          notify("無法清除修正記錄，請再試一次。");
+          notify(t("無法清除修正記錄，請再試一次。"));
         });
       });
       row.append(text, remove);
@@ -56,7 +57,7 @@ export function mountCorrectionMemory(root: HTMLElement, changed: () => void, no
     } catch {
       if (session !== current) return;
       enabled = previous;
-      notify("無法變更修正記憶設定，請再試一次。");
+      notify(t("無法變更修正記憶設定，請再試一次。"));
     } finally {
       if (session === current) {
         saving = false;
@@ -68,6 +69,7 @@ export function mountCorrectionMemory(root: HTMLElement, changed: () => void, no
 
   function active() { return ready && enabled && !saving && !failed; }
 
+  onLocaleChange(render);
   render();
   return {
     active,
@@ -77,7 +79,7 @@ export function mountCorrectionMemory(root: HTMLElement, changed: () => void, no
       if (!active() || !corrections.length) return;
       const current = session;
       void current?.saveCorrections(corrections).catch(() => {
-        if (session === current) notify("未能儲存這次修正記錄。");
+        if (session === current) notify(t("未能儲存這次修正記錄。"));
       });
     },
     setAccount(next?: AccountSession) {

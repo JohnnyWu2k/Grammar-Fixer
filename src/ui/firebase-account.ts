@@ -1,3 +1,4 @@
+import { t } from "./locale";
 import { initializeApp, type FirebaseOptions } from "firebase/app";
 import {
   connectAuthEmulator, getAuth, GoogleAuthProvider, onAuthStateChanged, reauthenticateWithPopup, signInWithPopup, signOut,
@@ -47,7 +48,7 @@ export async function connectAccount(onSession: (session?: AccountSession) => vo
     storage ??= import("./firebase-preferences").then(({ createPreferencesStore }) => createPreferencesStore(app, emulated));
     const preferences = storage.then((forUser) => forUser(user.uid));
     onSession({
-      name: user.displayName || user.email || "Google 帳號",
+      name: user.displayName || user.email || t("Google 帳號"),
       email: user.email ?? undefined,
       async authorizeDrive() {
         if (signInDrive?.uid === user.uid) {
