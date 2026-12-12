@@ -1,0 +1,4146 @@
+{
+  "017f9b9dd4da5dce55d3": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c105%2c%e8%a8%b4%2c230%2c20171218%2c1&ot=in",
+    "jid": "HLDV,105,訴,230,20171218,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "58a15fa6c2774d20388fc40bf63c88c1c4302acb86966e17634dce73cd961a5a"
+  },
+  "027e0aac1f67c0b244d6": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c100%2c%e8%a8%b4%2c2661%2c20131223%2c2&ot=in",
+    "jid": "PCDV,100,訴,2661,20131223,2",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "f31af6f1e4240647bc3100982ca86dff073b8d343b6a860b698929ca52798e79"
+  },
+  "02a3955eee3a5bd85700": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c114%2c%e8%a8%b4%2c1445%2c20261126%2c1&ot=in",
+    "jid": "PCDV,114,訴,1445,20261126,1",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "1ab8af147c1d1004f29c98efa33dce73cad75a90e8b65fb396f0c47f84cbfbe5"
+  },
+  "02ddb07f485f474221f1": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c114%2c%e4%b8%8a%2c1072%2c20261117%2c1&ot=in",
+    "jid": "TPHV,114,上,1072,20261117,1",
+    "court": "TPH",
+    "kind": "上",
+    "year": 114,
+    "sha256": "2d116673ed6f5c594f716fae977cdca054f635d32312aba76fbaa1b62e6b5b65"
+  },
+  "036e2af31960a58028ff": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c114%2c%e4%b8%8a%e6%98%93%2c366%2c20261130%2c1&ot=in",
+    "jid": "TCHV,114,上易,366,20261130,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 114,
+    "sha256": "7182c8895cf8dc2e8934c24a496eb85aafa427358cf99f869b61d00a2ee35af7"
+  },
+  "03f7db2302b7ce0d2032": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c109%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c113%2c20220708%2c1&ot=in",
+    "jid": "IPCV,109,民著訴,113,20220708,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 109,
+    "sha256": "ee2940e26c164ac7b7db0c444bf7c545fe34d86f68c648705515b146b1e3d21b"
+  },
+  "0494a4a3f019df4a81ed": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c105%2c%e8%a8%b4%2c2256%2c20231130%2c3&ot=in",
+    "jid": "TPDV,105,訴,2256,20231130,3",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "84aa6686c9c2045a499ae52e1d0bf441653b47cd452f48a790bd9a0f70fc33de"
+  },
+  "04991cccef26b95b3e67": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c112%2c%e4%b8%8a%e6%98%93%2c138%2c20260204%2c2&ot=in",
+    "jid": "TCHV,112,上易,138,20260204,2",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 112,
+    "sha256": "4bab439ec61b1b0eac291c8077dacc7ce9594be852900af05a4b068586d589de"
+  },
+  "04f88a78d04ac35429f6": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c109%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c107%2c20211102%2c1&ot=in",
+    "jid": "IPCV,109,民著訴,107,20211102,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 109,
+    "sha256": "8b404f488bcf6121a107929f1b6f5652bc0da6c9eeb14b4424d1fbc47ac1758c"
+  },
+  "06183d13eea3cc7dfd66": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c112%2c%e5%8b%9e%e4%b8%8a%2c33%2c20250318%2c2&ot=in",
+    "jid": "TPHV,112,勞上,33,20250318,2",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 112,
+    "sha256": "9cdf151c4c2e5cfabb4e7878fb46091a5e087fb532b8fa4424d427d1f0b8da9f"
+  },
+  "06674b0981a0f3e9dd5d": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c114%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c63%2c20260514%2c1&ot=in",
+    "jid": "IPCV,114,民著訴,63,20260514,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 114,
+    "sha256": "33d7ffd72396d8694ca3a97d1e9a9b78e1bf9eeaed664adac1b9646551ad25eb"
+  },
+  "0696b7a0ce375aa4f0e3": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c114%2c%e8%a8%b4%2c317%2c20260724%2c1&ot=in",
+    "jid": "HLDV,114,訴,317,20260724,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "ee2b6c0279cd445f1ab2861315c74cdedab0765d29c53631c0364ec1e71c0a6b"
+  },
+  "07015ded7e5e988a6b6a": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c114%2c%e8%a8%b4%2c2847%2c20261202%2c2&ot=in",
+    "jid": "PCDV,114,訴,2847,20261202,2",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "9e41cbdb1db2f28d5926d4451207f0183319cea6104cce15360372d7c30a61b7"
+  },
+  "07cf9734c4bdaedd89fa": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c112%2c%e4%b8%8a%e6%98%93%2c390%2c20250917%2c1&ot=in",
+    "jid": "TCHV,112,上易,390,20250917,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 112,
+    "sha256": "4db4eda38ad46cb84973a806f06c137b05ec8a34591c90841caa3467c79d7311"
+  },
+  "07dca458999aa986c39a": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c105%2c%e4%b8%8a%e6%98%93%2c555%2c20180321%2c2&ot=in",
+    "jid": "TCHV,105,上易,555,20180321,2",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 105,
+    "sha256": "49e0ddbbaa483d7f2fd96cf138480b6b7d889df5a63a51654052ef531e3338f6"
+  },
+  "08020cb1148dd6b53913": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c100%2c%e8%a8%b4%2c1360%2c20131128%2c3&ot=in",
+    "jid": "PCDV,100,訴,1360,20131128,3",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "9e86f3db4ce7b6b48de48548598ce613f7e378111d19947901c7d36ec97725bf"
+  },
+  "08b51c072d867b053880": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c109%2c%e4%b8%8a%e6%98%93%2c97%2c20230331%2c1&ot=in",
+    "jid": "TCHV,109,上易,97,20230331,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 109,
+    "sha256": "bf88d4b4fd67edfa6ec62e620e019196396f72621c05a40e175a61bdb6012e28"
+  },
+  "0916a7c5f3ba8edf82db": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c109%2c%e5%8b%9e%e4%b8%8a%2c189%2c20221213%2c2&ot=in",
+    "jid": "TPHV,109,勞上,189,20221213,2",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 109,
+    "sha256": "15577f1a7cf0b7bc2cf45ad9a8d9e12404e405897f9069c8225baf90f2dfd9c2"
+  },
+  "09dbcd174c2ec562b221": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c105%2c%e5%8b%9e%e4%b8%8a%2c87%2c20180829%2c2&ot=in",
+    "jid": "TPHV,105,勞上,87,20180829,2",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 105,
+    "sha256": "37ad46e9ec0cb49de03820f28e6f2d01a585692620ba44e1c976152f395b7289"
+  },
+  "0a5f724c6d8461bb95eb": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c100%2c%e4%b8%8a%e6%98%93%2c446%2c20130709%2c3&ot=in",
+    "jid": "TCHV,100,上易,446,20130709,3",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 100,
+    "sha256": "a41a8816c81a45db5de97c9fbb01e2a68a2a3b866da053e1ace1516e7f1ab4cf"
+  },
+  "0a671404ccb0e5f627c9": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c112%2c%e4%b8%8a%e6%98%93%2c498%2c20250730%2c3&ot=in",
+    "jid": "TCHV,112,上易,498,20250730,3",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 112,
+    "sha256": "20381f9982e1a8028c61dd37afb62c156c741819e7a11c01f69ad1cceea36687"
+  },
+  "0a8103649ea9abe73c7c": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c100%2c%e8%a8%b4%2c163%2c20121123%2c2&ot=in",
+    "jid": "HLDV,100,訴,163,20121123,2",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "3895ac324edaf5d1c703f47428876adc84b9360daa8a2daa01432926c79bb6db"
+  },
+  "0abd4a8d68e654ca3a86": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c109%2c%e8%a8%b4%2c1486%2c20240430%2c1&ot=in",
+    "jid": "KSDV,109,訴,1486,20240430,1",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "7b6213924ae2fe2f730c0537fbc334c6163b2d3d58b67674d46806e807ebb3e8"
+  },
+  "0c16f1f1592996263060": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c109%2c%e4%b8%8a%2c151%2c20240304%2c3&ot=in",
+    "jid": "KSHV,109,上,151,20240304,3",
+    "court": "KSH",
+    "kind": "上",
+    "year": 109,
+    "sha256": "3dec679f5d008e6d5748013ef20e3fe764d89708556b809e9e552765891894b3"
+  },
+  "0c8543765386a299eff3": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c100%2c%e8%a8%b4%2c2711%2c20130917%2c1&ot=in",
+    "jid": "PCDV,100,訴,2711,20130917,1",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "a86b0bab56be5f02f13778def2f4242723c002748d89e7614ba2ea80a4d5b4f0"
+  },
+  "0ce8b8b5b95231899f84": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c112%2c%e4%b8%8a%2c1009%2c20261126%2c3&ot=in",
+    "jid": "TPHV,112,上,1009,20261126,3",
+    "court": "TPH",
+    "kind": "上",
+    "year": 112,
+    "sha256": "0fd33c5d754e6d2c83dba72ba66d897dfd3028fac84105bdb995e5dafe45e7a2"
+  },
+  "0cfc9faccee978775bb5": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c114%2c%e8%a8%b4%2c1126%2c20261203%2c1&ot=in",
+    "jid": "TNDV,114,訴,1126,20261203,1",
+    "court": "TND",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "7e5a057d4dcd26537b33feacadd6fe90aa254a17f99dd0184d8607e7c5cde7de"
+  },
+  "0d1979f709c0b5434657": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c100%2c%e4%b8%8a%2c1196%2c20150603%2c2&ot=in",
+    "jid": "TPHV,100,上,1196,20150603,2",
+    "court": "TPH",
+    "kind": "上",
+    "year": 100,
+    "sha256": "b7f2dccb9c8a7a40e144663a7a57a810b5d2e8a459bcaf23c8423e9c5af79f4a"
+  },
+  "0d7cc0d4b5e221a541a3": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c105%2c%e4%b8%8a%2c1251%2c20210929%2c3&ot=in",
+    "jid": "TPHV,105,上,1251,20210929,3",
+    "court": "TPH",
+    "kind": "上",
+    "year": 105,
+    "sha256": "32831ef9e7535c97fb9d4c871f1b5827a3a135532f9f590272607734c1b41062"
+  },
+  "0d979e0e956bdba6677a": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c105%2c%e5%8b%9e%e4%b8%8a%2c80%2c20200310%2c2&ot=in",
+    "jid": "TPHV,105,勞上,80,20200310,2",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 105,
+    "sha256": "9c7a3a14c7521126838f914800402f6777f39e38c3fd3861eca92d9924e7d62a"
+  },
+  "0e1afccc4322b2eb1dd6": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c112%2c%e5%8b%9e%e4%b8%8a%2c115%2c20250527%2c2&ot=in",
+    "jid": "TPHV,112,勞上,115,20250527,2",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 112,
+    "sha256": "757186311e8636820d5487b0b00eac5c9c4cf62c61592bf2e28912d2f2e1851b"
+  },
+  "0ed0156b09652fdb742f": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c105%2c%e5%8b%9e%e4%b8%8a%2c105%2c20181128%2c1&ot=in",
+    "jid": "TPHV,105,勞上,105,20181128,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 105,
+    "sha256": "d09b74b30faa5dc0be9d040393bdde6b9fb4cf5d6dd846f674fbb1281a58316e"
+  },
+  "107d2f3d23479fea4948": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c109%2c%e4%b8%8a%2c1191%2c20241213%2c3&ot=in",
+    "jid": "TPHV,109,上,1191,20241213,3",
+    "court": "TPH",
+    "kind": "上",
+    "year": 109,
+    "sha256": "8547e22de466b21ee8349bea21652c088ee423bf9dde36fbef768f411074d727"
+  },
+  "10b8f46a5544ffd2a501": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c114%2c%e8%a8%b4%2c2479%2c20261130%2c1&ot=in",
+    "jid": "TCDV,114,訴,2479,20261130,1",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "3cc2d6bfb50f7c184060560b86e2bded7ece17fa6994a7eff4503f17e0d9e934"
+  },
+  "10ced5199744bc2eff9c": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c114%2c%e5%8b%9e%e4%b8%8a%2c166%2c20261110%2c1&ot=in",
+    "jid": "TPHV,114,勞上,166,20261110,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 114,
+    "sha256": "00df7b8c8c956ce8426316e537f04e521b51d373ce75305b3db9f3417ce3ad6e"
+  },
+  "110c04f1806cd54a6b58": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c112%2c%e5%8b%9e%e4%b8%8a%2c62%2c20241022%2c1&ot=in",
+    "jid": "TPHV,112,勞上,62,20241022,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 112,
+    "sha256": "e10f2b2bf4eecdd886237a0cad70c142045e051d44ceef4850eeff03606bdd9d"
+  },
+  "115e98beec3d8b9944bc": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c112%2c%e4%b8%8a%2c61%2c20260226%2c1&ot=in",
+    "jid": "KSHV,112,上,61,20260226,1",
+    "court": "KSH",
+    "kind": "上",
+    "year": 112,
+    "sha256": "8e469e1046d04987169cc67816fc9d1c57265f7946eff2faca1338a7f26c765c"
+  },
+  "119f490728c4247830e8": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c109%2c%e5%8b%9e%e4%b8%8a%2c161%2c20240913%2c1&ot=in",
+    "jid": "TPHV,109,勞上,161,20240913,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 109,
+    "sha256": "af8f377cf8246b3f3f06fc723b3d41cfa27a4288af765286a718b9022cee0949"
+  },
+  "125e61779cf00d8796d2": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c109%2c%e8%a8%b4%2c538%2c20240617%2c2&ot=in",
+    "jid": "KSDV,109,訴,538,20240617,2",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "75e3a17a40e006ef3de3c4d90c0199446048b3da4c9e67fdb3947bfad44a95c5"
+  },
+  "129c12ada07f448d5345": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c114%2c%e4%b8%8a%2c369%2c20261208%2c2&ot=in",
+    "jid": "TPHV,114,上,369,20261208,2",
+    "court": "TPH",
+    "kind": "上",
+    "year": 114,
+    "sha256": "a021760c4fe5e9d9063bcf6cb4f7e41115e7bb511417bc3f737704631fe90167"
+  },
+  "12c7b81e6c9cffb11e55": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c100%2c%e8%a8%b4%2c34%2c20130227%2c1&ot=in",
+    "jid": "HLDV,100,訴,34,20130227,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "68bce45d57c9aced234a454acbc594d250de97d725416a0556cde8007c573bc7"
+  },
+  "12db8b879366cfba6ef4": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c100%2c%e5%8b%9e%e4%b8%8a%2c67%2c20130409%2c2&ot=in",
+    "jid": "TPHV,100,勞上,67,20130409,2",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 100,
+    "sha256": "66ab7d66b39387a8a3d8d214cfafa65ca03a6bf8d7056fbd36fd0f53e4858eb8"
+  },
+  "1398dd154a30f1d30f40": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c109%2c%e8%a8%b4%2c3437%2c20251226%2c5&ot=in",
+    "jid": "TCDV,109,訴,3437,20251226,5",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "887a09537e28c7ba7b59627e1ada0562c554990eba5bfceccc8756f016a3e88a"
+  },
+  "14d767b27f8b387c9a3f": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c109%2c%e8%a8%b4%2c1564%2c20261014%2c2&ot=in",
+    "jid": "TNDV,109,訴,1564,20261014,2",
+    "court": "TND",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "9848947e06bf6cb1af3373333b8984fc1bd6e5d9f16018358e577a2f673126e4"
+  },
+  "154d6901861f9818e35c": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c114%2c%e8%a8%b4%2c1451%2c20261130%2c1&ot=in",
+    "jid": "KSDV,114,訴,1451,20261130,1",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "c226f45386b1d501014986358ea34df078339f78119d815ccde9b864ba73c66a"
+  },
+  "15ba12cbca0091a02226": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c112%2c%e8%a8%b4%2c189%2c20250829%2c3&ot=in",
+    "jid": "HLDV,112,訴,189,20250829,3",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "e9704e509da97fd6d171ceaf129bf43e8c346596ada4da8253bbfddf13cc8f4e"
+  },
+  "160be08919f7d4390c55": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c105%2c%e8%a8%b4%2c1936%2c20201105%2c1&ot=in",
+    "jid": "KSDV,105,訴,1936,20201105,1",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "3aab633e297fac197eff5d405ae12ba39fbe19497fd3c84a80344a4430b967ae"
+  },
+  "16ccfe264f54e82c9e3e": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c105%2c%e8%a8%b4%2c1500%2c20190731%2c2&ot=in",
+    "jid": "KSDV,105,訴,1500,20190731,2",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "3b4fce4c693cf505b554d87e5b2b7a4f2095dfc6f7a0c45a3f31fc80ca9be98b"
+  },
+  "16fb07a870be8de1c036": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c105%2c%e4%b8%8a%2c288%2c20191112%2c2&ot=in",
+    "jid": "KSHV,105,上,288,20191112,2",
+    "court": "KSH",
+    "kind": "上",
+    "year": 105,
+    "sha256": "0e41b4ed3e840500ead5698c2c1c593048feeb6d473731b8210d6bcaca162be6"
+  },
+  "1737ebbc150cc1f7b71b": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c114%2c%e4%b8%8a%e6%98%93%2c322%2c20260930%2c1&ot=in",
+    "jid": "TCHV,114,上易,322,20260930,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 114,
+    "sha256": "a89a8c51e3365fa7de19defa1508fef5d93aace9c5b6f78ca233db38e20756f7"
+  },
+  "17a747f35b379ea2b07d": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c112%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c21%2c20250226%2c1&ot=in",
+    "jid": "IPCV,112,民著訴,21,20250226,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 112,
+    "sha256": "f1857a00b3a7821929f9c0d4e9bfc74b3e2fa588c39237535f85d2875d25d199"
+  },
+  "18760d9bf2b8db35a6b8": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c112%2c%e4%b8%8a%2c251%2c20260114%2c1&ot=in",
+    "jid": "KSHV,112,上,251,20260114,1",
+    "court": "KSH",
+    "kind": "上",
+    "year": 112,
+    "sha256": "fd84f4ce3492cd793fd51b76a6902cb72df8be771c8d9a0ec1798c6e92f79932"
+  },
+  "19150ef29fb67bc15e9f": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c109%2c%e8%a8%b4%2c5494%2c20240729%2c1&ot=in",
+    "jid": "TPDV,109,訴,5494,20240729,1",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "388178cad1174a041adff5d2193a051e3a20fb11706ae8c030fdfad6ede6771d"
+  },
+  "195bf7998d02121ad73e": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c112%2c%e8%a8%b4%2c4779%2c20260821%2c2&ot=in",
+    "jid": "TPDV,112,訴,4779,20260821,2",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "55f7ac14e5eecaf873fdcbd81628cfec70b46f845d09d72a39655fbdb384d361"
+  },
+  "19b310d9b1bc700b6b06": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c100%2c%e8%a8%b4%2c1367%2c20140306%2c5&ot=in",
+    "jid": "TNDV,100,訴,1367,20140306,5",
+    "court": "TND",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "7e8b1943e13ac0ae93ba1ffd547cececc24d9c493653384fc155f4d77c755721"
+  },
+  "19cb6195c914febc0a14": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c112%2c%e8%a8%b4%2c4235%2c20261118%2c1&ot=in",
+    "jid": "TPDV,112,訴,4235,20261118,1",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "a714a4db143ee0eba5675b04a36bb0de551c8c8c2eee3367f8f678c1c64fc345"
+  },
+  "19e7a97d5034dec63a4a": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c105%2c%e8%a8%b4%2c3786%2c20220902%2c2&ot=in",
+    "jid": "TPDV,105,訴,3786,20220902,2",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "f25157607d794a877fd6b30af86bd3aebd77dc57c1d37a400fc6a7bca9c96361"
+  },
+  "1a4a660267311cba8d86": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c112%2c%e8%a8%b4%2c467%2c20261023%2c1&ot=in",
+    "jid": "PCDV,112,訴,467,20261023,1",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "dd512c03d753f486dbfe0da8a340144269b8065a7068aa4dabf63d1e675c6b55"
+  },
+  "1a74f72258f4ea101420": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c105%2c%e8%a8%b4%2c78%2c20171117%2c1&ot=in",
+    "jid": "HLDV,105,訴,78,20171117,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "2c20bdf2891fcdf3a57586df99edd390ef34c97c5baf69831e61704abea33740"
+  },
+  "1ab9dc841e89824ab721": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c114%2c%e8%a8%b4%2c1106%2c20261130%2c1&ot=in",
+    "jid": "KSDV,114,訴,1106,20261130,1",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "55e2a39f11e24c0d0ff6cad41c76b8a29b000d3ca339fc116c059cac027d920d"
+  },
+  "1b0950bbfc542062f9fb": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c105%2c%e4%b8%8a%e6%98%93%2c352%2c20180327%2c1&ot=in",
+    "jid": "TCHV,105,上易,352,20180327,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 105,
+    "sha256": "1afb447fddd78fbd96b7e0f747ce15a2eadae3b7c5d2a312229377779db8c196"
+  },
+  "1b2217406a169bce0220": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c109%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c80%2c20220104%2c1&ot=in",
+    "jid": "IPCV,109,民著訴,80,20220104,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 109,
+    "sha256": "d09301b7cd3f9a4931c85d1f81792ec71d2534a06b8e813a8fc7453544d71d17"
+  },
+  "1c28c4c36f654640424f": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c100%2c%e8%a8%b4%2c1344%2c20140415%2c1&ot=in",
+    "jid": "TNDV,100,訴,1344,20140415,1",
+    "court": "TND",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "ae436208b3de9406dda27fc1e7f593b9fab2a0690ab87057b5b8dcf5945087d6"
+  },
+  "1d0b2851d413dfa2a407": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c100%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c59%2c20130227%2c1&ot=in",
+    "jid": "IPCV,100,民著訴,59,20130227,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 100,
+    "sha256": "08054a842de1745f5766b7dbcb12de57fc93f95913fa0c3b031a6e3eefb103cc"
+  },
+  "1d35cf77fa0d3e225a2c": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c109%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c56%2c20230419%2c3&ot=in",
+    "jid": "IPCV,109,民著訴,56,20230419,3",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 109,
+    "sha256": "251ea62f77ebbb687b4ee42bfde9a1138372b4f00d1e7ca434a0bb4549ea332b"
+  },
+  "1d474cf7dda1cbf93999": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c114%2c%e5%8b%9e%e4%b8%8a%2c50%2c20261117%2c1&ot=in",
+    "jid": "TPHV,114,勞上,50,20261117,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 114,
+    "sha256": "80dbea41798e1694b65dcc2e6d9ceec44a45015f67971f48bf2230f2d19c7879"
+  },
+  "1d4e2e731d4aac54b2a6": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c114%2c%e4%b8%8a%2c1052%2c20261117%2c2&ot=in",
+    "jid": "TPHV,114,上,1052,20261117,2",
+    "court": "TPH",
+    "kind": "上",
+    "year": 114,
+    "sha256": "620dce6fcf0f40e3e539cb82cc54f05553b88cc0af9ea716c132752f5775ec0c"
+  },
+  "1d555d20ec0d76c1c4a0": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c100%2c%e4%b8%8a%e6%98%93%2c447%2c20140724%2c1&ot=in",
+    "jid": "TCHV,100,上易,447,20140724,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 100,
+    "sha256": "a35108c8143b702b59954420c0b7da4ff08ee813ce3d64e08964ce1ba121be27"
+  },
+  "1d60496f349ce2869d65": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c112%2c%e5%8f%b0%e4%b8%8a%2c897%2c20250611%2c1&ot=in",
+    "jid": "TPSV,112,台上,897,20250611,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 112,
+    "sha256": "6eea87cd5e077a7b7c537f2ef962f1595b375415b7241eae7fb446ee7788f26e"
+  },
+  "1eb2e1805b6e8558499e": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c114%2c%e8%a8%b4%2c3400%2c20261130%2c4&ot=in",
+    "jid": "PCDV,114,訴,3400,20261130,4",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "76b4198d4baeb8b6d0ca6bb38d797d7d57cbffb3a7cad79df0599c61de8bc0e3"
+  },
+  "1ec9afabd3c13e68e5a4": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c109%2c%e8%a8%b4%2c279%2c20240118%2c1&ot=in",
+    "jid": "HLDV,109,訴,279,20240118,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "307e63a68340e625e31b82325e0df9aa4ddbc240cb54d1b4c6d1593d8f445923"
+  },
+  "1ed03dd01c865bddc8cd": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c112%2c%e4%b8%8a%2c91%2c20260930%2c8&ot=in",
+    "jid": "TPHV,112,上,91,20260930,8",
+    "court": "TPH",
+    "kind": "上",
+    "year": 112,
+    "sha256": "f215d8fd6fd9370b4fd105b3b2a7f79c74dfad5c887cea46e16eebad18321eb2"
+  },
+  "1fd1da0404039d69e564": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c114%2c%e4%b8%8a%2c1162%2c20261201%2c1&ot=in",
+    "jid": "TPHV,114,上,1162,20261201,1",
+    "court": "TPH",
+    "kind": "上",
+    "year": 114,
+    "sha256": "b05427096d5739651ca85146a7fb3096c8581c99cda9c11a148a64f972277cc2"
+  },
+  "200de00c449cb4bfec69": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c114%2c%e8%a8%b4%2c267%2c20260831%2c1&ot=in",
+    "jid": "HLDV,114,訴,267,20260831,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "bea7db90ca00204bcb86879e78429a19a38ca466512d9e50eda460c11f0587aa"
+  },
+  "205008afd1f86f065ebc": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c114%2c%e8%a8%b4%2c1719%2c20261127%2c1&ot=in",
+    "jid": "KSDV,114,訴,1719,20261127,1",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "8c1c78d92972c5d958c77694d32e5db04676fb81501039bb165e0aaf79d6c91d"
+  },
+  "212bbc49e14701a05b93": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c114%2c%e4%b8%8a%2c223%2c20260831%2c1&ot=in",
+    "jid": "KSHV,114,上,223,20260831,1",
+    "court": "KSH",
+    "kind": "上",
+    "year": 114,
+    "sha256": "ea09f03f60eac300b921d208841d9e00dae13bde89bec4a4095901d495c72221"
+  },
+  "214380ccd5f3bfa27a76": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c100%2c%e4%b8%8a%2c278%2c20121128%2c2&ot=in",
+    "jid": "KSHV,100,上,278,20121128,2",
+    "court": "KSH",
+    "kind": "上",
+    "year": 100,
+    "sha256": "53bcbcea14e809e6b7d532b4ea4fd73fd54d60e77ba56cc5af89ce4cefaee246"
+  },
+  "220bf4a2daeda48e83df": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c112%2c%e8%a8%b4%2c327%2c20250822%2c3&ot=in",
+    "jid": "HLDV,112,訴,327,20250822,3",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "e96b76c0ee97485488f0e5ae460b7366d76deec4a6a408ccab0cc389e8933578"
+  },
+  "22ae4c0c3e7d57a6ae12": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c100%2c%e4%b8%8a%e6%98%93%2c446%2c20130611%2c1&ot=in",
+    "jid": "TCHV,100,上易,446,20130611,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 100,
+    "sha256": "04b4683a00736abe4176dce8a877eb105e2103d5cbc14abdfeaeb117cfe6017a"
+  },
+  "232d595a4c3918d9769b": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c105%2c%e8%a8%b4%2c1410%2c20210728%2c1&ot=in",
+    "jid": "TNDV,105,訴,1410,20210728,1",
+    "court": "TND",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "0606b62fce6ab01b5312876d71e7061c6e4066da5c98376c040afd6c2daa57d6"
+  },
+  "23e223d83ca816fca813": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c112%2c%e4%b8%8a%2c320%2c20251105%2c1&ot=in",
+    "jid": "KSHV,112,上,320,20251105,1",
+    "court": "KSH",
+    "kind": "上",
+    "year": 112,
+    "sha256": "edbbc187dfeec3ec39f1dfb11f685bac75f0ac04068d418fe695ff07a4561f32"
+  },
+  "24677548498eadbaeb83": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c112%2c%e5%8b%9e%e4%b8%8a%2c47%2c20251230%2c1&ot=in",
+    "jid": "TPHV,112,勞上,47,20251230,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 112,
+    "sha256": "8e7e2a2b71805f747f08d055e7837d898e3a1cd67198e4e1db21b48ed10fabab"
+  },
+  "248edc668e1ff088177f": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c105%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c46%2c20180316%2c1&ot=in",
+    "jid": "IPCV,105,民著訴,46,20180316,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 105,
+    "sha256": "9d163b3923bc1aeb98b9f1b5735505f6f66c5d8d030cbd51781882dd111617af"
+  },
+  "24a8101a1383a7e8f829": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c112%2c%e8%a8%b4%2c1105%2c20261113%2c3&ot=in",
+    "jid": "TCDV,112,訴,1105,20261113,3",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "0729835d0822d533b26aabb1a105cb26e711a07e6532f176b20d111ed1840faa"
+  },
+  "24ae9562b84142cfdae4": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c100%2c%e8%a8%b4%2c1535%2c20160219%2c10&ot=in",
+    "jid": "KSDV,100,訴,1535,20160219,10",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "d5f52c8c5422f821a22f45996c86d783d52ef9385a25c201c47c0584989d126d"
+  },
+  "265fc98fdc9aa82acec6": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c112%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c78%2c20251009%2c1&ot=in",
+    "jid": "IPCV,112,民著訴,78,20251009,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 112,
+    "sha256": "5163207c47c7b5af506d195252327d8c35cf66eb8e16679c9fc642c1d3eb5952"
+  },
+  "26945633b5c542a27489": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c109%2c%e8%a8%b4%2c1568%2c20250919%2c2&ot=in",
+    "jid": "KSDV,109,訴,1568,20250919,2",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "a867531f10cbd8a1b38d1aa5eec3bba49fb6ed124dd6a476643dc2fc30b789ed"
+  },
+  "26aebff9ad75f1c10ad2": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c114%2c%e8%a8%b4%2c6853%2c20261130%2c2&ot=in",
+    "jid": "TPDV,114,訴,6853,20261130,2",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "9fea67627a2f132c4a6d9e9d70794145e2346b265dad486411a54002b8ac83ad"
+  },
+  "27142b6fc264263d222f": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c114%2c%e8%a8%b4%2c2840%2c20261126%2c1&ot=in",
+    "jid": "PCDV,114,訴,2840,20261126,1",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "b6673b683b32b6e4792be4715d48da152608bf12906e36578eec925d3cb00b7b"
+  },
+  "2767d26e06a98090227b": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c105%2c%e5%8b%9e%e4%b8%8a%2c61%2c20181009%2c1&ot=in",
+    "jid": "TPHV,105,勞上,61,20181009,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 105,
+    "sha256": "a896644f637b1b52e2a3d959275aaa8a5039dd55679d8c5339c0c5ee3fc246e1"
+  },
+  "277a42305dd734b478dd": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c112%2c%e8%a8%b4%2c1558%2c20261126%2c2&ot=in",
+    "jid": "PCDV,112,訴,1558,20261126,2",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "59d40f2de72ad2d95c067b1261608fc3a6173138d70cc153328e2e493e19e946"
+  },
+  "294503886584278258dc": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c112%2c%e8%a8%b4%2c1769%2c20260807%2c2&ot=in",
+    "jid": "TNDV,112,訴,1769,20260807,2",
+    "court": "TND",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "2492e3098cdeade3ebe56bff965976d8681d082e06cef8c489cbb3539c71a6d9"
+  },
+  "29538e2fd436021db862": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c114%2c%e8%a8%b4%2c636%2c20261208%2c1&ot=in",
+    "jid": "TCDV,114,訴,636,20261208,1",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "840c032e4596ce55369ba0b198d1ba85cff0a06fdc7a373943f750d2b8506ab1"
+  },
+  "295846f9845d461e8529": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c114%2c%e8%a8%b4%2c2084%2c20261127%2c1&ot=in",
+    "jid": "PCDV,114,訴,2084,20261127,1",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "9a05964c9d9ac38117f0acce98e80c0192aa0ebe19339100ce1aeb9854e42de5"
+  },
+  "29e3a4921f27ac63be65": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c112%2c%e5%8f%b0%e4%b8%8a%2c2748%2c20250605%2c1&ot=in",
+    "jid": "TPSV,112,台上,2748,20250605,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 112,
+    "sha256": "7cbd46f4856f9405971e261878e935983b5c678ca1c0076d99755715bdcec0d3"
+  },
+  "29f3c94c95df95c5bae6": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c109%2c%e8%a8%b4%2c204%2c20260226%2c2&ot=in",
+    "jid": "TNDV,109,訴,204,20260226,2",
+    "court": "TND",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "ccc002b2ab2c4b621f3565f13e8ff97b0144e152963ad22ba593be5ea4f3d5e1"
+  },
+  "2a48d3448916e8efdd39": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c114%2c%e8%a8%b4%2c6826%2c20261202%2c2&ot=in",
+    "jid": "TPDV,114,訴,6826,20261202,2",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "a52b94496174f5d65483a1bbcee48c891c213ddf63de254a61e2180e863d981e"
+  },
+  "2a6b96ac603136cd6599": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c112%2c%e5%8f%b0%e4%b8%8a%2c371%2c20250710%2c1&ot=in",
+    "jid": "TPSV,112,台上,371,20250710,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 112,
+    "sha256": "f869e8420c3346ed674126261875a996d7ddb88e685383791af55cb2519a089d"
+  },
+  "2a7da310a562f712946c": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c114%2c%e8%a8%b4%2c5190%2c20261204%2c1&ot=in",
+    "jid": "TPDV,114,訴,5190,20261204,1",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "f982d01f8ee478380ba1573a42730ad31bc682b7388a614f2640973634339678"
+  },
+  "2aa719b99aaf5786d0c6": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c105%2c%e4%b8%8a%e6%98%93%2c303%2c20180704%2c1&ot=in",
+    "jid": "TCHV,105,上易,303,20180704,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 105,
+    "sha256": "6aafc8815a4a440c9cca686c6ca45426b6f3b5c675b360ec51af462b53ff4186"
+  },
+  "2b0a6a646924d3d2ee21": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c112%2c%e4%b8%8a%e6%98%93%2c337%2c20260225%2c2&ot=in",
+    "jid": "TCHV,112,上易,337,20260225,2",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 112,
+    "sha256": "b9aa53dff2865957bc3506cd9659ce23fbf68afc1f81effbda69e9ebb31543f8"
+  },
+  "2bbe60d70edfbe9db621": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c114%2c%e5%8f%b0%e4%b8%8a%2c1799%2c20261112%2c1&ot=in",
+    "jid": "TPSV,114,台上,1799,20261112,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 114,
+    "sha256": "2f09a4d24b5d0b9a3290b214de6be7a696f8505428c4ad2b6f1e06444e4e37c6"
+  },
+  "2bc181f87c9f61797bd8": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c100%2c%e8%a8%b4%2c1862%2c20160304%2c1&ot=in",
+    "jid": "TCDV,100,訴,1862,20160304,1",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "c9da7c7360ff897efe5981b389addcdabc08478effa35afa6d627652597b56d8"
+  },
+  "2c1fcae42751e3a63de4": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c114%2c%e5%8b%9e%e4%b8%8a%2c111%2c20261110%2c1&ot=in",
+    "jid": "TPHV,114,勞上,111,20261110,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 114,
+    "sha256": "b1d3663bdb65f706bc61a8052c57aa5a28180fa76169628509d4c126e2d27d09"
+  },
+  "2c71154671ccd31101ea": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c100%2c%e4%b8%8a%2c54%2c20121121%2c2&ot=in",
+    "jid": "KSHV,100,上,54,20121121,2",
+    "court": "KSH",
+    "kind": "上",
+    "year": 100,
+    "sha256": "8d468a02f00b65f1dcf93f23d0770d9767c9323afb47c924c0fec0d288e59a5c"
+  },
+  "2cd3802ac2f61120fdf5": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c109%2c%e5%8f%b0%e4%b8%8a%2c2752%2c20230216%2c1&ot=in",
+    "jid": "TPSV,109,台上,2752,20230216,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 109,
+    "sha256": "9c59616a2d3b51ba037b0f96cbba0d54057a205d082e210edb956ad5ca080158"
+  },
+  "2cfc32f93cec857e91fa": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c112%2c%e5%8b%9e%e4%b8%8a%2c120%2c20241112%2c1&ot=in",
+    "jid": "TPHV,112,勞上,120,20241112,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 112,
+    "sha256": "e748a02b4949b05d038f441fecfc9373cb57962ec228a9924fb427a00db22f6b"
+  },
+  "2d0e13115be32a565e02": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c100%2c%e5%8f%b0%e4%b8%8a%2c2286%2c20111230&ot=in",
+    "jid": "TPSV,100,台上,2286,20111230",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 100,
+    "sha256": "79f2ed1d2d3fd75c3867659c04e77767bf08ab36c20dff3b2b773317440353d7"
+  },
+  "2d3a076768978fb6ac36": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c100%2c%e8%a8%b4%2c2509%2c20150331%2c3&ot=in",
+    "jid": "TCDV,100,訴,2509,20150331,3",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "cd1edea0834e8f11dbab9fcbdf2b384d1e868979aef5541fa7ad6093ab5bc45f"
+  },
+  "2e4c93f14a92496c4f7f": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c112%2c%e4%b8%8a%2c151%2c20250723%2c1&ot=in",
+    "jid": "KSHV,112,上,151,20250723,1",
+    "court": "KSH",
+    "kind": "上",
+    "year": 112,
+    "sha256": "db5c1afb4f37b1ebbd74767c34b7f29ddcedb84db220fdabb201260f09b9a9c6"
+  },
+  "2f3fd3a5568decbee20e": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c112%2c%e4%b8%8a%e6%98%93%2c74%2c20260120%2c1&ot=in",
+    "jid": "TCHV,112,上易,74,20260120,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 112,
+    "sha256": "36ae8330ca16839fa732614afd507690f9714014216f34ae6429b1b08ef0f864"
+  },
+  "2fe190ee9b0518de759c": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c114%2c%e8%a8%b4%2c2549%2c20261127%2c1&ot=in",
+    "jid": "TNDV,114,訴,2549,20261127,1",
+    "court": "TND",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "0dba3aed697d9fbcf95b3496963ddd328dd403928585cd7ac861cf99cbbf7695"
+  },
+  "315c3785fa02cf139581": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c105%2c%e8%a8%b4%2c5086%2c20220610%2c3&ot=in",
+    "jid": "TPDV,105,訴,5086,20220610,3",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "eb01c99cae2f5d69ef68eea2156587518f0c288922c6130c768cea1e9fa168a9"
+  },
+  "31992a9436936aa0ae1c": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c100%2c%e4%b8%8a%2c268%2c20130320%2c1&ot=in",
+    "jid": "KSHV,100,上,268,20130320,1",
+    "court": "KSH",
+    "kind": "上",
+    "year": 100,
+    "sha256": "25f778828070bb131275396789385bdd804f8ce7607ef5ffe88ec79f2e733171"
+  },
+  "32c436cda11a18cc106b": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c105%2c%e8%a8%b4%2c998%2c20220331%2c3&ot=in",
+    "jid": "TNDV,105,訴,998,20220331,3",
+    "court": "TND",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "5321942f034addeb8e5741993a47de3eea6f4435fee5ebd64e6dcbe37d54eafc"
+  },
+  "32de963174ce71bb3cc3": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c114%2c%e5%8f%b0%e4%b8%8a%2c1749%2c20260924%2c1&ot=in",
+    "jid": "TPSV,114,台上,1749,20260924,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 114,
+    "sha256": "c1ebadc229b21a933e7e7ca4fe6abdbf22c75754d4f94dc3c0a3d66a0f2e51b2"
+  },
+  "3311795aada44011f564": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c109%2c%e4%b8%8a%e6%98%93%2c573%2c20230530%2c4&ot=in",
+    "jid": "TCHV,109,上易,573,20230530,4",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 109,
+    "sha256": "2c67c4f0706197e0589b2faf96e976f255ed8a7acf4c365440ce88269a02bc84"
+  },
+  "3350db7a6a50ccbcee19": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c114%2c%e8%a8%b4%2c94%2c20260618%2c1&ot=in",
+    "jid": "HLDV,114,訴,94,20260618,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "b5d41920483f8facd6757792a049fa35ef06bbf16c37558830112e676e4c6a80"
+  },
+  "33dc0be34bef9acb23d1": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c112%2c%e8%a8%b4%2c2572%2c20261120%2c1&ot=in",
+    "jid": "TCDV,112,訴,2572,20261120,1",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "efcce703fa68cc80d669e9b2af355f2dc6665027f111d588da323a6bbde4230a"
+  },
+  "34d3356ef6f4472d79e6": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c109%2c%e4%b8%8a%2c1101%2c20260630%2c3&ot=in",
+    "jid": "TPHV,109,上,1101,20260630,3",
+    "court": "TPH",
+    "kind": "上",
+    "year": 109,
+    "sha256": "e89d7d90c270a4cd56b983bfa2fc82a459095824f0f006ac560cf86d29a18330"
+  },
+  "35e8407845d7e8ec3a94": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c109%2c%e4%b8%8a%2c739%2c20240904%2c3&ot=in",
+    "jid": "TPHV,109,上,739,20240904,3",
+    "court": "TPH",
+    "kind": "上",
+    "year": 109,
+    "sha256": "1807622c663ff195940af8b2c7720dcddcfb2a04428b497462bf4c637bcdc2d0"
+  },
+  "367e9e0095359fe74400": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c109%2c%e8%a8%b4%2c232%2c20221110%2c3&ot=in",
+    "jid": "HLDV,109,訴,232,20221110,3",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "3c650f89aec5926a698d23223621af175fae5cf280054e55a916259b18c9df5d"
+  },
+  "36cfa120e1990a6dffd6": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c114%2c%e8%a8%b4%2c1020%2c20261126%2c1&ot=in",
+    "jid": "PCDV,114,訴,1020,20261126,1",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "6bbb7ab53e0b6e6aed199a928616666cb2fe975e3b647605ba695fc503d7514c"
+  },
+  "374160cb13712b6af3f3": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c112%2c%e5%8b%9e%e4%b8%8a%2c112%2c20241119%2c2&ot=in",
+    "jid": "TPHV,112,勞上,112,20241119,2",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 112,
+    "sha256": "e9f7604b6f3bf9bd31e0d85e566babe5d2930ecccedf8b7f468fdc5e5aff8dc2"
+  },
+  "3814d4b57821f4b1d76e": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c100%2c%e4%b8%8a%e6%98%93%2c443%2c20130626%2c1&ot=in",
+    "jid": "TCHV,100,上易,443,20130626,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 100,
+    "sha256": "03ffa97f8b322c3070004028acb688e7da55a8cf35963010639f31c62909642c"
+  },
+  "386fffc01e3793e0fa70": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c112%2c%e4%b8%8a%2c750%2c20260422%2c2&ot=in",
+    "jid": "TPHV,112,上,750,20260422,2",
+    "court": "TPH",
+    "kind": "上",
+    "year": 112,
+    "sha256": "dba2caf4fcb9736786e950ae4c4d37e969991ed66c03405d826109e785215dbd"
+  },
+  "39f756f07e73a5130cf8": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c105%2c%e8%a8%b4%2c2588%2c20240510%2c9&ot=in",
+    "jid": "TCDV,105,訴,2588,20240510,9",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "34b52bb7657ea1058409648e75137ebb755acae539a5d67440be130e691e6de6"
+  },
+  "3b0075f4fbac78886001": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c112%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c68%2c20250627%2c1&ot=in",
+    "jid": "IPCV,112,民著訴,68,20250627,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 112,
+    "sha256": "5f34c596c311b135ec778b7ce23360d83a93f5ab2c6292b3a5e0dc61e388708a"
+  },
+  "3b12ffa9b99d96b39c53": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c114%2c%e5%8b%9e%e4%b8%8a%2c64%2c20261027%2c1&ot=in",
+    "jid": "TPHV,114,勞上,64,20261027,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 114,
+    "sha256": "59b0413fb548e0dc387bb0c67994631c787fec90223a580796578282399ac251"
+  },
+  "3b2c44ef1a17309408c9": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c109%2c%e5%8b%9e%e4%b8%8a%2c200%2c20230418%2c1&ot=in",
+    "jid": "TPHV,109,勞上,200,20230418,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 109,
+    "sha256": "9258611c815e881f0cae69af4f9e61cd4ee2cde3a8954248f9d22dc2aa2b87a7"
+  },
+  "3c80758d69efdced1844": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c105%2c%e4%b8%8a%e6%98%93%2c349%2c20180828%2c2&ot=in",
+    "jid": "TCHV,105,上易,349,20180828,2",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 105,
+    "sha256": "18cecdcbc6611feabab9796672d27d243034576b4fa0a61edfc7f5488f79ed76"
+  },
+  "3ce64006451b37f68c0a": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c112%2c%e8%a8%b4%2c4596%2c20261013%2c2&ot=in",
+    "jid": "TPDV,112,訴,4596,20261013,2",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "98fae3d97ae01fd3b28143509cf6d4119583d6efc8f1cc2f4e2376cc796652ca"
+  },
+  "3cf2ed291842d82f6e3c": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c112%2c%e8%a8%b4%2c9%2c20261022%2c1&ot=in",
+    "jid": "HLDV,112,訴,9,20261022,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "1ad1049db4f952ba2bf4c2a60621edce82751c545e707578c1a987aac02eb998"
+  },
+  "3d2f41e1486adb95bf42": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c112%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c85%2c20260818%2c1&ot=in",
+    "jid": "IPCV,112,民著訴,85,20260818,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 112,
+    "sha256": "c5fc0c31a03daf65706ebaee50b5c30a357c83050553d9732aa0afcb0334b96c"
+  },
+  "3e0fa641a4b688d385ec": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c109%2c%e8%a8%b4%2c386%2c20230630%2c1&ot=in",
+    "jid": "HLDV,109,訴,386,20230630,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "54b09ea5c9eb0889324994b9a28b89dc995c56f621a656727b87321ecb7ae6bc"
+  },
+  "3e249407993479d8f95c": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c114%2c%e4%b8%8a%e6%98%93%2c313%2c20261027%2c4&ot=in",
+    "jid": "TCHV,114,上易,313,20261027,4",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 114,
+    "sha256": "2451954ee9c80245416a16fc8583db9adafd04fad9bfeee6feea2f5f177f0585"
+  },
+  "3e39b3b00ea740839090": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c105%2c%e8%a8%b4%2c3840%2c20231130%2c5&ot=in",
+    "jid": "TPDV,105,訴,3840,20231130,5",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "4647d4089ff4c3073cdb55b1771317603cd6f491a2c3b5359d23818b565ff08f"
+  },
+  "3e3b5fade0b925237d40": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c112%2c%e8%a8%b4%2c344%2c20260709%2c1&ot=in",
+    "jid": "KSDV,112,訴,344,20260709,1",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "9e8fe8b29ee319217a86e2f21d5b89bf795915ef61687bb6b18fa7a267bdb18a"
+  },
+  "3e7fcf766f3113ff0c91": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c109%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c103%2c20220218%2c1&ot=in",
+    "jid": "IPCV,109,民著訴,103,20220218,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 109,
+    "sha256": "cce9af6b9cf119d9d54024814a2ae849e3c43c3e9120e8902f6717b3d072ffbe"
+  },
+  "3ea1eb3c7c1139fd4e04": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c114%2c%e5%8b%9e%e4%b8%8a%2c151%2c20260929%2c1&ot=in",
+    "jid": "TPHV,114,勞上,151,20260929,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 114,
+    "sha256": "29ff0eea94d66cbb1ec6d49131d93ae601ec35bdfd48f56a221f19843a27c874"
+  },
+  "3ef27fcd0cf6aa3e90ae": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c112%2c%e8%a8%b4%2c2177%2c20260904%2c1&ot=in",
+    "jid": "TPDV,112,訴,2177,20260904,1",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "615870b1be81957a35116d5020c9ad0987ca3e0773297194f2ba79f8782f80f7"
+  },
+  "3f8d4ad82228331bea56": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c114%2c%e5%8f%b0%e4%b8%8a%2c1720%2c20260930%2c1&ot=in",
+    "jid": "TPSV,114,台上,1720,20260930,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 114,
+    "sha256": "6511e3d66c67fa0e984f12c9439433506bf7dc0407bc6bca99da4691b4f520df"
+  },
+  "401c4079b75e76e74ce7": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c105%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c50%2c20170814%2c1&ot=in",
+    "jid": "IPCV,105,民著訴,50,20170814,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 105,
+    "sha256": "ecc2fe20a580734db7c16e7cc994cfbfc8b44f2ea08081e54d2a4f7e83134c89"
+  },
+  "40a2d9effd87bbbc45e0": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c105%2c%e5%8b%9e%e4%b8%8a%2c132%2c20190219%2c2&ot=in",
+    "jid": "TPHV,105,勞上,132,20190219,2",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 105,
+    "sha256": "74d1da5cfc0e487feddccb3d18f024e761673f70eb7af5e9d5303359c826faa0"
+  },
+  "40abcb347f24b9764521": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c109%2c%e8%a8%b4%2c7522%2c20240830%2c2&ot=in",
+    "jid": "TPDV,109,訴,7522,20240830,2",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "78da824546abfab21bcde3eba44b581e98b57c20263749006a1b53f683c8d482"
+  },
+  "41bf8ef50439b0eb3a66": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c105%2c%e4%b8%8a%e6%98%93%2c403%2c20180508%2c2&ot=in",
+    "jid": "TCHV,105,上易,403,20180508,2",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 105,
+    "sha256": "03d920651d46ef667b8f3dea5023fbfb534c51d906df19e4888e85e43575f573"
+  },
+  "4208d43c0e46e23961de": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c109%2c%e4%b8%8a%2c274%2c20250326%2c1&ot=in",
+    "jid": "TPHV,109,上,274,20250326,1",
+    "court": "TPH",
+    "kind": "上",
+    "year": 109,
+    "sha256": "4bc0e06eb32b1510924d4a46adf26c294af20e1e6b170a98707d606e5a260b39"
+  },
+  "4253a60dfd45540e19fa": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c114%2c%e8%a8%b4%2c237%2c20261203%2c1&ot=in",
+    "jid": "KSDV,114,訴,237,20261203,1",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "4e4737e902d2c1766c84828bdb1e7f741a5fe15d27c3dbc8cd38738823c2d28a"
+  },
+  "425d7c4e5eb5e2f45e36": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c112%2c%e8%a8%b4%2c298%2c20251028%2c1&ot=in",
+    "jid": "HLDV,112,訴,298,20251028,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "4f85d397945bdf1e9f64cb8b391cab43d1d565e07487688f43271f633248333b"
+  },
+  "42a4e0b384bc9fa469eb": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c114%2c%e4%b8%8a%e6%98%93%2c164%2c20261007%2c1&ot=in",
+    "jid": "TCHV,114,上易,164,20261007,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 114,
+    "sha256": "f5f3fb47d3223d35b4c9d7f4bc00e6b1fa82f31a4c69531489f87dc04d0034b9"
+  },
+  "42dd34e3a18a4734976d": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c105%2c%e8%a8%b4%2c687%2c20220916%2c2&ot=in",
+    "jid": "KSDV,105,訴,687,20220916,2",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "c91220621cc2b51f0c0902148968c7b12ab8d3b0f7be6d3c9f190533bab89bba"
+  },
+  "4300c2841253aa4d98e4": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c109%2c%e8%a8%b4%2c2975%2c20250729%2c5&ot=in",
+    "jid": "TPDV,109,訴,2975,20250729,5",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "bc84dc57e07c16c8f3563e095d59577089615c17589f499789799e3ada383437"
+  },
+  "438690a6e0098fdf1bd2": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c100%2c%e8%a8%b4%2c330%2c20121019%2c1&ot=in",
+    "jid": "HLDV,100,訴,330,20121019,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "2eda40b2267a34df781b43cb8e1dfce79dd9c0ff8bc93ac03c9889b8452605db"
+  },
+  "44848fbf314319cad490": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c100%2c%e8%a8%b4%2c616%2c20131015%2c1&ot=in",
+    "jid": "PCDV,100,訴,616,20131015,1",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "19340cce8edde48c2ab091f2ee4d229ec656fa75011540c23a83b4df43124697"
+  },
+  "44c2521cbec22fc651ed": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c112%2c%e8%a8%b4%2c1453%2c20261027%2c2&ot=in",
+    "jid": "KSDV,112,訴,1453,20261027,2",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "6ddd8e4ba01d13abe5296b509513b29f075226df1f04ebe04c530e929e6f5e0c"
+  },
+  "45009bf2f724dddfadf0": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c112%2c%e8%a8%b4%2c1576%2c20261030%2c2&ot=in",
+    "jid": "KSDV,112,訴,1576,20261030,2",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "25a163a617f532f334bca3a0d5e95b27dd5246c6538ea3fef87931bf1b6093f8"
+  },
+  "453f50d81020fad3d624": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c112%2c%e4%b8%8a%2c327%2c20250611%2c1&ot=in",
+    "jid": "KSHV,112,上,327,20250611,1",
+    "court": "KSH",
+    "kind": "上",
+    "year": 112,
+    "sha256": "be5c7d05d774e099d77160d40a5094c00fe37efac16d4d7a5c665a30c851dc5e"
+  },
+  "45a1e9c0b854f3b5505b": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c109%2c%e8%a8%b4%2c381%2c20220816%2c2&ot=in",
+    "jid": "HLDV,109,訴,381,20220816,2",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "9031d89c15a6a8b1b8c9e3bf0822c1d8d02a2f8eecd824a4fdbeaf43f4f108f1"
+  },
+  "4771f9c60006f56313cd": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c114%2c%e8%a8%b4%2c2032%2c20261127%2c1&ot=in",
+    "jid": "TNDV,114,訴,2032,20261127,1",
+    "court": "TND",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "149a36076513afb2d846f2a68461c0c5b1b20a8faa123efe0debe4911031f9a7"
+  },
+  "479b32a780880712b4fa": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c109%2c%e8%a8%b4%2c100%2c20221128%2c2&ot=in",
+    "jid": "HLDV,109,訴,100,20221128,2",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "19fc47e260ada5d81f2ebfe9f0a8230bdf756e9b910d2201ad24ae99c41c2c53"
+  },
+  "47bde1961d7116ada47d": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c114%2c%e5%8b%9e%e4%b8%8a%2c160%2c20261006%2c1&ot=in",
+    "jid": "TPHV,114,勞上,160,20261006,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 114,
+    "sha256": "7b4fc5b37a6717b1152f32d214917d15dfa23475638af7b58686d5da9914fe02"
+  },
+  "47e4f130ad32bb61888f": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c112%2c%e8%a8%b4%2c3341%2c20260826%2c1&ot=in",
+    "jid": "PCDV,112,訴,3341,20260826,1",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "f92a64631e7a72d2847a56f9a578e676355d9f36e3907aaa4b59d67329c1406a"
+  },
+  "485be410dcdcfa8812dd": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c114%2c%e4%b8%8a%2c177%2c20260821%2c1&ot=in",
+    "jid": "KSHV,114,上,177,20260821,1",
+    "court": "KSH",
+    "kind": "上",
+    "year": 114,
+    "sha256": "7abdc8a8d3977bbdc3138f0d4c6e0d4158a001edae94b0d633b27618796e618e"
+  },
+  "4865e53f82a90760a9c7": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c100%2c%e8%a8%b4%2c2483%2c20131008%2c4&ot=in",
+    "jid": "PCDV,100,訴,2483,20131008,4",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "5f0baebb5c06aaa9c6ad435121ac43c08b2d43afe3344a8fabd8503860152c9f"
+  },
+  "490bfb51b76d327bebcf": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c109%2c%e8%a8%b4%2c2107%2c20241217%2c1&ot=in",
+    "jid": "TNDV,109,訴,2107,20241217,1",
+    "court": "TND",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "b5301779536a2eab0df48c39c1eb91b38bbe5af81a0ca8dafcabdc8669b0c0c5"
+  },
+  "492e92c35d2479912bcc": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c112%2c%e8%a8%b4%2c3973%2c20260918%2c2&ot=in",
+    "jid": "TPDV,112,訴,3973,20260918,2",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "c2e39eb3598fc24af1857a8841a04659679375d596caf93bb58a47bb4fd9e725"
+  },
+  "4972388050080e09a20f": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c112%2c%e5%8b%9e%e4%b8%8a%2c35%2c20250527%2c1&ot=in",
+    "jid": "TPHV,112,勞上,35,20250527,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 112,
+    "sha256": "cf5e2518fa63eb8fd584539a2bc6076f3ffbc21197ca5d7af12809e2b972183b"
+  },
+  "4af221e133389668661e": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c114%2c%e8%a8%b4%2c235%2c20260918%2c7&ot=in",
+    "jid": "HLDV,114,訴,235,20260918,7",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "55366538c6aff2d149405f139053628adbcf13e5a01bbebfe4efd5dc826feac4"
+  },
+  "4b70b3c6209c6bce0fcc": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c100%2c%e8%a8%b4%2c1026%2c20141119%2c1&ot=in",
+    "jid": "TNDV,100,訴,1026,20141119,1",
+    "court": "TND",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "5f471addd0bf8d9d5ba9f99f7ed81df4c88071c8948ed00b67cff5a2fe66167e"
+  },
+  "4cccbfc4d21fb96c9447": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c100%2c%e4%b8%8a%e6%98%93%2c255%2c20130103%2c2&ot=in",
+    "jid": "TCHV,100,上易,255,20130103,2",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 100,
+    "sha256": "5a2bae73f7327f360cb40c3ec615f7944b4e02b82555364d54eebebbd0b9536a"
+  },
+  "4dc93cca0942b58e39de": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c105%2c%e5%8b%9e%e4%b8%8a%2c120%2c20181024%2c2&ot=in",
+    "jid": "TPHV,105,勞上,120,20181024,2",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 105,
+    "sha256": "2028c8e7e3ea3e4e81d91e8dfcd14b97eb4aa81e625da76b78550c9ee44ff896"
+  },
+  "4de6d3bcc67b38287b8b": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c100%2c%e4%b8%8a%e6%98%93%2c390%2c20121225%2c1&ot=in",
+    "jid": "TCHV,100,上易,390,20121225,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 100,
+    "sha256": "2f4deec066edadcc8a041f9634f02561c98f76038646927f65d80de45160cd60"
+  },
+  "4ea67a7128fcbaf592c3": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c109%2c%e4%b8%8a%2c349%2c20241127%2c1&ot=in",
+    "jid": "TPHV,109,上,349,20241127,1",
+    "court": "TPH",
+    "kind": "上",
+    "year": 109,
+    "sha256": "e109c01e9d005bfdea5cfa3499a9cab17e382ac8fe0406eca368f964c3129f0c"
+  },
+  "4f7950b080daabb2fbe7": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c100%2c%e8%a8%b4%2c185%2c20130830%2c1&ot=in",
+    "jid": "PCDV,100,訴,185,20130830,1",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "62f6b466d09f67be020c6e20d5335a49e94e8643dbb751f3d8b2768b3bc707f5"
+  },
+  "4f8cac6bee9c0981be4a": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c114%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c11%2c20260522%2c1&ot=in",
+    "jid": "IPCV,114,民著訴,11,20260522,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 114,
+    "sha256": "24beadb65defa2a2fb99420f31c17fe7abdf8dea1493edc65026a518a2d33ec5"
+  },
+  "50a1bb93a225f5634b08": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c114%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c75%2c20260709%2c1&ot=in",
+    "jid": "IPCV,114,民著訴,75,20260709,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 114,
+    "sha256": "ff1592352ba2fda0d34161ec20052ffca22c7057113dba1973b6c34630097978"
+  },
+  "50b3a30af607fcf32fe6": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c114%2c%e8%a8%b4%2c5900%2c20261204%2c1&ot=in",
+    "jid": "TPDV,114,訴,5900,20261204,1",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "d28cfc2aa673c836a59220f274766144a3b15486e495ace22b798916a9fff8e2"
+  },
+  "51189c51101cc726e1da": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c100%2c%e4%b8%8a%e6%98%93%2c440%2c20140617%2c2&ot=in",
+    "jid": "TCHV,100,上易,440,20140617,2",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 100,
+    "sha256": "c738d920e795a3a60f939dae1c9268321e401c07fa0fb92e6feac9d7a3a8b031"
+  },
+  "514d4694e42b96e13138": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c109%2c%e8%a8%b4%2c414%2c20240123%2c4&ot=in",
+    "jid": "HLDV,109,訴,414,20240123,4",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "a9fd19df7a082ff5f7418a48d338d002f676427889946a5fe82f835dae888330"
+  },
+  "521d3a5f8462e428dde7": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c112%2c%e8%a8%b4%2c262%2c20250704%2c1&ot=in",
+    "jid": "HLDV,112,訴,262,20250704,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "2a0b579a239af76bcc48c7c4c40f96c0a6989af795ec3a1d0b55ea7833a4ca7a"
+  },
+  "53c96c0458d72f51f73f": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c112%2c%e4%b8%8a%e6%98%93%2c521%2c20250521%2c1&ot=in",
+    "jid": "TCHV,112,上易,521,20250521,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 112,
+    "sha256": "33c0711e063d3a32bd9ecc7294d32bd863e74e0d50496339ed9e6c59153de2ba"
+  },
+  "549dcfcdc13e40cf1d3b": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c100%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c58%2c20121016%2c1&ot=in",
+    "jid": "IPCV,100,民著訴,58,20121016,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 100,
+    "sha256": "a4e37e1f0ae4171342b3a9bf65b127ec4db1b118cab9911725778e9553f5f915"
+  },
+  "55105d92ebbd975d9cdd": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c112%2c%e4%b8%8a%2c260%2c20260916%2c1&ot=in",
+    "jid": "TPHV,112,上,260,20260916,1",
+    "court": "TPH",
+    "kind": "上",
+    "year": 112,
+    "sha256": "5b841c0d80bcc37b8ce73dab0f2c41663d67027981d293a6b3796735ae547d89"
+  },
+  "55907a5ab6408e00d0fd": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c109%2c%e4%b8%8a%2c308%2c20241225%2c3&ot=in",
+    "jid": "KSHV,109,上,308,20241225,3",
+    "court": "KSH",
+    "kind": "上",
+    "year": 109,
+    "sha256": "45965ff5e602ba8eb47fbf4ceccabe8d5e969ff95d1eaf3812f91488714e85e8"
+  },
+  "55b7ef07131e09b977f9": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c100%2c%e4%b8%8a%2c1066%2c20160120%2c1&ot=in",
+    "jid": "TPHV,100,上,1066,20160120,1",
+    "court": "TPH",
+    "kind": "上",
+    "year": 100,
+    "sha256": "4dc5c690a3721ce74eaf48391aff7d01de23ee287a1c1638ab29244575cf3ac0"
+  },
+  "56e93e9139f66d4c417c": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c112%2c%e8%a8%b4%2c322%2c20260819%2c1&ot=in",
+    "jid": "HLDV,112,訴,322,20260819,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "6533813af8a4cc2779137bfc32299484085718475a2ab9983e2d9cad0b076025"
+  },
+  "56fbd626a56154696482": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c109%2c%e8%a8%b4%2c1916%2c20250926%2c2&ot=in",
+    "jid": "TCDV,109,訴,1916,20250926,2",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "190f2d99b6f7f36c42b827ab98ecbed0750f4aa698c9c39ce34c8181c3a58108"
+  },
+  "58552a8a35cd3cc5feae": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c114%2c%e8%a8%b4%2c1490%2c20261127%2c3&ot=in",
+    "jid": "KSDV,114,訴,1490,20261127,3",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "428432ec085431d7d6a30f276ff099494fd222bcd13398bd6d6254b672102549"
+  },
+  "58a64e1c3d59357baa38": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c105%2c%e8%a8%b4%2c267%2c20171130%2c1&ot=in",
+    "jid": "HLDV,105,訴,267,20171130,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "7a4c66226c18a441e2892f6b4c7b0bc93c1ee08fbe5079739388ca1532530a09"
+  },
+  "58a8ebbea11ab5f74155": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c105%2c%e4%b8%8a%e6%98%93%2c308%2c20180619%2c4&ot=in",
+    "jid": "TCHV,105,上易,308,20180619,4",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 105,
+    "sha256": "7ae1354702dd1aae14219c45d0cb190dea4dfb05ee15b6d1a48503ee2f51d6e4"
+  },
+  "591d7d0212182507ec9a": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c100%2c%e8%a8%b4%2c1646%2c20131231%2c2&ot=in",
+    "jid": "KSDV,100,訴,1646,20131231,2",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "15554d80ad2ac1ed4a3dc9fa7b17e945d746c0bebc35c935908adf82d7b41f52"
+  },
+  "591dd6cc07bd81e1142f": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c109%2c%e5%8f%b0%e4%b8%8a%2c1391%2c20230308%2c1&ot=in",
+    "jid": "TPSV,109,台上,1391,20230308,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 109,
+    "sha256": "97359c40e9788a9bcc379dccd984026a7e38de431effcb2219021ff50992a4fc"
+  },
+  "59949bee3d8517137e41": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c114%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c48%2c20260522%2c1&ot=in",
+    "jid": "IPCV,114,民著訴,48,20260522,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 114,
+    "sha256": "8419d549444b75a58a7ccb83a3c4b0684060f33728d471007e0f284c9ece7dda"
+  },
+  "5a35fde384a800849a3d": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c100%2c%e4%b8%8a%e6%98%93%2c137%2c20130716%2c3&ot=in",
+    "jid": "TCHV,100,上易,137,20130716,3",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 100,
+    "sha256": "576c202ca9dd1e4a1ef2aa63e3812143c6668fd4202b3088881147f6ce18c404"
+  },
+  "5a740d9b50ad8fc19832": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c105%2c%e8%a8%b4%2c3017%2c20221026%2c1&ot=in",
+    "jid": "PCDV,105,訴,3017,20221026,1",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "e77e1472b342d21d95554d81734d894a55933a6b64a1fb7009c03b33533a46ca"
+  },
+  "5b7c5c767d08541f32d2": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c114%2c%e4%b8%8a%2c1088%2c20261117%2c1&ot=in",
+    "jid": "TPHV,114,上,1088,20261117,1",
+    "court": "TPH",
+    "kind": "上",
+    "year": 114,
+    "sha256": "afbe6a1ce77e1a81d513920e62f81fb8e5046463c41e975cc6379684b573a873"
+  },
+  "5b9ca7b5bd9d9a49a270": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c114%2c%e8%a8%b4%2c990%2c20261130%2c1&ot=in",
+    "jid": "KSDV,114,訴,990,20261130,1",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "5a6c2a6a713ae9ab9f7f62009628b2daf3bfcd9ac9622a08aa8cf53e82b60bf7"
+  },
+  "5be00c1ff5b8049c5806": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c112%2c%e8%a8%b4%2c472%2c20261030%2c2&ot=in",
+    "jid": "PCDV,112,訴,472,20261030,2",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "fc4623f18c4c712a6b86fe9ae09aeff454e37716770ba99579345188547dc759"
+  },
+  "5bf55dfd65c333607f6d": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c114%2c%e4%b8%8a%e6%98%93%2c271%2c20261111%2c1&ot=in",
+    "jid": "TCHV,114,上易,271,20261111,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 114,
+    "sha256": "082798ebdf08454852a6099e20563bd141a9a4004dce7583ae60a4e6b5e27f60"
+  },
+  "5c4521e86172a9546959": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c100%2c%e8%a8%b4%2c230%2c20130130%2c1&ot=in",
+    "jid": "HLDV,100,訴,230,20130130,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "8fe8e76bf4d2922a370625b49959ffa714c174f4970c161d3ac43236aaa90319"
+  },
+  "5cd4e6a9a0d0f7ee4565": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c109%2c%e8%a8%b4%2c6137%2c20250324%2c3&ot=in",
+    "jid": "TPDV,109,訴,6137,20250324,3",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "aefa322fd5bcbce1b3b4348bc0509f3fd0486c1be15d1ca9825e2069b32146ea"
+  },
+  "5cd56169acd511739693": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c112%2c%e4%b8%8a%e6%98%93%2c257%2c20250520%2c1&ot=in",
+    "jid": "TCHV,112,上易,257,20250520,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 112,
+    "sha256": "a2bbc4f8582c1721637db01d2da922d160fd90ec7d661ae98340b9cce85bff31"
+  },
+  "5d17e8966d4aa78e0fd1": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c112%2c%e8%a8%b4%2c1056%2c20260724%2c3&ot=in",
+    "jid": "KSDV,112,訴,1056,20260724,3",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "fa3831064350d3cba9fb0e2afad66e5e9bff225aad119746d3103a4aa3ba05cc"
+  },
+  "5d74461b09db61a78910": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c100%2c%e4%b8%8a%2c682%2c20160112%2c8&ot=in",
+    "jid": "TPHV,100,上,682,20160112,8",
+    "court": "TPH",
+    "kind": "上",
+    "year": 100,
+    "sha256": "8f73e0e0d8646db36565d1e2f9ace4ed5d39fd12511bf60df72bfeef65475fb5"
+  },
+  "5d7ff6814fe6005d3c71": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c112%2c%e4%b8%8a%2c285%2c20250924%2c2&ot=in",
+    "jid": "KSHV,112,上,285,20250924,2",
+    "court": "KSH",
+    "kind": "上",
+    "year": 112,
+    "sha256": "d2f58dc9db5a103432cb4abdab24aed4b090681fbf687c3f417587791da35137"
+  },
+  "5d818f624d718f48e259": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c100%2c%e8%a8%b4%2c1811%2c20140808%2c2&ot=in",
+    "jid": "KSDV,100,訴,1811,20140808,2",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "ed3befd2ffaf19bc2b701a3e074c352bed3aa4ea0dff9fd74bcd4216d8f0b00b"
+  },
+  "5ed3e37dfa841f240f72": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c109%2c%e8%a8%b4%2c469%2c20250211%2c6&ot=in",
+    "jid": "TNDV,109,訴,469,20250211,6",
+    "court": "TND",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "02c934d5cc9b6959a5cf6c2954628b2d4e9b67a2246d59bbd0d5182ce104aad8"
+  },
+  "5f769452312f84f009d6": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c114%2c%e8%a8%b4%2c501%2c20261204%2c2&ot=in",
+    "jid": "TCDV,114,訴,501,20261204,2",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "2abbe91d8077f8f125df91cf2f8b17c323b227933958d25a23315766ea78896e"
+  },
+  "600dc9df62d5ee2a85e8": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c105%2c%e8%a8%b4%2c95%2c20171208%2c1&ot=in",
+    "jid": "HLDV,105,訴,95,20171208,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "65e3051a8cdb89d01ffc873623d65084665196c506d0cb06322675462ae5a5c5"
+  },
+  "60c3c19ff87dc1a30e71": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c109%2c%e8%a8%b4%2c3427%2c20261021%2c4&ot=in",
+    "jid": "PCDV,109,訴,3427,20261021,4",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "d94f62afacd4b2a27bf9fa916b23f3ab31a81a2ad06f8be1fb98891b0b9c128f"
+  },
+  "618ed163cca6740486ae": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c112%2c%e4%b8%8a%e6%98%93%2c61%2c20260422%2c1&ot=in",
+    "jid": "TCHV,112,上易,61,20260422,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 112,
+    "sha256": "61e9018d247a566a5d0514ebf1351e0a32a09e8d297ea1820b5803a63ba146fd"
+  },
+  "61a08908c230ab2b1f5f": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c112%2c%e8%a8%b4%2c1398%2c20260909%2c1&ot=in",
+    "jid": "PCDV,112,訴,1398,20260909,1",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "b7d63ca5a6b74c4f4dfc694e00e80ca575b90f33652a33dc961caa1319e195cf"
+  },
+  "61c983a3c37c0e3b7d53": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c112%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c34%2c20250515%2c2&ot=in",
+    "jid": "IPCV,112,民著訴,34,20250515,2",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 112,
+    "sha256": "774df8b68c0c4c5c1c4d710713948bd52ff2ca9f2ce3541167b696b8b9d71df7"
+  },
+  "639a5dcdfd25449aff0e": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c114%2c%e8%a8%b4%2c3335%2c20261209%2c2&ot=in",
+    "jid": "TCDV,114,訴,3335,20261209,2",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "1979c6052937e3e1e3066fc3ab38a11a8e9c1ea6a5e15d47f00616277c1adca6"
+  },
+  "6497b6b36d916ec8a840": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c112%2c%e8%a8%b4%2c689%2c20260828%2c2&ot=in",
+    "jid": "KSDV,112,訴,689,20260828,2",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "06f7c9f2d5dbf4c17249e2f8e4f9577cf313c329405a8701ff73fd951a3a47bd"
+  },
+  "65478b7d759b14bc371c": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c114%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c79%2c20260527%2c1&ot=in",
+    "jid": "IPCV,114,民著訴,79,20260527,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 114,
+    "sha256": "16f6140af1fd625c4c1b55d54dd7b8b9b0de0829cc299af0f19041e8a4736ec5"
+  },
+  "65ec61506d0e533f8fad": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c112%2c%e5%8f%b0%e4%b8%8a%2c2303%2c20250320%2c1&ot=in",
+    "jid": "TPSV,112,台上,2303,20250320,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 112,
+    "sha256": "c82b454777eaa0df8f0fd7f7492574de7404e0d6c110412dac193444ae773391"
+  },
+  "66753d28697ed610d2dd": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c100%2c%e8%a8%b4%2c1464%2c20141224%2c2&ot=in",
+    "jid": "KSDV,100,訴,1464,20141224,2",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "920d03585a223908e2ea721e5d1194599a8358bd8d0cabc9e53f0f3e3cd66af6"
+  },
+  "66df75189b3a17fa7c83": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c114%2c%e8%a8%b4%2c337%2c20260630%2c2&ot=in",
+    "jid": "HLDV,114,訴,337,20260630,2",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "11104b8c86055dc3f7ea7f7fa72eeeb8ea13279a6015da64a5b5deba45c977e3"
+  },
+  "675498fbb17050f408f3": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c114%2c%e5%8f%b0%e4%b8%8a%2c2118%2c20261021%2c1&ot=in",
+    "jid": "TPSV,114,台上,2118,20261021,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 114,
+    "sha256": "a397437c12e4f523e1c08143698cd4cb7047fff09c3de060b2426098bc043668"
+  },
+  "678df6cfe66091dafb11": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c100%2c%e8%a8%b4%2c1179%2c20141216%2c1&ot=in",
+    "jid": "TNDV,100,訴,1179,20141216,1",
+    "court": "TND",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "5e08b884ba13a5475e29edf0783650192549dedaf9a67fa63485e130b0ccd2f7"
+  },
+  "67de253fea5c002cabe0": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c112%2c%e8%a8%b4%2c3475%2c20261030%2c1&ot=in",
+    "jid": "TCDV,112,訴,3475,20261030,1",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "829a7711ccd07e3bdb2646471aed392cfd1b534be6c51a4ec47810c5ca502ab7"
+  },
+  "684d3f081cb400d95e02": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c109%2c%e4%b8%8a%e6%98%93%2c397%2c20240327%2c2&ot=in",
+    "jid": "TCHV,109,上易,397,20240327,2",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 109,
+    "sha256": "acf59946cf9494afaefcb6f64b50dc3ae9c03d358798f73730eb20fa810f9ff7"
+  },
+  "687ce832b47d769c3e94": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c114%2c%e8%a8%b4%2c70%2c20260630%2c1&ot=in",
+    "jid": "HLDV,114,訴,70,20260630,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "229ba7bebc2d3c0ee78608a3081280adebe58d13610bdf60271d3bf2aae01e90"
+  },
+  "68cdc15c796e89af8fd3": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c109%2c%e8%a8%b4%2c370%2c20240329%2c2&ot=in",
+    "jid": "KSDV,109,訴,370,20240329,2",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "41b0ec2b06df5b250e2c00b8015c337394b50586fa4ab47c2971077f5abd114a"
+  },
+  "68d089f36421876833e4": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c114%2c%e4%b8%8a%e6%98%93%2c371%2c20261124%2c2&ot=in",
+    "jid": "TCHV,114,上易,371,20261124,2",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 114,
+    "sha256": "6cdc80b9cc45be13fd78ce7f2beb5595be5c81a98c6001a06dc9aae344b1f4e6"
+  },
+  "690b0c3d5b7cbfc8a833": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c114%2c%e8%a8%b4%2c1447%2c20261126%2c1&ot=in",
+    "jid": "TNDV,114,訴,1447,20261126,1",
+    "court": "TND",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "9c0729bea94253c1bd095c0fb8ffd6925896bbb4ed1329cbed0a299490b8800e"
+  },
+  "697e651d113a40d25e28": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c109%2c%e8%a8%b4%2c1437%2c20250123%2c1&ot=in",
+    "jid": "KSDV,109,訴,1437,20250123,1",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "59d9ed1898fd0b580a34c7a85953caa120edc69ac72ac6dda39abde2ff682261"
+  },
+  "6a59cb11f6317c042e52": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c114%2c%e4%b8%8a%2c262%2c20261111%2c1&ot=in",
+    "jid": "KSHV,114,上,262,20261111,1",
+    "court": "KSH",
+    "kind": "上",
+    "year": 114,
+    "sha256": "8dcb154c8564e28dad39b9e2090c0952a3fdcc227c5a1ed31e28cecab31aeb53"
+  },
+  "6aef0a60e9cf1c15fa92": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c109%2c%e5%8f%b0%e4%b8%8a%2c3138%2c20230823%2c1&ot=in",
+    "jid": "TPSV,109,台上,3138,20230823,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 109,
+    "sha256": "46c5af7992bda3978238f1dde83b112ce0d6d2975d6130af8560083ee18e5854"
+  },
+  "6af319d989ffd3336b79": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c109%2c%e4%b8%8a%e6%98%93%2c667%2c20220817%2c2&ot=in",
+    "jid": "TCHV,109,上易,667,20220817,2",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 109,
+    "sha256": "8884c68692edbac22bb112b0fe5754d48fb22d10c222dec52c892aab742e49d7"
+  },
+  "6b1059ad2fae1c7311d2": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c105%2c%e4%b8%8a%2c304%2c20181228%2c2&ot=in",
+    "jid": "KSHV,105,上,304,20181228,2",
+    "court": "KSH",
+    "kind": "上",
+    "year": 105,
+    "sha256": "db908d2cf1182085ab29227ab43d485e0715e81af001ee3293d4f55d05c08cfd"
+  },
+  "6b1b53800bf82553f685": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c114%2c%e8%a8%b4%2c2021%2c20261126%2c2&ot=in",
+    "jid": "PCDV,114,訴,2021,20261126,2",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "cd1a239bfc00f8e4c8a939a275e7b9f166bfb0315ccc687e6c8f208f85f4259d"
+  },
+  "6b9b3676ecf84569c0a6": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c112%2c%e5%8b%9e%e4%b8%8a%2c91%2c20241203%2c1&ot=in",
+    "jid": "TPHV,112,勞上,91,20241203,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 112,
+    "sha256": "64cd3120c034a330c94959f8bb0821b64080c4cc8912471ea1149e8fc5e64edd"
+  },
+  "6b9c2d623a9e549c9b31": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c100%2c%e5%8b%9e%e4%b8%8a%2c115%2c20130226%2c2&ot=in",
+    "jid": "TPHV,100,勞上,115,20130226,2",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 100,
+    "sha256": "71433252f8de0b2d3ed78e5c5564eeee01dc94be557e76483f3028aae791c25d"
+  },
+  "6c57e042d2b5a97d018e": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c109%2c%e4%b8%8a%e6%98%93%2c82%2c20220921%2c1&ot=in",
+    "jid": "TCHV,109,上易,82,20220921,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 109,
+    "sha256": "6c72ddbcbf31accb77ec7827ec837c6afffbc885f3c405ae0e85e5a82d54201e"
+  },
+  "6cde3213a42a753e16cd": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c105%2c%e4%b8%8a%2c1246%2c20200311%2c4&ot=in",
+    "jid": "TPHV,105,上,1246,20200311,4",
+    "court": "TPH",
+    "kind": "上",
+    "year": 105,
+    "sha256": "9630d0614b5a9fbb8714b2e651d7dc04302579ee8f39c35905fdbc5f56e5a769"
+  },
+  "6e4b88bc25df490ef6f7": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c100%2c%e5%8b%9e%e4%b8%8a%2c78%2c20130731%2c1&ot=in",
+    "jid": "TPHV,100,勞上,78,20130731,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 100,
+    "sha256": "5ae8a33fc1012c762f085a760de495174d91f2e1f173f57a7fc84f50ea8acfb4"
+  },
+  "6e511707a9f62764bc53": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c109%2c%e5%8b%9e%e4%b8%8a%2c118%2c20221011%2c1&ot=in",
+    "jid": "TPHV,109,勞上,118,20221011,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 109,
+    "sha256": "ca28d2c38b5180cbeacc69ef8a4657949f318600244535d7dfd608987282b808"
+  },
+  "6ed28ab0bb48f37ba213": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c112%2c%e4%b8%8a%2c261%2c20251217%2c1&ot=in",
+    "jid": "KSHV,112,上,261,20251217,1",
+    "court": "KSH",
+    "kind": "上",
+    "year": 112,
+    "sha256": "40a96a7fbb5543191c9177ac855cc42ea8cf7bcafa93c9529f3076e8436c0315"
+  },
+  "6f65b2d0d046464a0f63": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c100%2c%e8%a8%b4%2c321%2c20121026%2c1&ot=in",
+    "jid": "HLDV,100,訴,321,20121026,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "9cda1221cf209aa27e76019124557a98e72addff0da4ddfbbfd53239528839f6"
+  },
+  "712899cf006d728284de": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c114%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c59%2c20261027%2c1&ot=in",
+    "jid": "IPCV,114,民著訴,59,20261027,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 114,
+    "sha256": "ed6d3e74046a3f70b82ad4654fddd7a76bdd9f072cfc1a0397baacd6ddccdf11"
+  },
+  "7189c508fcd6219ee2ec": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c114%2c%e8%a8%b4%2c1116%2c20261130%2c2&ot=in",
+    "jid": "KSDV,114,訴,1116,20261130,2",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "ac624d9800e4f4473b0c43ab5da83e2442ae92d52836775c7c6a9f4cfd5fdd49"
+  },
+  "71dbd779240921661da4": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c109%2c%e5%8f%b0%e4%b8%8a%2c2473%2c20230607%2c1&ot=in",
+    "jid": "TPSV,109,台上,2473,20230607,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 109,
+    "sha256": "d46f8e759929b5fffb64cff7231cd63771cad259bbcc593ada85d2c20bfaa395"
+  },
+  "72df7c2273f879034cd4": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c114%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c63%2c20260514%2c2&ot=in",
+    "jid": "IPCV,114,民著訴,63,20260514,2",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 114,
+    "sha256": "13309d0584ddf5a3e7412fb51dc48bab1bd184d1e793ba188776d2afbbd4ca7c"
+  },
+  "73aa8a3b4e4f5bf1889c": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c105%2c%e8%a8%b4%2c1282%2c20191114%2c1&ot=in",
+    "jid": "KSDV,105,訴,1282,20191114,1",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "5c87204f0e62194a2bb6eba3e870bf7476602bed62c8e41df231b38dfcefbcd5"
+  },
+  "74a698d04394dcd9e932": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c109%2c%e8%a8%b4%2c792%2c20240703%2c3&ot=in",
+    "jid": "TNDV,109,訴,792,20240703,3",
+    "court": "TND",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "e5e6d4b87c5684bd38bd1101f85734db60c2383bd8570cf368ce9fb98e9620ef"
+  },
+  "74e61c7efd5afa95578b": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c114%2c%e8%a8%b4%2c311%2c20261130%2c1&ot=in",
+    "jid": "PCDV,114,訴,311,20261130,1",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "2ce210258f39d6ce34d815fa4efdb3e035e9ae6b175b5c4fc8b4d1e5206bc186"
+  },
+  "750d3fa19ed1cb0d15cc": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c105%2c%e8%a8%b4%2c1977%2c20240826%2c2&ot=in",
+    "jid": "KSDV,105,訴,1977,20240826,2",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "5f9708845b0d880ae695f96c47e9aeacc830a948319b62c50955fbea901e4452"
+  },
+  "76986584a38e275113fb": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c100%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c49%2c20130515%2c2&ot=in",
+    "jid": "IPCV,100,民著訴,49,20130515,2",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 100,
+    "sha256": "cf850892e83459a801b32353d95892a8ffe923c310d65e6d10cf01f32e43026d"
+  },
+  "7705a28cec933a8473d2": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c114%2c%e5%8b%9e%e4%b8%8a%2c95%2c20260929%2c1&ot=in",
+    "jid": "TPHV,114,勞上,95,20260929,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 114,
+    "sha256": "cdeff598e789129bbe8699c5d16909377e736d9c731d7577e73b8622f214481e"
+  },
+  "7731d3bb691b1fee603e": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c112%2c%e8%a8%b4%2c933%2c20260825%2c4&ot=in",
+    "jid": "KSDV,112,訴,933,20260825,4",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "beadcba1bf7711e8a6a974362aee1189db8932fe5c10cd6eeef595a4c769593d"
+  },
+  "7835e1bbd3056fbcc154": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c114%2c%e8%a8%b4%2c1057%2c20261130%2c1&ot=in",
+    "jid": "KSDV,114,訴,1057,20261130,1",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "4b6c6171c1e3ec7357615d1e809e8f81a75592c71627838d78a9eefe58764898"
+  },
+  "783dca50d951e134a67d": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c112%2c%e8%a8%b4%2c311%2c20250725%2c5&ot=in",
+    "jid": "HLDV,112,訴,311,20250725,5",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "d4e53495f3274b51068ae9b3591d11733a588ee0e87621be62168bf740cd1d6b"
+  },
+  "78afce244752fb7cb641": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c105%2c%e4%b8%8a%e6%98%93%2c522%2c20180417%2c3&ot=in",
+    "jid": "TCHV,105,上易,522,20180417,3",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 105,
+    "sha256": "1f149d3b768968bbabb135ba86cd6ec07ff7734cbbf157252f1d1c735c547393"
+  },
+  "78ef5e00c1a4ceb51770": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c114%2c%e4%b8%8a%2c714%2c20261118%2c1&ot=in",
+    "jid": "TPHV,114,上,714,20261118,1",
+    "court": "TPH",
+    "kind": "上",
+    "year": 114,
+    "sha256": "e8a18af37313e964409cefd0881312ae38f22d3ca501df21359c6e6c8068aaa4"
+  },
+  "7951cb38ee150fcb73b0": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c105%2c%e4%b8%8a%e6%98%93%2c72%2c20181016%2c2&ot=in",
+    "jid": "TCHV,105,上易,72,20181016,2",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 105,
+    "sha256": "eb689988f8782a9feab412e20fb38174aeac8e24215d6c28c6f799d22cb2a994"
+  },
+  "79a28bfac12d0f87277d": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c109%2c%e8%a8%b4%2c289%2c20250827%2c1&ot=in",
+    "jid": "PCDV,109,訴,289,20250827,1",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "9d4c83c7945a5815a2d9914b738f86c4a9eb5a2d6f0729f6fd9b93d177370a26"
+  },
+  "7a12eadf52d17ec8061c": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c109%2c%e4%b8%8a%2c18%2c20240924%2c1&ot=in",
+    "jid": "TPHV,109,上,18,20240924,1",
+    "court": "TPH",
+    "kind": "上",
+    "year": 109,
+    "sha256": "7cecbab568cc949c817d3f7ef9460802e73fe0d60dd452a69da9b52cdebe0770"
+  },
+  "7aa9e4bc55ed42c64197": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c112%2c%e8%a8%b4%2c758%2c20260630%2c3&ot=in",
+    "jid": "TNDV,112,訴,758,20260630,3",
+    "court": "TND",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "0bb0e3deb6b9706378811ad25b07f18547943c10754a214ca6874783f86b9e74"
+  },
+  "7ace074b971a98b333f8": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c112%2c%e8%a8%b4%2c713%2c20261203%2c3&ot=in",
+    "jid": "KSDV,112,訴,713,20261203,3",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "3ae445746f1b9101895bb5321afc84c89467c848c974b285eb524b4633084005"
+  },
+  "7add70fec3a0cf9bcd0b": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c105%2c%e5%8f%b0%e4%b8%8a%2c2384%2c20161230&ot=in",
+    "jid": "TPSV,105,台上,2384,20161230",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 105,
+    "sha256": "9529d34a368f488eedc4506a794a6e73126a720a9ea5ea2f08c9601436b62529"
+  },
+  "7b5c4492b73ece3b4238": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c105%2c%e5%8b%9e%e4%b8%8a%2c53%2c20181212%2c2&ot=in",
+    "jid": "TPHV,105,勞上,53,20181212,2",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 105,
+    "sha256": "7e340552a4322a1699e455fb59b0b772c17b6dcd932336b280bde5ea9749ce18"
+  },
+  "7b618deeea44094b6e29": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c109%2c%e5%8f%b0%e4%b8%8a%2c2181%2c20230105%2c1&ot=in",
+    "jid": "TPSV,109,台上,2181,20230105,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 109,
+    "sha256": "f60d7a8499f8c3e1237f0b225d77a655bfb559ffc411be55c39bd27baa02fd35"
+  },
+  "7c3f46f54d2c00e87b22": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c100%2c%e8%a8%b4%2c315%2c20121019%2c1&ot=in",
+    "jid": "HLDV,100,訴,315,20121019,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "104fc7c26d446b79612505c2514da73a88dbab0c7011618fe85bbcaec93dfd9e"
+  },
+  "7c5c395677cbb7512c4a": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c112%2c%e5%8b%9e%e4%b8%8a%2c20%2c20260211%2c1&ot=in",
+    "jid": "TPHV,112,勞上,20,20260211,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 112,
+    "sha256": "6ea18782097154dcebe71c7cdd0f9752bda737f9a6d82d00303c617641ea2a47"
+  },
+  "7c67382a16c499f41c53": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c109%2c%e8%a8%b4%2c3575%2c20251229%2c4&ot=in",
+    "jid": "TCDV,109,訴,3575,20251229,4",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "3f772fb437a3c51f30a5ff3bce30cf9986eed68ef645a662a7100728f2907a3b"
+  },
+  "7cd082a25d878646d8b2": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c105%2c%e8%a8%b4%2c1180%2c20201117%2c1&ot=in",
+    "jid": "TCDV,105,訴,1180,20201117,1",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "9042fd3bbfdc67ebd9b105c04f260f4dd36350377f3490f352127fcb40558b23"
+  },
+  "7d072e0ae797203e160c": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c114%2c%e5%8b%9e%e4%b8%8a%2c34%2c20261110%2c1&ot=in",
+    "jid": "TPHV,114,勞上,34,20261110,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 114,
+    "sha256": "e48c2b1f3142ab485405b1a1f26f10ae887dfa68f93302adccbf611592e892b9"
+  },
+  "7db6cc41e072cb87dc6f": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c112%2c%e5%8f%b0%e4%b8%8a%2c7%2c20260325%2c1&ot=in",
+    "jid": "TPSV,112,台上,7,20260325,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 112,
+    "sha256": "b269fc02b44cddfe834073a3db942a6258c40f7b169264d29737d25855cbd211"
+  },
+  "7de7bb18cd8db361edf2": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c112%2c%e8%a8%b4%2c4138%2c20261118%2c1&ot=in",
+    "jid": "TPDV,112,訴,4138,20261118,1",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "fd2696c9d2fd38615776c28245ef76cbd4d10a6b446bf10fe2b20d36c27c7028"
+  },
+  "7e5c08fd87a1150b6d1f": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c112%2c%e8%a8%b4%2c3348%2c20260916%2c3&ot=in",
+    "jid": "PCDV,112,訴,3348,20260916,3",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "27e5478e3ae93e941e84e0e7425e80e4495a41ea6832a265cb6797d9618ffade"
+  },
+  "7e7ed8264b522070ed0f": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c114%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c47%2c20260529%2c1&ot=in",
+    "jid": "IPCV,114,民著訴,47,20260529,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 114,
+    "sha256": "a9a43e396211dfeb244b6a22953c9d34aa2d4b713aa3efadc455266e2719579d"
+  },
+  "7e8901e69a76f995d7ad": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c114%2c%e8%a8%b4%2c2542%2c20261209%2c1&ot=in",
+    "jid": "PCDV,114,訴,2542,20261209,1",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "f598e427ca3403fd6c583606ca745137d3349d63cc0d95589bb75821ef6050e0"
+  },
+  "7e89ffb37a9b52b72bf5": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c105%2c%e8%a8%b4%2c2244%2c20190809%2c1&ot=in",
+    "jid": "KSDV,105,訴,2244,20190809,1",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "9037118c4f82a81242d9285bf12cf054942d6c5a891ef5f7e587a4d59be57625"
+  },
+  "7fb2608b34a6ab42cf44": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c109%2c%e5%8f%b0%e4%b8%8a%2c3130%2c20220630%2c1&ot=in",
+    "jid": "TPSV,109,台上,3130,20220630,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 109,
+    "sha256": "8fe89eed92f8608361477270e2550c4f55820a1083f4f730bb01abb81889d8aa"
+  },
+  "8017fe1373427964d196": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c105%2c%e5%8b%9e%e4%b8%8a%2c86%2c20180731%2c1&ot=in",
+    "jid": "TPHV,105,勞上,86,20180731,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 105,
+    "sha256": "f8256389f96bc57e9d8b31df7ec9e0905d889bc043a89e866525281060edff4e"
+  },
+  "8049e0439994e9a298aa": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c100%2c%e8%a8%b4%2c322%2c20130311%2c1&ot=in",
+    "jid": "HLDV,100,訴,322,20130311,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "67981f1473becbf556579294d4114eef2042bf9a9ca859550293c883d7924859"
+  },
+  "80ea13bb18379f6c5ab4": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c109%2c%e8%a8%b4%2c340%2c20230829%2c3&ot=in",
+    "jid": "HLDV,109,訴,340,20230829,3",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "6012230d0aa0fa2c00205ca3ae2cf4a3fa6c7ae8cf45fc57dd9bc3660fe65170"
+  },
+  "815b3487d9f66a280e01": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c105%2c%e8%a8%b4%2c210%2c20171124%2c1&ot=in",
+    "jid": "HLDV,105,訴,210,20171124,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "e77759b6b33e253dd110ebef0d3b7a73c656efb0fbe2422a320fc47151e9d337"
+  },
+  "8193476c0f7c5d4664d0": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c112%2c%e5%8f%b0%e4%b8%8a%2c67%2c20251003%2c1&ot=in",
+    "jid": "TPSV,112,台上,67,20251003,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 112,
+    "sha256": "9daa8b202f630e3a0b3ac56bde9514ad4de046349f90a129fd68f4151c96f759"
+  },
+  "8238264a7135e8c10f33": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c114%2c%e8%a8%b4%2c1489%2c20261127%2c1&ot=in",
+    "jid": "KSDV,114,訴,1489,20261127,1",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "3b9a3c26fad59b4e995b00585e5575e575ca6bf3064252ac379dd7df53c4199c"
+  },
+  "826440650b57479b236b": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c109%2c%e4%b8%8a%e6%98%93%2c17%2c20240607%2c2&ot=in",
+    "jid": "TCHV,109,上易,17,20240607,2",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 109,
+    "sha256": "e37cbeba281e5207d8461c3cbc7b30b0cfb4cefcd9dedeeaf3759e94e8d5ae60"
+  },
+  "826d88a516797fc2ff49": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c109%2c%e5%8f%b0%e4%b8%8a%2c2822%2c20230412%2c1&ot=in",
+    "jid": "TPSV,109,台上,2822,20230412,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 109,
+    "sha256": "8b592af5d4a35043aafca63389aa9196ae908d06353986c42f55cd8098845fd3"
+  },
+  "839f32d35bef5d4f62e2": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c114%2c%e4%b8%8a%2c1217%2c20261201%2c1&ot=in",
+    "jid": "TPHV,114,上,1217,20261201,1",
+    "court": "TPH",
+    "kind": "上",
+    "year": 114,
+    "sha256": "7fcc653b061c5fa163a67673823264cae1a3ca0d679935784077402655ae8615"
+  },
+  "84c8cb80107d9c8fd491": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c114%2c%e8%a8%b4%2c1573%2c20261127%2c1&ot=in",
+    "jid": "KSDV,114,訴,1573,20261127,1",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "28b74ad22822a0082cbeea61f330ee0a50b60ba60ce6a1db3e5d30832f0464cc"
+  },
+  "85065c15efb8b4aef664": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c114%2c%e5%8b%9e%e4%b8%8a%2c98%2c20261103%2c1&ot=in",
+    "jid": "TPHV,114,勞上,98,20261103,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 114,
+    "sha256": "aa0133a6f1dc867a49817fab453ce51956e08cff4b2ffc3d04553b3be71fbfec"
+  },
+  "8628f68a428ecc3eb917": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c100%2c%e4%b8%8a%2c253%2c20131106%2c1&ot=in",
+    "jid": "KSHV,100,上,253,20131106,1",
+    "court": "KSH",
+    "kind": "上",
+    "year": 100,
+    "sha256": "58593c7addcedcaaf701fa1f9d92e5a2ec4ce7a2eb2ebd7f5790d7d7685c738d"
+  },
+  "8729d3d0e1a76ab92cd1": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c105%2c%e8%a8%b4%2c3366%2c20211201%2c3&ot=in",
+    "jid": "TPDV,105,訴,3366,20211201,3",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "2dad88e9c4d4fda621ddcca30732c399063867ac8f98d4c7166d7d90afb502c2"
+  },
+  "8742c535562cfde45fde": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c100%2c%e8%a8%b4%2c2549%2c20170811%2c4&ot=in",
+    "jid": "TCDV,100,訴,2549,20170811,4",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "4e670159a272b4663d661f4aec8dc630097c159c1c7580f580831028975bf941"
+  },
+  "879d785c4e21ec9d527b": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c109%2c%e4%b8%8a%e6%98%93%2c421%2c20221207%2c2&ot=in",
+    "jid": "TCHV,109,上易,421,20221207,2",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 109,
+    "sha256": "6db6265a0385b14fe502be4785c2be947710846f5a62bd23ec89d19d4432e465"
+  },
+  "87bac2e5ffddb5514d20": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c109%2c%e8%a8%b4%2c1089%2c20250918%2c1&ot=in",
+    "jid": "TNDV,109,訴,1089,20250918,1",
+    "court": "TND",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "52e6c0dad947c723f417ea86489ba53f3cca8e73cce0d6397875379d33901baf"
+  },
+  "88517ef06a648aee37f5": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c100%2c%e8%a8%b4%2c2146%2c20150109%2c2&ot=in",
+    "jid": "KSDV,100,訴,2146,20150109,2",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "0a43b1c67967f8e10d0e68975ccfafb996b382231d218d1ed19b63ef0b31142b"
+  },
+  "8888d406ca484aaeb914": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c114%2c%e5%8f%b0%e4%b8%8a%2c1376%2c20261119%2c1&ot=in",
+    "jid": "TPSV,114,台上,1376,20261119,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 114,
+    "sha256": "17e01506b2e3687e843bc8b475d70608929a61e7d33fafbee95d03d537b2b5d7"
+  },
+  "898f96066af49bda2096": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c114%2c%e5%8b%9e%e4%b8%8a%2c165%2c20261027%2c1&ot=in",
+    "jid": "TPHV,114,勞上,165,20261027,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 114,
+    "sha256": "0fc17e7cb2a104d0a2dcb1603aa9395628998be25242780b26bc9f3a14852e5c"
+  },
+  "8a16d6a08cda4e3d4f09": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c105%2c%e4%b8%8a%2c292%2c20191009%2c1&ot=in",
+    "jid": "KSHV,105,上,292,20191009,1",
+    "court": "KSH",
+    "kind": "上",
+    "year": 105,
+    "sha256": "bfbea4f64a9f8236487bd2e9ad9d4018e9a47f84b5967cb48979d4ea527a9005"
+  },
+  "8a71d8b6f124bcfe446f": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c100%2c%e5%8b%9e%e4%b8%8a%2c74%2c20130319%2c2&ot=in",
+    "jid": "TPHV,100,勞上,74,20130319,2",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 100,
+    "sha256": "250c2de089606bdbd94f147b30e70b2572f72248c7414cff6cc50d29fe762698"
+  },
+  "8b45dba74a3ce615bad0": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c112%2c%e5%8f%b0%e4%b8%8a%2c585%2c20260115%2c1&ot=in",
+    "jid": "TPSV,112,台上,585,20260115,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 112,
+    "sha256": "df5cc38801c0113968edb2445ea4902f34ea307e27ae6538b776676bf00f28ad"
+  },
+  "8b828760cd5b4bbebf76": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c100%2c%e4%b8%8a%2c284%2c20130130%2c1&ot=in",
+    "jid": "KSHV,100,上,284,20130130,1",
+    "court": "KSH",
+    "kind": "上",
+    "year": 100,
+    "sha256": "aa0b4e4347df3adb573bc2133d2d73f80cac5f66199f042316b051a14dabf70f"
+  },
+  "8bbc869264f57b12fe4f": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c114%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c51%2c20260901%2c1&ot=in",
+    "jid": "IPCV,114,民著訴,51,20260901,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 114,
+    "sha256": "9aa452ab93d8b3e56cc76949c46dab9f4c7abfd9281cdaaae57096c95058452a"
+  },
+  "8bfbab3ea07a08ffb7c2": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c100%2c%e8%a8%b4%2c809%2c20140627%2c1&ot=in",
+    "jid": "TNDV,100,訴,809,20140627,1",
+    "court": "TND",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "059fe0ac3b3b5e3dd59330811ce2ad04cef9de9280098abe77401124129028ad"
+  },
+  "8c3103652d24423d263b": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c100%2c%e8%a8%b4%2c1627%2c20160428%2c6&ot=in",
+    "jid": "TCDV,100,訴,1627,20160428,6",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "debe520b5225323efb9eeaef7357e2519ee2b3f59d2da10ac5a2ca5ffd482fe6"
+  },
+  "8c4b2b83b755c4edb9d3": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c109%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c17%2c20211109%2c1&ot=in",
+    "jid": "IPCV,109,民著訴,17,20211109,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 109,
+    "sha256": "5b38802ac8b8cabb80315001f26d7ad75e2e2014c635c3ae8de1d1910ea2d023"
+  },
+  "8fc16ec123ad6a86eb3a": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c112%2c%e4%b8%8a%e6%98%93%2c356%2c20250924%2c1&ot=in",
+    "jid": "TCHV,112,上易,356,20250924,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 112,
+    "sha256": "1395cd264868de99cc4b6101cbd3fe6d3ad1e40e7198f7558f189bb605b0fc95"
+  },
+  "8ff0533b7ae40a8752f6": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c109%2c%e8%a8%b4%2c1485%2c20241226%2c1&ot=in",
+    "jid": "KSDV,109,訴,1485,20241226,1",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "3509dc538b99ac6c70f7f7d1a5c6e3447168f56373be85cb22cfa775aebc4fca"
+  },
+  "90476c3ccdb1e9ef63c1": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c112%2c%e4%b8%8a%e6%98%93%2c520%2c20250528%2c1&ot=in",
+    "jid": "TCHV,112,上易,520,20250528,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 112,
+    "sha256": "9280f55f21578f84eafff06e7ec4336ee36014f40a908bffd96c8e0d81b71c0f"
+  },
+  "905d93db1a82561a630f": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c112%2c%e5%8f%b0%e4%b8%8a%2c544%2c20250724%2c1&ot=in",
+    "jid": "TPSV,112,台上,544,20250724,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 112,
+    "sha256": "d9b211bb7e60268022f540fae79eb51fce712708bb2f3acfbfe4d13b459c121b"
+  },
+  "90dfe0936d399d32e7ee": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c114%2c%e8%a8%b4%2c1010%2c20261130%2c2&ot=in",
+    "jid": "PCDV,114,訴,1010,20261130,2",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "e11ae9b185f45bd1b14532e8689ed1b64b5b473b0a167a99ae638fee1a2998ab"
+  },
+  "90fddcb0b2e21b2cff14": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c105%2c%e4%b8%8a%2c1317%2c20221215%2c2&ot=in",
+    "jid": "TPHV,105,上,1317,20221215,2",
+    "court": "TPH",
+    "kind": "上",
+    "year": 105,
+    "sha256": "2cb585b78c620325ee6b2d208200b1847e3a9137d2bc8f789715e247d06fb09c"
+  },
+  "917e8f2916b5acd036b6": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c112%2c%e5%8f%b0%e4%b8%8a%2c51%2c20250709%2c1&ot=in",
+    "jid": "TPSV,112,台上,51,20250709,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 112,
+    "sha256": "58bdd64a45fe9c418d652a370aa5a186a609b8519734ce1f9284a2b10a13297a"
+  },
+  "9186d9e9a82b752b9184": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c114%2c%e8%a8%b4%2c1028%2c20261203%2c1&ot=in",
+    "jid": "KSDV,114,訴,1028,20261203,1",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "7dec33412fba9fee6e44cc032ebe7634e1c51b320744542e2878e68a3b46755a"
+  },
+  "91b494bf944863329136": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c100%2c%e5%8b%9e%e4%b8%8a%2c62%2c20160503%2c6&ot=in",
+    "jid": "TPHV,100,勞上,62,20160503,6",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 100,
+    "sha256": "855032674ece06bb02c7cc479fc7e3945fef5dba0466410b596a75d02c00ebe8"
+  },
+  "91deb1ab659008ba2b3d": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c109%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c24%2c20220412%2c3&ot=in",
+    "jid": "IPCV,109,民著訴,24,20220412,3",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 109,
+    "sha256": "21cb5ec01e90045b13c16db9f2fa20835b487799ec7c4db9d141b9e3894b3d0d"
+  },
+  "92491103def00bb6c0c7": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c114%2c%e8%a8%b4%2c1493%2c20261127%2c1&ot=in",
+    "jid": "KSDV,114,訴,1493,20261127,1",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "bee7be728e190e8f8a3a3f97f9d1cab3d1ea71ec50b6fe9b344570e4019999f5"
+  },
+  "92c9045ef9eea214d4b3": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c114%2c%e4%b8%8a%2c228%2c20260930%2c1&ot=in",
+    "jid": "KSHV,114,上,228,20260930,1",
+    "court": "KSH",
+    "kind": "上",
+    "year": 114,
+    "sha256": "a399820e9de4a8ef5e76b1e40fea0a7cd4ecadda2fb70afa649ce6560b1bbb8a"
+  },
+  "93eeb865b318ccb0612c": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c112%2c%e4%b8%8a%2c291%2c20251021%2c2&ot=in",
+    "jid": "KSHV,112,上,291,20251021,2",
+    "court": "KSH",
+    "kind": "上",
+    "year": 112,
+    "sha256": "18858b036793c65e1c0ff00591d137c828674de01eaf56aed7528094bd2182b4"
+  },
+  "940a42e955828f007e24": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c105%2c%e4%b8%8a%e6%98%93%2c272%2c20180424%2c1&ot=in",
+    "jid": "TCHV,105,上易,272,20180424,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 105,
+    "sha256": "2b4559d014539b9e0eb1c597800f2c6b632fdf5be4d23f75188de6bddab53426"
+  },
+  "952cdbbb8162cb39164c": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c105%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c45%2c20180227%2c1&ot=in",
+    "jid": "IPCV,105,民著訴,45,20180227,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 105,
+    "sha256": "166c4c6a2fc1deb3cd478b19e2d5eadca8693cb25ac2312bd318a5c589019d74"
+  },
+  "9543b5deeece160fe140": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c114%2c%e5%8f%b0%e4%b8%8a%2c1692%2c20261030%2c1&ot=in",
+    "jid": "TPSV,114,台上,1692,20261030,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 114,
+    "sha256": "c2027d9196990739f0db37a64e3ef74adbbe349c6f9592b156cc7434d8efd0e2"
+  },
+  "958a9640823f7018beeb": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c112%2c%e8%a8%b4%2c2366%2c20261116%2c2&ot=in",
+    "jid": "PCDV,112,訴,2366,20261116,2",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "06ad148294789ff3622ab0f11bf764d287b3610342ebd56225e739d3c8c93e7d"
+  },
+  "95b25ea06129c3842781": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c114%2c%e4%b8%8a%2c225%2c20260831%2c1&ot=in",
+    "jid": "KSHV,114,上,225,20260831,1",
+    "court": "KSH",
+    "kind": "上",
+    "year": 114,
+    "sha256": "25228b625eae17d9e42e71944ff96e792adfdde95f1e276c1598a05e7cde00a6"
+  },
+  "975e75bcbc868d92bc20": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c100%2c%e4%b8%8a%2c1329%2c20150625%2c3&ot=in",
+    "jid": "TPHV,100,上,1329,20150625,3",
+    "court": "TPH",
+    "kind": "上",
+    "year": 100,
+    "sha256": "077e4ea883ff9484661467db30feb375270af2dcc309c4bd9bab0bed474059f7"
+  },
+  "97e681b1716c093a855a": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c100%2c%e5%8b%9e%e4%b8%8a%2c23%2c20130227%2c1&ot=in",
+    "jid": "TPHV,100,勞上,23,20130227,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 100,
+    "sha256": "ac38f0a7969343b25141c9fde52b4f738949a5a05cd59f3adc2f28c5cb22a4b0"
+  },
+  "97f74b55e1e9b87a607b": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c112%2c%e4%b8%8a%e6%98%93%2c505%2c20250716%2c1&ot=in",
+    "jid": "TCHV,112,上易,505,20250716,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 112,
+    "sha256": "2ad54eb111e022ae1703e5a1d41fd20ee704af6ed3242d1205637d915124336b"
+  },
+  "98332f835b603c427551": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c109%2c%e4%b8%8a%2c140%2c20240904%2c2&ot=in",
+    "jid": "KSHV,109,上,140,20240904,2",
+    "court": "KSH",
+    "kind": "上",
+    "year": 109,
+    "sha256": "6b78bf1704f06dc2a9b8a14c3a2119d89b7b61382965ddde9c02a1167ba118ad"
+  },
+  "996e5262ea3f66b56b75": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c109%2c%e8%a8%b4%2c1333%2c20251031%2c4&ot=in",
+    "jid": "PCDV,109,訴,1333,20251031,4",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "48bf8c0bb83a3e75fafea1dbd9c9e2bac34260b700145df5781bb491be9ca19f"
+  },
+  "99857c7212af3a8a9bff": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c114%2c%e4%b8%8a%2c297%2c20261125%2c1&ot=in",
+    "jid": "TPHV,114,上,297,20261125,1",
+    "court": "TPH",
+    "kind": "上",
+    "year": 114,
+    "sha256": "ab7407b70a20dff146e254ec61c34a88e4d155e2cad77c32d110d6258a100b5d"
+  },
+  "9b2776f3abc07eac2bce": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c112%2c%e8%a8%b4%2c3087%2c20261021%2c1&ot=in",
+    "jid": "PCDV,112,訴,3087,20261021,1",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "ae1dc53de568c8c392fba43d49f9a69a433e71a6301a60a565aa9008b6eeec8d"
+  },
+  "9b8e883685d22caf3036": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c105%2c%e4%b8%8a%e6%98%93%2c341%2c20180321%2c2&ot=in",
+    "jid": "TCHV,105,上易,341,20180321,2",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 105,
+    "sha256": "4eb1287b8afaaa32b22cf365d64304e2ad1923225c6f60268b0da08c4fa232f1"
+  },
+  "9bbfe0f38692ee81a97e": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c105%2c%e4%b8%8a%2c297%2c20180912%2c5&ot=in",
+    "jid": "KSHV,105,上,297,20180912,5",
+    "court": "KSH",
+    "kind": "上",
+    "year": 105,
+    "sha256": "8a861949a4dee5cf0df6e1e7d4604ebfe9deaf585b078e3f233015266bf9f81f"
+  },
+  "9bd65821ce79bda97487": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c109%2c%e8%a8%b4%2c388%2c20230731%2c1&ot=in",
+    "jid": "HLDV,109,訴,388,20230731,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "54fc35920ef1b6d5e926325f4c2ae582e261d3c99e65c32ed22c1a61d9330c3e"
+  },
+  "9c1c9a8097c6c000134d": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c114%2c%e4%b8%8a%e6%98%93%2c419%2c20261202%2c2&ot=in",
+    "jid": "TCHV,114,上易,419,20261202,2",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 114,
+    "sha256": "19eb470cefa6a7689d24f3501e0c94eb89669138b1fd3785041e5336faca2865"
+  },
+  "9cbd715d7f7bd2f45adb": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c100%2c%e8%a8%b4%2c2307%2c20131004%2c1&ot=in",
+    "jid": "PCDV,100,訴,2307,20131004,1",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "323463b2144f551e9edee6e028ec05a32cbe51e9473de432dea87dac15fca62c"
+  },
+  "9d1bd8f4e21b27aeced0": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c100%2c%e8%a8%b4%2c1469%2c20140627%2c2&ot=in",
+    "jid": "KSDV,100,訴,1469,20140627,2",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "b137a2c050a49679300c8c7090c804ff163e635863b2162ecf22e16efcc9b6c0"
+  },
+  "9dece82a90dfe3ab9088": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c114%2c%e8%a8%b4%2c1672%2c20261126%2c1&ot=in",
+    "jid": "KSDV,114,訴,1672,20261126,1",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "23bf977d1d9ce020c6810ddf67ab34ae2a305571976a148ed4f62f6b7d6570e9"
+  },
+  "9e137cdcd990ebf974c1": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c100%2c%e8%a8%b4%2c1403%2c20131205%2c1&ot=in",
+    "jid": "TNDV,100,訴,1403,20131205,1",
+    "court": "TND",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "2c77e93875f0fc8e0750626d5185d2ee4de4f2b62f619745950c7146ce8b2401"
+  },
+  "9e79aad14a36f8045a58": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c109%2c%e8%a8%b4%2c2385%2c20250516%2c2&ot=in",
+    "jid": "TCDV,109,訴,2385,20250516,2",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "0ff317307386b34439def7db0ef0e0aa58267e98b009d342e214168aed9469cc"
+  },
+  "a0395421efd6646029a5": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c114%2c%e8%a8%b4%2c5245%2c20261209%2c2&ot=in",
+    "jid": "TPDV,114,訴,5245,20261209,2",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "8c3c534b308bd778ee5eee8ea6404d61c74f607963b8eccbfc03a6abbc0203d5"
+  },
+  "a054785affb97c1956b4": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c105%2c%e4%b8%8a%2c295%2c20181218%2c1&ot=in",
+    "jid": "KSHV,105,上,295,20181218,1",
+    "court": "KSH",
+    "kind": "上",
+    "year": 105,
+    "sha256": "b8bb3edbc4a5501d3e26e1a85c3e3f2ef4f59eee97619f6218fb318ac12a545f"
+  },
+  "a0a5d41ef9f8f931a522": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c112%2c%e4%b8%8a%2c697%2c20260729%2c2&ot=in",
+    "jid": "TPHV,112,上,697,20260729,2",
+    "court": "TPH",
+    "kind": "上",
+    "year": 112,
+    "sha256": "2efc9669bb661f6da8201144ac62b8e8565e0f980bdb4b837433d5c1ce4a0ad6"
+  },
+  "a263536d550bbcebdd35": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c105%2c%e8%a8%b4%2c121%2c20171212%2c1&ot=in",
+    "jid": "HLDV,105,訴,121,20171212,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "d37e745519d0c3a2deb287b6fc1da2d160f5420e8aa8dcac1e2d4d9e0980e449"
+  },
+  "a34c329454e18625481b": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c114%2c%e4%b8%8a%e6%98%93%2c59%2c20261111%2c2&ot=in",
+    "jid": "TCHV,114,上易,59,20261111,2",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 114,
+    "sha256": "3084755c45d7980f02db7a21b9a476e655149771afd199e1052dec24c395b495"
+  },
+  "a365d1658ffd5688cecd": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c114%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c3%2c20261027%2c1&ot=in",
+    "jid": "IPCV,114,民著訴,3,20261027,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 114,
+    "sha256": "368a7264a42b9120d2f6d118745deee955c648eac13883dba99b32365f8783a1"
+  },
+  "a38d54cd4208efe2e895": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c100%2c%e5%8b%9e%e4%b8%8a%2c122%2c20130625%2c1&ot=in",
+    "jid": "TPHV,100,勞上,122,20130625,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 100,
+    "sha256": "a92dfe9e410452f6e9ae263d0bb0f72437318017cd18ec9ea6c4bd062836c5fd"
+  },
+  "a3ad7bda2a969e302a04": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c109%2c%e8%a8%b4%2c50%2c20260429%2c4&ot=in",
+    "jid": "TCDV,109,訴,50,20260429,4",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "66e706faaa522f03870c78625cba24d555d53f687951385e133d5c27b0bfc61f"
+  },
+  "a3b6fb790b4484496175": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c105%2c%e5%8b%9e%e4%b8%8a%2c46%2c20181219%2c1&ot=in",
+    "jid": "TPHV,105,勞上,46,20181219,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 105,
+    "sha256": "f53082abd632a984b36ab05283613e3a6e2eadbc6edf7daf128702a8b28fb465"
+  },
+  "a419bff930a81850d49e": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c100%2c%e8%a8%b4%2c163%2c20121123%2c1&ot=in",
+    "jid": "HLDV,100,訴,163,20121123,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "6938a3a2d80e714f26bc0ce937c33d26b343004988b75c5ddcdb92dee3e9556c"
+  },
+  "a4964f57597af633809b": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c112%2c%e8%a8%b4%2c2819%2c20260911%2c2&ot=in",
+    "jid": "TPDV,112,訴,2819,20260911,2",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "460ca6c3e292d6ca2adb621e7b9dc8d92a821224536c18322c4c58d3a1bd7ba8"
+  },
+  "a4de427e54143341df2d": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c105%2c%e8%a8%b4%2c353%2c20180112%2c1&ot=in",
+    "jid": "HLDV,105,訴,353,20180112,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "8e874a2a7e880e19c774495676de77ed484a33460f0fbedd319ef75715bd4e1e"
+  },
+  "a774c090ae5726262c89": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c105%2c%e4%b8%8a%2c1308%2c20200630%2c1&ot=in",
+    "jid": "TPHV,105,上,1308,20200630,1",
+    "court": "TPH",
+    "kind": "上",
+    "year": 105,
+    "sha256": "130f506473ce3d58384083a319fb2cef983eaea51039ad3ebff7f68dd49402c8"
+  },
+  "a82f56068bf6fd061fcd": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c105%2c%e5%8f%b0%e4%b8%8a%2c2382%2c20161230&ot=in",
+    "jid": "TPSV,105,台上,2382,20161230",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 105,
+    "sha256": "d24821ff06706c872f03a4704b8be36084e74fe9908b2e28f034557b66f416d2"
+  },
+  "a849d6f9ce2ffaa1cc0b": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c109%2c%e5%8f%b0%e4%b8%8a%2c3081%2c20230209%2c1&ot=in",
+    "jid": "TPSV,109,台上,3081,20230209,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 109,
+    "sha256": "6706ac5798732ccc3286079f7781251f875b0819b9c757f2fc6cefc2b45b1fff"
+  },
+  "a9484e90af8b8c2df5c9": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c112%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c82%2c20260123%2c1&ot=in",
+    "jid": "IPCV,112,民著訴,82,20260123,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 112,
+    "sha256": "fa66ca08abae4e4e3d1389b9ce77510dfe3790428d64ad205549d0fe22518e53"
+  },
+  "a991dedf5b9b9519d6fd": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c114%2c%e8%a8%b4%2c1166%2c20261130%2c1&ot=in",
+    "jid": "TNDV,114,訴,1166,20261130,1",
+    "court": "TND",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "fef3883650ec60b7b1ad1dfc7fb1e6b9eda16e4646ae674f6eec24fefcc6e7b2"
+  },
+  "aa6a0c10f5395c53251e": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c100%2c%e4%b8%8a%2c137%2c20121219%2c1&ot=in",
+    "jid": "KSHV,100,上,137,20121219,1",
+    "court": "KSH",
+    "kind": "上",
+    "year": 100,
+    "sha256": "98a973462d080339b98238e9a2809c226a0327bd988cde95e973592e7a786313"
+  },
+  "aa6bc5f69c832432fd99": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c100%2c%e4%b8%8a%e6%98%93%2c471%2c20130205%2c4&ot=in",
+    "jid": "TCHV,100,上易,471,20130205,4",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 100,
+    "sha256": "f070b9d69d0ddefdca046d06f871cd5b90878805bc62a734480384d181f89a3c"
+  },
+  "aa8d0c87d5dc04fd4ac0": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c105%2c%e8%a8%b4%2c2033%2c20201216%2c2&ot=in",
+    "jid": "TNDV,105,訴,2033,20201216,2",
+    "court": "TND",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "1dc5dc688c564637e843deac549e40eb86ba01d9e08506addd37b97306415cda"
+  },
+  "aaa278fc73cacc55cbce": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c114%2c%e8%a8%b4%2c3671%2c20261209%2c2&ot=in",
+    "jid": "TPDV,114,訴,3671,20261209,2",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "e8f402bb7a19ae8360b2c8f29539a9297564571b253f447d322fde2a0ca2cd9e"
+  },
+  "ac171e30b8ff4007b484": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c109%2c%e8%a8%b4%2c6414%2c20240816%2c1&ot=in",
+    "jid": "TPDV,109,訴,6414,20240816,1",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "35e59fd5fc7c467966b7c4c0a645cedbe50256938d3105344ba3124e1dbfc09e"
+  },
+  "ac235e236875e930aafc": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c112%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c62%2c20260615%2c2&ot=in",
+    "jid": "IPCV,112,民著訴,62,20260615,2",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 112,
+    "sha256": "f81120b7bcdd7ffc2329d41ba10d11aa5b527107564d71776afd5d30682bafa8"
+  },
+  "ae5a4a1c1c3dc70ff41f": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c100%2c%e4%b8%8a%2c529%2c20150930%2c1&ot=in",
+    "jid": "TPHV,100,上,529,20150930,1",
+    "court": "TPH",
+    "kind": "上",
+    "year": 100,
+    "sha256": "202233896e2f5c432165ffdb02df5a4899738c02df3b1df38825f91d0a568e69"
+  },
+  "af66f21921db676caf16": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c114%2c%e5%8f%b0%e4%b8%8a%2c1780%2c20261014%2c1&ot=in",
+    "jid": "TPSV,114,台上,1780,20261014,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 114,
+    "sha256": "906ac781f9ac1b5b56cf413b8716121f997903d62a2ca8bc9a67f3e75203cb42"
+  },
+  "b11f81dcebebf025d98f": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c114%2c%e8%a8%b4%2c2263%2c20261130%2c1&ot=in",
+    "jid": "TNDV,114,訴,2263,20261130,1",
+    "court": "TND",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "257a19c1c009686e8d1f14831484f0d48caf72169bed3c560d5126e5ce83f296"
+  },
+  "b14812bffc2b9769c39f": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c114%2c%e8%a8%b4%2c339%2c20260918%2c1&ot=in",
+    "jid": "HLDV,114,訴,339,20260918,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "8159d891ec9e7b0219990df422b8b2419ce246566e52acc5cb3e0c2bdcc08cfd"
+  },
+  "b1569906af77fd0106e9": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c100%2c%e8%a8%b4%2c829%2c20140401%2c3&ot=in",
+    "jid": "PCDV,100,訴,829,20140401,3",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "6ce197ee0defac6e018949a2352b8c52ad8659510206b665b9d458241406451d"
+  },
+  "b169348babb779a34485": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c105%2c%e4%b8%8a%2c692%2c20201229%2c3&ot=in",
+    "jid": "TPHV,105,上,692,20201229,3",
+    "court": "TPH",
+    "kind": "上",
+    "year": 105,
+    "sha256": "9cef11db16fdbafe21c2f1b2f9e51da4628ac82f57eb6ebfa2f866c99d93f0f8"
+  },
+  "b17465d9f1cd1fc4cc1b": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c114%2c%e5%8b%9e%e4%b8%8a%2c149%2c20260929%2c1&ot=in",
+    "jid": "TPHV,114,勞上,149,20260929,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 114,
+    "sha256": "9d05506d831ceade709cb0adf61a0ff9556241a62eee42d093f86d16467b76c2"
+  },
+  "b1dcaeaee6ea836dfe84": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c109%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c110%2c20210831%2c1&ot=in",
+    "jid": "IPCV,109,民著訴,110,20210831,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 109,
+    "sha256": "6222141648508f47a4d9d428424332ab3d441e86ce5076360fc67111b49a2a2c"
+  },
+  "b204e758ecb333f317b6": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c112%2c%e8%a8%b4%2c2057%2c20261001%2c2&ot=in",
+    "jid": "TCDV,112,訴,2057,20261001,2",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "bb035dfed91fb67c3d40c7be341301a1a8c159ce299f9f41bc36085883d87a83"
+  },
+  "b521abd5cdd65dd60813": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c114%2c%e8%a8%b4%2c2395%2c20261130%2c2&ot=in",
+    "jid": "TCDV,114,訴,2395,20261130,2",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "268fd96bef2318f2dbdbe60f609d1a6b4d30a02930c834c248d5cd9575831340"
+  },
+  "b55b66a960807685a8b6": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c105%2c%e4%b8%8a%2c1429%2c20230620%2c5&ot=in",
+    "jid": "TPHV,105,上,1429,20230620,5",
+    "court": "TPH",
+    "kind": "上",
+    "year": 105,
+    "sha256": "dd6aa83e034b0f13b304117dc8be6d0ed493c238419b0ae46d9ca945237d172b"
+  },
+  "b56fea4653b866339b17": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c100%2c%e4%b8%8a%2c67%2c20130731%2c2&ot=in",
+    "jid": "KSHV,100,上,67,20130731,2",
+    "court": "KSH",
+    "kind": "上",
+    "year": 100,
+    "sha256": "e5f832b8be722dcfc073be63b9edee5f3f8b6e2eac245349eac9fc46062dbf96"
+  },
+  "b604e5822375cf8e5df9": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c114%2c%e8%a8%b4%2c1580%2c20261126%2c3&ot=in",
+    "jid": "KSDV,114,訴,1580,20261126,3",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "25f374be96252fbe724c254b1c1975f71bc41c25fc32f63161f697c5e9f6484b"
+  },
+  "b620c53ee5c881025a25": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c109%2c%e8%a8%b4%2c2870%2c20250930%2c5&ot=in",
+    "jid": "PCDV,109,訴,2870,20250930,5",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "a11c281ac12f9dfed571ce96db09ffc117cee955ebe5b69ff1a2dbc459102079"
+  },
+  "b6d3ab142ae65c34a296": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c105%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c15%2c20180731%2c6&ot=in",
+    "jid": "IPCV,105,民著訴,15,20180731,6",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 105,
+    "sha256": "c00edb65a7c367d5fb99327a7fcb4c9033674a310a7cc2b0b1f14af9f7004ec6"
+  },
+  "b6feac2c721130a78d76": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c112%2c%e8%a8%b4%2c171%2c20260806%2c3&ot=in",
+    "jid": "TCDV,112,訴,171,20260806,3",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "232974225c1aec2f1268a314468b848fc86df8338f39b64d413f8a74f58f7011"
+  },
+  "b7dbd7cdf702b52733bf": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c112%2c%e5%8b%9e%e4%b8%8a%2c118%2c20250311%2c1&ot=in",
+    "jid": "TPHV,112,勞上,118,20250311,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 112,
+    "sha256": "cfb43b4d1d6dbc28889073a622735cf01bfecdfc94ee70cdfafad88bfe56abad"
+  },
+  "b7dc1b79ed58ccf60666": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c112%2c%e8%a8%b4%2c3149%2c20260821%2c3&ot=in",
+    "jid": "TCDV,112,訴,3149,20260821,3",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "5aa056005cef455ad33ed526dd14716cf64f345e0aab4687ea66747e2917f7f2"
+  },
+  "b8e6ba4efd582e707a91": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c105%2c%e4%b8%8a%e6%98%93%2c182%2c20180724%2c1&ot=in",
+    "jid": "TCHV,105,上易,182,20180724,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 105,
+    "sha256": "46ace3cccbadcea662fb9c2003345bef01eb112ceed5c4e7ae12caac2d84287d"
+  },
+  "bb1bbd713f7d77a2e573": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c112%2c%e8%a8%b4%2c1336%2c20260806%2c1&ot=in",
+    "jid": "TNDV,112,訴,1336,20260806,1",
+    "court": "TND",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "96bb6f13228bc2430a5b1f56d9d8ec66a4be94564cbdd8d3a7da186602c49b57"
+  },
+  "bb23f8faa4dd373e6d5c": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c114%2c%e4%b8%8a%e6%98%93%2c323%2c20260923%2c1&ot=in",
+    "jid": "TCHV,114,上易,323,20260923,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 114,
+    "sha256": "777b98a2560528c3507fcdfdd70755b51f6f0489ea3c61a5ed9836c1c3328878"
+  },
+  "bb24bed0e1b62a73343a": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c105%2c%e4%b8%8a%2c299%2c20181127%2c2&ot=in",
+    "jid": "KSHV,105,上,299,20181127,2",
+    "court": "KSH",
+    "kind": "上",
+    "year": 105,
+    "sha256": "908f92968c0d048d45848f7d2843854b97e5e628a0e55e6f38d2a691ea0456f9"
+  },
+  "bba55e18e0891336dd12": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c112%2c%e8%a8%b4%2c5712%2c20261006%2c2&ot=in",
+    "jid": "TPDV,112,訴,5712,20261006,2",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "28552b3d4e7efbf4a6296cbde4aee715a934122dcd38fa483c33b2e32c11b527"
+  },
+  "bbb17ef46624da99ccec": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c109%2c%e5%8f%b0%e4%b8%8a%2c2959%2c20230209%2c1&ot=in",
+    "jid": "TPSV,109,台上,2959,20230209,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 109,
+    "sha256": "ba5bbe3c0a45fa4dea584c5bb5efbc771ad3e78dd689d394de2057427694bed1"
+  },
+  "bc12a5d29fca20f5958b": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c112%2c%e8%a8%b4%2c2840%2c20261209%2c1&ot=in",
+    "jid": "TCDV,112,訴,2840,20261209,1",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "9af7da8c1618e90ce46857fd2202a55fd21291a5704df05201e189751b244a17"
+  },
+  "bc973593719f98d616f1": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c105%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c29%2c20170816%2c1&ot=in",
+    "jid": "IPCV,105,民著訴,29,20170816,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 105,
+    "sha256": "ebb8325f1e7c1acacb81871c9d44aa26b1c95903530e1978f460185550f9a05f"
+  },
+  "bd74678405db46aff945": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c105%2c%e8%a8%b4%2c2927%2c20200214%2c1&ot=in",
+    "jid": "PCDV,105,訴,2927,20200214,1",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "1538277b5c52daaf1f334544da093b5c208048ee41ce6bf8f1efd4b75993795e"
+  },
+  "bda2e480a958c6bdf923": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c114%2c%e4%b8%8a%2c263%2c20261008%2c1&ot=in",
+    "jid": "KSHV,114,上,263,20261008,1",
+    "court": "KSH",
+    "kind": "上",
+    "year": 114,
+    "sha256": "5c2a8a36e34b120a38a01e9e4661fa0c3c8b5b24f63bc5c993ca973a7b3d384f"
+  },
+  "bdecd18f9018634d3203": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c114%2c%e8%a8%b4%2c178%2c20261127%2c2&ot=in",
+    "jid": "PCDV,114,訴,178,20261127,2",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "e8af66dec2deb1837eaff97af94a7994d86ad0b79e15708bb09af80c3da5a3a9"
+  },
+  "be2b6e379563d529d867": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c112%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c49%2c20250917%2c4&ot=in",
+    "jid": "IPCV,112,民著訴,49,20250917,4",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 112,
+    "sha256": "365d245c284f9bc40759d85107922af17e3e01f1ffff0765c25d93338b77021e"
+  },
+  "bf1d503389269e23d7b1": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c100%2c%e4%b8%8a%e6%98%93%2c444%2c20130430%2c1&ot=in",
+    "jid": "TCHV,100,上易,444,20130430,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 100,
+    "sha256": "d52255a85acbee84d0f69d8d49315f7436b9b55005737e0e1f18a0b3995e6186"
+  },
+  "bf8515d2c38d2aef0123": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c105%2c%e8%a8%b4%2c383%2c20210305%2c1&ot=in",
+    "jid": "TNDV,105,訴,383,20210305,1",
+    "court": "TND",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "c0f029f9df8bf043e233f0fa83da475155174d77169fa51045f1141b86f499dd"
+  },
+  "c0780a0e7e339f1b78ec": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c109%2c%e4%b8%8a%e6%98%93%2c262%2c20230111%2c3&ot=in",
+    "jid": "TCHV,109,上易,262,20230111,3",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 109,
+    "sha256": "ebe29fb83881efdffce3eae37fdaf61f14636f3759e8dfad9a572e6e28d7e3b0"
+  },
+  "c1483892748a6aa9421d": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c114%2c%e5%8f%b0%e4%b8%8a%2c513%2c20260923%2c1&ot=in",
+    "jid": "TPSV,114,台上,513,20260923,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 114,
+    "sha256": "1de4b077e4d691159cf16c7a62fc34c0157bbaed6ff3670291c482fd38062166"
+  },
+  "c15f23e2eee89c4d37ef": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c100%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c29%2c20150707%2c2&ot=in",
+    "jid": "IPCV,100,民著訴,29,20150707,2",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 100,
+    "sha256": "272a371871b702757cac5fc601711f8012c9e77605e123c4b687a39744949eb3"
+  },
+  "c187900fd7977326f9fb": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c114%2c%e8%a8%b4%2c1884%2c20261127%2c2&ot=in",
+    "jid": "TNDV,114,訴,1884,20261127,2",
+    "court": "TND",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "2467c4b61c7f6703f11423fb75512e5d081fcf730da2560a06f1117d5d43f825"
+  },
+  "c2169b66319a1a2a0d90": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c109%2c%e5%8f%b0%e4%b8%8a%2c2787%2c20220818%2c1&ot=in",
+    "jid": "TPSV,109,台上,2787,20220818,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 109,
+    "sha256": "53663e81d151a7e791eb06c129a530179c2ea281595050b285cb4a1ec25469a2"
+  },
+  "c220a5f992a008fa5b53": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c114%2c%e5%8b%9e%e4%b8%8a%2c52%2c20261124%2c3&ot=in",
+    "jid": "TPHV,114,勞上,52,20261124,3",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 114,
+    "sha256": "f07efb0fc149e3bec2cce2920bcf8f9b76169a4966b31066db11ce9f1ffebe7c"
+  },
+  "c2431c2b0c2300e611b6": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c112%2c%e8%a8%b4%2c14%2c20250811%2c4&ot=in",
+    "jid": "HLDV,112,訴,14,20250811,4",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "c35c0e942495c141fed33f663cf27f77fc5c56b5f9747fca60d2988fa72ac755"
+  },
+  "c28e8808f39985393df7": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c109%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c68%2c20220927%2c2&ot=in",
+    "jid": "IPCV,109,民著訴,68,20220927,2",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 109,
+    "sha256": "5933fb197cffa18fcebf00d0aac5d1e62b71f709419ac113f8bbab83c94c18b1"
+  },
+  "c2dece1ca23c1cf47a4e": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c105%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c31%2c20200504%2c3&ot=in",
+    "jid": "IPCV,105,民著訴,31,20200504,3",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 105,
+    "sha256": "4ef57cfc64ec2a7166959cf8ad8408f7f4afdefc41e3a887687dcbd67dab7f48"
+  },
+  "c30c3f8e584d44b54713": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c114%2c%e4%b8%8a%2c214%2c20260831%2c1&ot=in",
+    "jid": "KSHV,114,上,214,20260831,1",
+    "court": "KSH",
+    "kind": "上",
+    "year": 114,
+    "sha256": "5066b3412f0af0b2f019211c020b3ebce4309ec1973dce997772c4a48b148373"
+  },
+  "c317ad1bb1b30c01b9cf": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c109%2c%e8%a8%b4%2c181%2c20221213%2c1&ot=in",
+    "jid": "HLDV,109,訴,181,20221213,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "9a22105d979ce1431b58c28e1cacb77169078c4404eb2d30fb90aa57af0a48c9"
+  },
+  "c3c9922363d22aa8910f": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c109%2c%e4%b8%8a%2c151%2c20240729%2c3&ot=in",
+    "jid": "KSHV,109,上,151,20240729,3",
+    "court": "KSH",
+    "kind": "上",
+    "year": 109,
+    "sha256": "466472411b431fcc65389780b701bdc86a85bf689a955dc2cb02912ea16e9de7"
+  },
+  "c472af41fc463770d281": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c114%2c%e8%a8%b4%2c1269%2c20261127%2c2&ot=in",
+    "jid": "TCDV,114,訴,1269,20261127,2",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "534fa3ecb6a65ae6e2d67da824c811fab4f6b3399a1a7dbba892ca42ab527c5e"
+  },
+  "c480a7ba09678adeb5e7": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c112%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c74%2c20250120%2c2&ot=in",
+    "jid": "IPCV,112,民著訴,74,20250120,2",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 112,
+    "sha256": "f1f0e56d01cb837d8eae8f7c09bcd30fe1f2843394195042691996962699418a"
+  },
+  "c4beb665016de4dc1e73": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c105%2c%e8%a8%b4%2c3514%2c20220225%2c7&ot=in",
+    "jid": "TCDV,105,訴,3514,20220225,7",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "ecbd13122458ab6e6d9784530b42b14d5afbed70ffc0f4f526d10960550bde65"
+  },
+  "c5e7faaed6551b3cf6f7": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c114%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c83%2c20260529%2c1&ot=in",
+    "jid": "IPCV,114,民著訴,83,20260529,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 114,
+    "sha256": "308f24d43208a6c2179aa46afc51c0e8ae2e9fbcc7763f2b85f4ec126df3b438"
+  },
+  "c6d74785d04cc2a7850d": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c105%2c%e8%a8%b4%2c975%2c20240620%2c7&ot=in",
+    "jid": "TPDV,105,訴,975,20240620,7",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "78c5c044103ef189cccbb177730eda2408c074794b11a85bdf6a2b31ddd489aa"
+  },
+  "c7030ecab46b44e43bb4": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c114%2c%e8%a8%b4%2c1198%2c20261130%2c1&ot=in",
+    "jid": "TNDV,114,訴,1198,20261130,1",
+    "court": "TND",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "e35b0f87f8fcb10fa4d246f4bac3ee36467e80e771a09989d53f2f3ad802f264"
+  },
+  "c832c16b6f3a051e61cf": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c109%2c%e8%a8%b4%2c2893%2c20260109%2c2&ot=in",
+    "jid": "PCDV,109,訴,2893,20260109,2",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "1abf45a8c22e8b86037f469622010a0a7ae45736768761bee6d58c994691ca87"
+  },
+  "c851a8aac7faafc96894": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c114%2c%e4%b8%8a%e6%98%93%2c47%2c20261104%2c1&ot=in",
+    "jid": "TCHV,114,上易,47,20261104,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 114,
+    "sha256": "d5728cb2c9b68d9affb25bb90fe2a2218ee1c73140acf1eeb8324462d9439bb8"
+  },
+  "c885a1100889bbaad101": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c109%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c65%2c20211228%2c2&ot=in",
+    "jid": "IPCV,109,民著訴,65,20211228,2",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 109,
+    "sha256": "fc35e2ec7ff1126f48b3a5ccc33452ead27ea16711829458cb19261dd9de0993"
+  },
+  "c9351eb2d0eaf86e7890": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c100%2c%e8%a8%b4%2c4163%2c20161104%2c2&ot=in",
+    "jid": "TPDV,100,訴,4163,20161104,2",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "6f0b02795e5323bfb51699ec5f3a2ccdc951997cbbe46e857065376e00ff97d3"
+  },
+  "ca19d3fde8ae03932d6c": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c109%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c101%2c20211026%2c1&ot=in",
+    "jid": "IPCV,109,民著訴,101,20211026,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 109,
+    "sha256": "b38d9fc332de1849762485596281ae08d870a24ceb9a59963a9f31797492d818"
+  },
+  "cabeec72596dc639a82b": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c105%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c48%2c20171124%2c1&ot=in",
+    "jid": "IPCV,105,民著訴,48,20171124,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 105,
+    "sha256": "9373474524a41f06fc97d41ae2a60ed6099ffe7cc047ad58266d33cdf5e64ae6"
+  },
+  "cb1d2192a690d70d0c38": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c114%2c%e8%a8%b4%2c6548%2c20261130%2c1&ot=in",
+    "jid": "TPDV,114,訴,6548,20261130,1",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "6aa8310df29e186996703274cc4075c8461d159dec7a54b91c27785d0af90696"
+  },
+  "cb3a7e8befa7ddf15e1e": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c109%2c%e4%b8%8a%e6%98%93%2c462%2c20220921%2c1&ot=in",
+    "jid": "TCHV,109,上易,462,20220921,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 109,
+    "sha256": "f5f83cdf0d83a465b82da118f466f56ccf672694703dd05d997aaa4cc9eeaf78"
+  },
+  "cb6eb6c74ca8378c71f8": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c114%2c%e8%a8%b4%2c211%2c20260630%2c1&ot=in",
+    "jid": "HLDV,114,訴,211,20260630,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "2c39728e91adc35eb3b2f82af8d35d68f9937a04539a9a2b6146c18c1803204c"
+  },
+  "cc61ac09ad63624b7fdc": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c109%2c%e5%8f%b0%e4%b8%8a%2c2292%2c20220818%2c1&ot=in",
+    "jid": "TPSV,109,台上,2292,20220818,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 109,
+    "sha256": "9aa7c04b8a69ed8e15f3cc940646b6095bf6d3ff5d1e6d38cd3d78c690f91d81"
+  },
+  "cc69a57ac1aa6bf907ca": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c114%2c%e8%a8%b4%2c1286%2c20261130%2c1&ot=in",
+    "jid": "TNDV,114,訴,1286,20261130,1",
+    "court": "TND",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "cd52ea356649f3b059ace65352405aea0e78c48c7a49820cc28356fbaf57e52d"
+  },
+  "ccd154b4522d36a2e116": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c100%2c%e8%a8%b4%2c1165%2c20161130%2c4&ot=in",
+    "jid": "KSDV,100,訴,1165,20161130,4",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "ce03f75555917d2e790df0af5f5583f62cee6f6499bbb1292819a45d575b433b"
+  },
+  "ce63cf783cc7f781def4": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c112%2c%e8%a8%b4%2c98%2c20260529%2c1&ot=in",
+    "jid": "HLDV,112,訴,98,20260529,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "cfa0b2e94ecbf2d7920cb2d0a319d465dfb311a08a3496d2fe0f2ffe1c6bc8ad"
+  },
+  "ce6e9a76e2bab49331df": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c114%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c77%2c20261124%2c1&ot=in",
+    "jid": "IPCV,114,民著訴,77,20261124,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 114,
+    "sha256": "5d8917c0e1bfc9dc41a5672a60e2fc7a9162793a671ffeef25406321999db8a2"
+  },
+  "ce82b4f9ecd41f65cdd0": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c100%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c11%2c20131030%2c1&ot=in",
+    "jid": "IPCV,100,民著訴,11,20131030,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 100,
+    "sha256": "790be1a0a44f982cd1458974c0ff098f2f55eb84a8e1f7b620da109bf7df2f9b"
+  },
+  "ce91791e2b87ebcbf896": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c100%2c%e4%b8%8a%2c215%2c20131031%2c4&ot=in",
+    "jid": "KSHV,100,上,215,20131031,4",
+    "court": "KSH",
+    "kind": "上",
+    "year": 100,
+    "sha256": "f0f344eafe7244ef6e20c9f68183151b9476a90fccf32f3e88ebd97629d0975b"
+  },
+  "cf0253a66fddcb6560d1": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c105%2c%e8%a8%b4%2c1184%2c20240730%2c3&ot=in",
+    "jid": "PCDV,105,訴,1184,20240730,3",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "099873be84a2f41648ae67f13bb2e8d9c91e062cb3fee1ae39ed0fe9dcac25c9"
+  },
+  "cf8ae4f6c992c868107d": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c105%2c%e8%a8%b4%2c2743%2c20200731%2c3&ot=in",
+    "jid": "PCDV,105,訴,2743,20200731,3",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "b31949f4a93b83323ea410f75927e7e2b87393377714aa0653c7638dc21dceb5"
+  },
+  "cfdb2b9d3a1e12963a41": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c105%2c%e8%a8%b4%2c3032%2c20201231%2c4&ot=in",
+    "jid": "TCDV,105,訴,3032,20201231,4",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "525d83262212351045b2af9ebd8549033f1d7ebe15b5b886721eddd90d9305b5"
+  },
+  "d047317812bba76d6133": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c109%2c%e5%8b%9e%e4%b8%8a%2c167%2c20240827%2c1&ot=in",
+    "jid": "TPHV,109,勞上,167,20240827,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 109,
+    "sha256": "9234dc6cb863b372609707dff6e1c40f58a221bb4ab7f46fca7005f0baa112bd"
+  },
+  "d06165cbe37dc74702b1": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c114%2c%e5%8b%9e%e4%b8%8a%2c106%2c20261013%2c1&ot=in",
+    "jid": "TPHV,114,勞上,106,20261013,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 114,
+    "sha256": "16c390af88b10419bfdff37a0534b910e140204990f26f5e24c29c86bbc89758"
+  },
+  "d0f0623dfa0713a733d8": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c112%2c%e8%a8%b4%2c739%2c20260826%2c3&ot=in",
+    "jid": "TCDV,112,訴,739,20260826,3",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "b657123973c9ac1c42c937da12c892288cfdbc6cf6a872637e0d96fd48eea34d"
+  },
+  "d1feb1633818a372ca7c": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c114%2c%e4%b8%8a%e6%98%93%2c192%2c20261117%2c1&ot=in",
+    "jid": "TCHV,114,上易,192,20261117,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 114,
+    "sha256": "7e86b1dc31e07db30881af02128815fcb10c3ab6c3ada01590ff15e416d0bd7b"
+  },
+  "d2ce7f71d62fdfdb977f": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c109%2c%e4%b8%8a%e6%98%93%2c264%2c20221129%2c4&ot=in",
+    "jid": "TCHV,109,上易,264,20221129,4",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 109,
+    "sha256": "307db16769dfc037abbaa41588b230a6c60acd0c0473258b7666d7fc3a540ac2"
+  },
+  "d300fa50ff525e9560a1": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c105%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c51%2c20170908%2c1&ot=in",
+    "jid": "IPCV,105,民著訴,51,20170908,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 105,
+    "sha256": "aab771323c2ee6b46d24fcee5c4fe1fad487afb828c2d104d2ffbd4e91845410"
+  },
+  "d35218ba46cd41e23fb1": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c114%2c%e8%a8%b4%2c50%2c20260720%2c1&ot=in",
+    "jid": "HLDV,114,訴,50,20260720,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "34bc9cb1b7ff15cba864c10fc8537edab60051f061c2a5595790ee5bacde599d"
+  },
+  "d361e8ca82449792150f": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c100%2c%e4%b8%8a%2c474%2c20150513%2c3&ot=in",
+    "jid": "TPHV,100,上,474,20150513,3",
+    "court": "TPH",
+    "kind": "上",
+    "year": 100,
+    "sha256": "062e8af9f5e8368ceb45a41fc63cd143b34ca445d9b4933e7cc92c963bfa45b1"
+  },
+  "d41c0f46a18292b40514": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c114%2c%e5%8f%b0%e4%b8%8a%2c1915%2c20261112%2c1&ot=in",
+    "jid": "TPSV,114,台上,1915,20261112,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 114,
+    "sha256": "7629575b5b718531b984c6b2d505e0ae445bc383a58515cbd904f05efb349e53"
+  },
+  "d4ee64f4a509beb83d06": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c112%2c%e4%b8%8a%2c289%2c20251209%2c1&ot=in",
+    "jid": "KSHV,112,上,289,20251209,1",
+    "court": "KSH",
+    "kind": "上",
+    "year": 112,
+    "sha256": "8e2018097bfcdbc385a53bfd080fd926a3eb45ae82f73f7ce52dac9db96588d3"
+  },
+  "d5a68172fd11efa266d8": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c114%2c%e5%8b%9e%e4%b8%8a%2c159%2c20261201%2c1&ot=in",
+    "jid": "TPHV,114,勞上,159,20261201,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 114,
+    "sha256": "d9d60590e393793f9c7b523caa89caf96ee0ab5a614377b84bb6e9a95adca874"
+  },
+  "d5bb59eaeec0bd9a11a8": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c114%2c%e8%a8%b4%2c6609%2c20261204%2c2&ot=in",
+    "jid": "TPDV,114,訴,6609,20261204,2",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "9dea7b1e92fb4dd275ec07cd621c53271cb236911b744b8b3ea54cbc392cf2b4"
+  },
+  "d5d074f77d3f4dbaf78a": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPDV%2c114%2c%e8%a8%b4%2c7015%2c20261130%2c2&ot=in",
+    "jid": "TPDV,114,訴,7015,20261130,2",
+    "court": "TPD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "71616c07f6fad38603bae0e7a9e7a13327cb92b69cc27d5dca8df6bafc637042"
+  },
+  "d614b473d2680021176b": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c112%2c%e4%b8%8a%e6%98%93%2c511%2c20251230%2c2&ot=in",
+    "jid": "TCHV,112,上易,511,20251230,2",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 112,
+    "sha256": "054af7daac22118189ad4620b1855f0045bdf930215b6c5b153643366d9dfd35"
+  },
+  "d622ade192e66071608b": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c105%2c%e4%b8%8a%e6%98%93%2c392%2c20180807%2c1&ot=in",
+    "jid": "TCHV,105,上易,392,20180807,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 105,
+    "sha256": "7590b4c3746d11501eaffc05e72d0402870b1ac5548b0cb46a49a8470336e2d1"
+  },
+  "d62b9654dc72769b18f6": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c114%2c%e8%a8%b4%2c3541%2c20261127%2c1&ot=in",
+    "jid": "PCDV,114,訴,3541,20261127,1",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "d4402515a3b26554fec75aec200e93f3fdafc60ae178fa69122e4ca371235447"
+  },
+  "d64d87347002c6b7eb56": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c112%2c%e5%8f%b0%e4%b8%8a%2c519%2c20250527%2c1&ot=in",
+    "jid": "TPSV,112,台上,519,20250527,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 112,
+    "sha256": "c3bb547e8f033df76061eb65ed172522dc2182047b4a051d65e6879bb536e044"
+  },
+  "d6b5359b76a431bf3acc": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c109%2c%e4%b8%8a%2c145%2c20241004%2c3&ot=in",
+    "jid": "KSHV,109,上,145,20241004,3",
+    "court": "KSH",
+    "kind": "上",
+    "year": 109,
+    "sha256": "bd64cd8e8a9a6f249eba1cee70bb17dfb4bb28875a367319a441c80c234b806d"
+  },
+  "d6f47e05d97f45d1bf56": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c100%2c%e4%b8%8a%2c326%2c20160726%2c1&ot=in",
+    "jid": "TPHV,100,上,326,20160726,1",
+    "court": "TPH",
+    "kind": "上",
+    "year": 100,
+    "sha256": "26283dcb6a54d7734e2dc2fcbd3036861413a2661fdc192234ee29c473dd97ad"
+  },
+  "d91ed2b329529bd1fe83": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c114%2c%e8%a8%b4%2c3341%2c20261126%2c2&ot=in",
+    "jid": "PCDV,114,訴,3341,20261126,2",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "3e060b0ab003cfbc1b690d42c709f4d9b165d6182333f5c2261844c23758fa1f"
+  },
+  "da576fa587c8e0f5c9f7": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c112%2c%e4%b8%8a%2c173%2c20250910%2c2&ot=in",
+    "jid": "KSHV,112,上,173,20250910,2",
+    "court": "KSH",
+    "kind": "上",
+    "year": 112,
+    "sha256": "753ddccb484775b2471c2345280898e2c9d51bf74eae22f95c40198df626b5d7"
+  },
+  "dace5010f486d2f2a87c": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c105%2c%e8%a8%b4%2c2160%2c20191028%2c1&ot=in",
+    "jid": "KSDV,105,訴,2160,20191028,1",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "4aaac7c965af85e0be88a8487b20fd807efaed987c120ed38a18df1c3f1e7767"
+  },
+  "db118d9239267579f782": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c112%2c%e8%a8%b4%2c239%2c20251231%2c1&ot=in",
+    "jid": "HLDV,112,訴,239,20251231,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "3ec6a7b7848824ecddd4883c65fa8b796df7418357fb02e56f83474eb6cc5789"
+  },
+  "dea02451f6e66adce4e1": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c114%2c%e8%a8%b4%2c2926%2c20261130%2c2&ot=in",
+    "jid": "TCDV,114,訴,2926,20261130,2",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "6f453968f94e453e2491ca195fa7768fe118213af1536250b3582bc2c99e9046"
+  },
+  "df30fe0fbb5eca206b76": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c100%2c%e8%a8%b4%2c2444%2c20130828%2c2&ot=in",
+    "jid": "PCDV,100,訴,2444,20130828,2",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "0283ea31797b10aa25a0abdfbab0084edb97f26f5912db77fad1fdfbe5fce38d"
+  },
+  "e08911cf6fdf67b13c3b": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c114%2c%e8%a8%b4%2c2129%2c20261127%2c1&ot=in",
+    "jid": "TCDV,114,訴,2129,20261127,1",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "1b9932c130a8cae79f3356a552e1a79cdd6133e5d7d95220e8a1b4e6190d2e19"
+  },
+  "e08ecd620935b2a7b560": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c114%2c%e8%a8%b4%2c3473%2c20261204%2c2&ot=in",
+    "jid": "TCDV,114,訴,3473,20261204,2",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "7e86f11bd1ff066e68eb320c947e5329ede7a021506c9d460f30224b68449b94"
+  },
+  "e1b5a3add25d92c4fcd3": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c105%2c%e4%b8%8a%2c262%2c20181121%2c1&ot=in",
+    "jid": "KSHV,105,上,262,20181121,1",
+    "court": "KSH",
+    "kind": "上",
+    "year": 105,
+    "sha256": "1ec60f4e96d4e388405abaa746a799ec0767c99317d46e1a6c7561e5c3c17708"
+  },
+  "e23b2d3362aa817247b8": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c100%2c%e4%b8%8a%2c1095%2c20150930%2c1&ot=in",
+    "jid": "TPHV,100,上,1095,20150930,1",
+    "court": "TPH",
+    "kind": "上",
+    "year": 100,
+    "sha256": "021b3c5e1b2b1ab575344ffba8b005c8cd441c3977605500fabc692d3ceafbe9"
+  },
+  "e291c9822d76991653fa": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c109%2c%e4%b8%8a%2c332%2c20230719%2c2&ot=in",
+    "jid": "KSHV,109,上,332,20230719,2",
+    "court": "KSH",
+    "kind": "上",
+    "year": 109,
+    "sha256": "0af2a8ff5b4a8291e517602e59800e30b47b3fcb4d526225a6867db90df409fb"
+  },
+  "e2d7b4801cfadc030afe": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c100%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c63%2c20121108%2c1&ot=in",
+    "jid": "IPCV,100,民著訴,63,20121108,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 100,
+    "sha256": "2a29e6e733790c8043557c6fd4e2d643827d31955b8d20bc9708a89c73d1e0a6"
+  },
+  "e321cfc07a8a29c0f514": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c109%2c%e5%8f%b0%e4%b8%8a%2c2186%2c20221013%2c1&ot=in",
+    "jid": "TPSV,109,台上,2186,20221013,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 109,
+    "sha256": "504619bad436c6d1b804c632c3c910f20c38748fac22f017acf673b4c74b3ffb"
+  },
+  "e3b7b8ea04408e69a383": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c109%2c%e8%a8%b4%2c1727%2c20240819%2c1&ot=in",
+    "jid": "TNDV,109,訴,1727,20240819,1",
+    "court": "TND",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "fa3a66829bd1c58c41796a103256eae95c32ebb4cc83ba43be5d4665848d8be1"
+  },
+  "e48b000e42e44a1bf67d": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c114%2c%e8%a8%b4%2c57%2c20260626%2c1&ot=in",
+    "jid": "HLDV,114,訴,57,20260626,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "f4383ba697ab83362ad17e5bfc508d91cb3fb775dccfad6b62f4eb0224eabe3e"
+  },
+  "e4b99b7935ebb9b8e916": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c100%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c42%2c20130110%2c1&ot=in",
+    "jid": "IPCV,100,民著訴,42,20130110,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 100,
+    "sha256": "7456dde2be69b869de582e0d318da6823241715b96a76ff03535c33215468085"
+  },
+  "e59d40d62beb4e189f5e": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c114%2c%e8%a8%b4%2c2083%2c20261127%2c1&ot=in",
+    "jid": "TNDV,114,訴,2083,20261127,1",
+    "court": "TND",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "749f872c7f38c288de0fd464dfd80249d7adbe3ef1373068ce1b321bb85275e4"
+  },
+  "e5ecf14634b65abe7725": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c114%2c%e8%a8%b4%2c104%2c20260724%2c6&ot=in",
+    "jid": "HLDV,114,訴,104,20260724,6",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "94f62d07225597fc6e09fc9ed3507d342eaccd266a1390098ac02544fcc85245"
+  },
+  "e60dc37e8f04fdf63e5b": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c109%2c%e8%a8%b4%2c3025%2c20250207%2c1&ot=in",
+    "jid": "TCDV,109,訴,3025,20250207,1",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "89e65e65bb1680b5b85ad0867171877991c232cfa9775e0fa85417261faec47b"
+  },
+  "e63f89a1a649fccb992a": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c109%2c%e5%8f%b0%e4%b8%8a%2c2482%2c20220829%2c1&ot=in",
+    "jid": "TPSV,109,台上,2482,20220829,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 109,
+    "sha256": "3d5c63bfc0b65363908737ae94fb273e84bd422d1b926965ec8ed8324841dcf5"
+  },
+  "e667485dbb064de9c603": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c114%2c%e4%b8%8a%2c571%2c20261124%2c1&ot=in",
+    "jid": "TPHV,114,上,571,20261124,1",
+    "court": "TPH",
+    "kind": "上",
+    "year": 114,
+    "sha256": "4bbfe96a02fbed0d6a1a462682e29b3310135c934a6aa58b4794007068af508f"
+  },
+  "e6ed7e6b35de5f999786": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c105%2c%e8%a8%b4%2c1173%2c20201016%2c2&ot=in",
+    "jid": "TNDV,105,訴,1173,20201016,2",
+    "court": "TND",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "446f342b88fdd413658bb569d11f36b1847c836024a069465774645662b41504"
+  },
+  "e7249f812eba05cc6643": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c112%2c%e5%8f%b0%e4%b8%8a%2c538%2c20250611%2c1&ot=in",
+    "jid": "TPSV,112,台上,538,20250611,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 112,
+    "sha256": "1bb639c6d56b55bb0c3405fd4049b5b590c9ac0ec4afce8e5cfbfed26e18b59a"
+  },
+  "e7fa9afcfb0bbb6419ca": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c112%2c%e5%8b%9e%e4%b8%8a%2c101%2c20241210%2c1&ot=in",
+    "jid": "TPHV,112,勞上,101,20241210,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 112,
+    "sha256": "ab4767adfeebf52524ccaa968911663a12f217a94c30e477cd149c7d2db52f6b"
+  },
+  "e853b3db33966fbfe11a": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c114%2c%e8%a8%b4%2c771%2c20261126%2c1&ot=in",
+    "jid": "KSDV,114,訴,771,20261126,1",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "466e89bf6dc71ed4e271e0860885f25f7b19b1ddb47ca32b05d8c2c591baad2a"
+  },
+  "e8601b5ef7b821319067": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c100%2c%e5%8b%9e%e4%b8%8a%2c19%2c20130326%2c3&ot=in",
+    "jid": "TPHV,100,勞上,19,20130326,3",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 100,
+    "sha256": "a5cf8fe364588f8101743a02d8f265478e6413a87fe72fdb59fab148aecf47bc"
+  },
+  "e8c539f5bd3cc0397c4a": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c100%2c%e5%8f%b0%e4%b8%8a%2c2285%2c20111229&ot=in",
+    "jid": "TPSV,100,台上,2285,20111229",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 100,
+    "sha256": "0caf760d268960f57f8b8d426f608204dc9c58212230d2ecac93148b626606e5"
+  },
+  "e924b1cf8a5250f7179f": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c100%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c55%2c20120926%2c1&ot=in",
+    "jid": "IPCV,100,民著訴,55,20120926,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 100,
+    "sha256": "0ab09b9c613c4e591bc2a17b0ea1a8d2c5aed7e4d765037c509e2fd32f2033c1"
+  },
+  "e94f28a5ebe4c2e27b63": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c105%2c%e4%b8%8a%2c1279%2c20200818%2c1&ot=in",
+    "jid": "TPHV,105,上,1279,20200818,1",
+    "court": "TPH",
+    "kind": "上",
+    "year": 105,
+    "sha256": "9821a90c9df7b754004de7ebca0298e91dca7757b39c1b0aab7c214c92b73279"
+  },
+  "ea0b7d3f892354e25354": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c105%2c%e8%a8%b4%2c337%2c20180426%2c1&ot=in",
+    "jid": "HLDV,105,訴,337,20180426,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "48d949c7a2dc5165ce3ab1cc62fa6ab77b9e1240c1facd4f1927309c1087babc"
+  },
+  "ea35f6d7d338692d54a3": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c105%2c%e4%b8%8a%e6%98%93%2c59%2c20190628%2c1&ot=in",
+    "jid": "TCHV,105,上易,59,20190628,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 105,
+    "sha256": "31a922bbfaa9972dfc53ce15888a369c71d6ada7881cba6624284eec0525e24c"
+  },
+  "ead45ba64ab05c2a19cd": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c114%2c%e8%a8%b4%2c1699%2c20261126%2c1&ot=in",
+    "jid": "KSDV,114,訴,1699,20261126,1",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "08caabfed45b4086665b0a85f5aa49acc395e0f0fce082f67c3bef58723ea0cc"
+  },
+  "ec676c74545631e56465": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c105%2c%e4%b8%8a%2c338%2c20181023%2c1&ot=in",
+    "jid": "KSHV,105,上,338,20181023,1",
+    "court": "KSH",
+    "kind": "上",
+    "year": 105,
+    "sha256": "1969dfd338c909981109a759ad180f262275c636f13ba368d909d93c9277a1f0"
+  },
+  "ecc4c959fd36baca09b0": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c112%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c23%2c20250331%2c1&ot=in",
+    "jid": "IPCV,112,民著訴,23,20250331,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 112,
+    "sha256": "88f7f94d723c0e03fda194acc53ee0a614d5c6241498a74e87501609081ed5f1"
+  },
+  "ee78f246629f2bc0c38c": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c105%2c%e4%b8%8a%e6%98%93%2c404%2c20180612%2c1&ot=in",
+    "jid": "TCHV,105,上易,404,20180612,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 105,
+    "sha256": "2411b073e6ef9afa6c620d8c4b8ac39bc402059d322479d08302704fef24a6fb"
+  },
+  "ef3952cf9e15e76a3e03": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c112%2c%e4%b8%8a%2c249%2c20260831%2c1&ot=in",
+    "jid": "TPHV,112,上,249,20260831,1",
+    "court": "TPH",
+    "kind": "上",
+    "year": 112,
+    "sha256": "bde9b6f836a54bc4c8141bf03c1d0f32d06aea72540e26aa884f055f4347f63e"
+  },
+  "ef522868e98c300d9040": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c105%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c44%2c20180209%2c1&ot=in",
+    "jid": "IPCV,105,民著訴,44,20180209,1",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 105,
+    "sha256": "0a8b4c58188a10847b5dae3bcc6a4e13bb9f0bc2ca81855710fa427a719ff5c4"
+  },
+  "efbd72d278be2e3746ea": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c109%2c%e5%8f%b0%e4%b8%8a%2c484%2c20221222%2c1&ot=in",
+    "jid": "TPSV,109,台上,484,20221222,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 109,
+    "sha256": "340b976cdf9e5cca1629a4d00afc98fd6f8a40cae254035f510b258844e60d5b"
+  },
+  "f09808d7c801a663d7ca": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c109%2c%e8%a8%b4%2c385%2c20220907%2c2&ot=in",
+    "jid": "HLDV,109,訴,385,20220907,2",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "a824820447574f2f5932533e312bc7a00321f578a9835fe6d3d9e7b3fe6b6afb"
+  },
+  "f1c67928a75c391a529e": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c112%2c%e8%a8%b4%2c121%2c20260806%2c2&ot=in",
+    "jid": "KSDV,112,訴,121,20260806,2",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "6a3f4a5c208d7187750e8d2d58c8a2b18e6de3ac1a9258e23209eb7280e872cd"
+  },
+  "f22b92e2387efbee1f9b": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c109%2c%e8%a8%b4%2c1511%2c20231106%2c1&ot=in",
+    "jid": "KSDV,109,訴,1511,20231106,1",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "6ceec309a7b1f06a9c08a4efc5f6e9b00e43afcb09af15fc4f17be9c935b2e90"
+  },
+  "f339eee6034a991d6dae": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c100%2c%e8%a8%b4%2c267%2c20131213%2c1&ot=in",
+    "jid": "HLDV,100,訴,267,20131213,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "53fbcdb4f3acfc3194b5ebbf477d5f4d912d3f1dde6b881f958d8ea42fa1a8c5"
+  },
+  "f36fc67f27dae70cc952": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c100%2c%e8%a8%b4%2c168%2c20121116%2c1&ot=in",
+    "jid": "HLDV,100,訴,168,20121116,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "45222c4651f011737b4f3b443230bcabdc0d974609072f78b5e1d54c2c839240"
+  },
+  "f432f3a527d5ae243ca8": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c114%2c%e5%8b%9e%e4%b8%8a%2c59%2c20261104%2c1&ot=in",
+    "jid": "TPHV,114,勞上,59,20261104,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 114,
+    "sha256": "4e0e49fc57a97ff548c342b3e1a4f037762cdc099ae44c603795e7ac909d682b"
+  },
+  "f43df20fbfb378236760": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c109%2c%e8%a8%b4%2c716%2c20251114%2c2&ot=in",
+    "jid": "TNDV,109,訴,716,20251114,2",
+    "court": "TND",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "41a7a01e4fd88fb8f2686826974372b67b116e09d305be5202b6a0804599f239"
+  },
+  "f4f9aa8ec239bc3b110a": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c114%2c%e4%b8%8a%e6%98%93%2c509%2c20260923%2c1&ot=in",
+    "jid": "TCHV,114,上易,509,20260923,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 114,
+    "sha256": "7dedf3074e7f6e30c36148ae4f889992b57cf0086885d2ed7e2d539a147361ac"
+  },
+  "f5663737974d75a5a44f": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c112%2c%e8%a8%b4%2c1677%2c20260918%2c3&ot=in",
+    "jid": "TNDV,112,訴,1677,20260918,3",
+    "court": "TND",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "0a790df64044d4643c196d8d03eeb3d6a241d7d5250951418a4ee0c9d4491cef"
+  },
+  "f5c624a1b4d56173f923": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c109%2c%e5%8b%9e%e4%b8%8a%2c190%2c20230328%2c1&ot=in",
+    "jid": "TPHV,109,勞上,190,20230328,1",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 109,
+    "sha256": "bf58ddc469a54f86528e2a1e341bd8c70e7c5d59d060e9c34510291a25bfec3c"
+  },
+  "f5d62a5ecfa156415dcb": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c100%2c%e4%b8%8a%2c814%2c20150513%2c2&ot=in",
+    "jid": "TPHV,100,上,814,20150513,2",
+    "court": "TPH",
+    "kind": "上",
+    "year": 100,
+    "sha256": "f505a3b2ec68429ffe65146212d00051391ace45f4db97c0a2ae826890265a2a"
+  },
+  "f6d80ce705afff0b947a": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c100%2c%e4%b8%8a%2c213%2c20130717%2c1&ot=in",
+    "jid": "KSHV,100,上,213,20130717,1",
+    "court": "KSH",
+    "kind": "上",
+    "year": 100,
+    "sha256": "7b17191f6ede5a811a24dc6e6db46c70cdf788a6e2ac45201c36a4e640339552"
+  },
+  "f83b18cb6486dd23d7ef": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TNDV%2c105%2c%e8%a8%b4%2c1898%2c20211025%2c4&ot=in",
+    "jid": "TNDV,105,訴,1898,20211025,4",
+    "court": "TND",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "aac0cd06ab4b5cb354ab81eaaf15a33f72ee17f8344b1ad86924881e8608ef3c"
+  },
+  "f8b176d5d05fd2a4204f": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c114%2c%e4%b8%8a%2c248%2c20260902%2c2&ot=in",
+    "jid": "KSHV,114,上,248,20260902,2",
+    "court": "KSH",
+    "kind": "上",
+    "year": 114,
+    "sha256": "7b0b4a36691fbcad9a7f6c0555e3b09c22eecdd7779987f4b4e3d062f55d4266"
+  },
+  "f8bd6d3aa42a66d4243b": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c105%2c%e4%b8%8a%2c318%2c20181023%2c1&ot=in",
+    "jid": "KSHV,105,上,318,20181023,1",
+    "court": "KSH",
+    "kind": "上",
+    "year": 105,
+    "sha256": "fd149d4d5812566a74821ab2e59ac5513025b6263ba91c0b8dec1ce5c9db3efd"
+  },
+  "f8be8c2c1667134b2f64": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c114%2c%e8%a8%b4%2c220%2c20260930%2c1&ot=in",
+    "jid": "HLDV,114,訴,220,20260930,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "615338905e4ec6c9c1613502af97ac38b7418ed7345c56ccb5a3a8049be93075"
+  },
+  "f8c9c348f314ae702f66": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c114%2c%e4%b8%8a%e6%98%93%2c120%2c20261201%2c1&ot=in",
+    "jid": "TCHV,114,上易,120,20261201,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 114,
+    "sha256": "df59698ab2878d807680e238ad493567701d0051c730e03481e29522eb182f9e"
+  },
+  "f8fc3d711786bea52073": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHV%2c112%2c%e4%b8%8a%e6%98%93%2c338%2c20250724%2c1&ot=in",
+    "jid": "TCHV,112,上易,338,20250724,1",
+    "court": "TCH",
+    "kind": "上易",
+    "year": 112,
+    "sha256": "2458eaf70b0ed7c7ca80a24f2105a37d6f626e420a5a1b7b608bb5dfedc8804a"
+  },
+  "f9457805feaf9f0ac0b2": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c105%2c%e8%a8%b4%2c83%2c20171117%2c2&ot=in",
+    "jid": "HLDV,105,訴,83,20171117,2",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 105,
+    "sha256": "b4910eee1bbec9e2e8eb0642165249237fe4dcac3a9c602c1cac0e75ebda66b1"
+  },
+  "f9a3a916192bdb2af59a": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2c109%2c%e5%8f%b0%e4%b8%8a%2c3155%2c20220721%2c1&ot=in",
+    "jid": "TPSV,109,台上,3155,20220721,1",
+    "court": "TPS",
+    "kind": "台上",
+    "year": 109,
+    "sha256": "6e9fde76471da651c4f2341d9599519e2d93d7a1498a551854b75a02b8a6856d"
+  },
+  "f9be3e81591d0172fdaa": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c109%2c%e8%a8%b4%2c1405%2c20231221%2c3&ot=in",
+    "jid": "KSDV,109,訴,1405,20231221,3",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 109,
+    "sha256": "513eed5487b7c887ce0900d8fd9cbca4fbb3299c59d72e55f1666a75a875fb2b"
+  },
+  "fac0f747c553c5168953": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=PCDV%2c114%2c%e8%a8%b4%2c1644%2c20261127%2c2&ot=in",
+    "jid": "PCDV,114,訴,1644,20261127,2",
+    "court": "PCD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "74ac45d5ca747cccf12a5d766a1abd76101f61bca9f66508a3f1d09db0b5f667"
+  },
+  "fb4326a0f0961b488ee5": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c112%2c%e8%a8%b4%2c345%2c20261126%2c2&ot=in",
+    "jid": "KSDV,112,訴,345,20261126,2",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 112,
+    "sha256": "bfa18b8c23cc2ed8fd6beb058afba1b131dc17553540d623b257c018927ccf07"
+  },
+  "fc52d6a1942b7d49e5b2": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c114%2c%e5%8b%9e%e4%b8%8a%2c73%2c20261020%2c2&ot=in",
+    "jid": "TPHV,114,勞上,73,20261020,2",
+    "court": "TPH",
+    "kind": "勞上",
+    "year": 114,
+    "sha256": "a11a3fc47fbb02d675a6052f8065066a5ee1c1bea71b002a7eb7548aeccb3bf9"
+  },
+  "fd557cf473b851ce2199": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDV%2c100%2c%e8%a8%b4%2c1479%2c20141117%2c1&ot=in",
+    "jid": "TCDV,100,訴,1479,20141117,1",
+    "court": "TCD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "6f6813d3be4a35a4e19d1ae2d5af416e7ad27ffc1143521df60aa5ff3f9639bd"
+  },
+  "fdaa3e20048e510de2a7": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c109%2c%e4%b8%8a%2c1220%2c20241126%2c2&ot=in",
+    "jid": "TPHV,109,上,1220,20241126,2",
+    "court": "TPH",
+    "kind": "上",
+    "year": 109,
+    "sha256": "4515ce3220a7c3ae391f8670dc47b091c1416af64697634b7533ac4f2b6a1cac"
+  },
+  "fe0d7e8869d3b10b43c0": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=HLDV%2c100%2c%e8%a8%b4%2c196%2c20121227%2c1&ot=in",
+    "jid": "HLDV,100,訴,196,20121227,1",
+    "court": "HLD",
+    "kind": "訴",
+    "year": 100,
+    "sha256": "2cbf735ef12ad685014f79cf1ae44c5390fe8f20238df1224f91d7b40b14ff5d"
+  },
+  "fe87495dcf41a5677659": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c114%2c%e4%b8%8a%2c246%2c20261130%2c2&ot=in",
+    "jid": "KSHV,114,上,246,20261130,2",
+    "court": "KSH",
+    "kind": "上",
+    "year": 114,
+    "sha256": "28a15252075d7f2a25e8a47416c1dfc3571e09ee46a7b52c1b8bc5d7e1cc2114"
+  },
+  "fe90e109c7c8a870d557": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2c114%2c%e4%b8%8a%2c258%2c20260911%2c1&ot=in",
+    "jid": "KSHV,114,上,258,20260911,1",
+    "court": "KSH",
+    "kind": "上",
+    "year": 114,
+    "sha256": "9dedfba18f370627ea41f760042fa4e3451b79443bbc654cdf685058bd122a97"
+  },
+  "fec41c728cdc1203366c": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2c114%2c%e4%b8%8a%2c472%2c20261124%2c1&ot=in",
+    "jid": "TPHV,114,上,472,20261124,1",
+    "court": "TPH",
+    "kind": "上",
+    "year": 114,
+    "sha256": "4a56df769701e61a009e8580ec85430695ebbd563ea741ffa3f72b19bab561b1"
+  },
+  "fefa343b06d0f4dd75a9": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=IPCV%2c100%2c%e6%b0%91%e8%91%97%e8%a8%b4%2c34%2c20130125%2c2&ot=in",
+    "jid": "IPCV,100,民著訴,34,20130125,2",
+    "court": "IPC",
+    "kind": "民著訴",
+    "year": 100,
+    "sha256": "f2c57aaf9f20492cce65a19cbb3b2e106f53e98c0d8cf16cc8a0ce6b98e64a34"
+  },
+  "4d28720f1b4a9547d694": {
+    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSDV%2c114%2c%e8%a8%b4%2c1765%2c20261127%2c1&ot=in",
+    "jid": "KSDV,114,訴,1765,20261127,1",
+    "court": "KSD",
+    "kind": "訴",
+    "year": 114,
+    "sha256": "d07cf5bc21af745c05d10853f4e0eed9b11431dc57153b862037211e022614d4"
+  }
+}

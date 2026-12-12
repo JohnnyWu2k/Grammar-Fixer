@@ -1,0 +1,18 @@
+[
+  {
+    "threshold": 1.1,
+    "clean": 129,
+    "extra": 188,
+    "hits": 8075,
+    "originals": 10000,
+    "errors": 9901
+  },
+  {
+    "threshold": 1.1,
+    "clean": 37,
+    "extra": 52,
+    "hits": 3446,
+    "originals": 4124,
+    "errors": 4124
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "counts": {
+    "train": 1879,
+    "test": 486
+  },
+  "documents": {
+    "train": 365,
+    "test": 98
+  },
+  "courts": {
+    "HLD": {
+      "train": 156,
+      "test": 46
+    },
+    "PCD": {
+      "train": 151,
+      "test": 60
+    },
+    "TPH": {
+      "test": 125,
+      "train": 366
+    },
+    "TCH": {
+      "train": 238,
+      "test": 31
+    },
+    "IPC": {
+      "train": 193,
+      "test": 53
+    },
+    "TPD": {
+      "train": 141,
+      "test": 15
+    },
+    "KSD": {
+      "train": 182,
+      "test": 10
+    },
+    "TND": {
+      "train": 106,
+      "test": 91
+    },
+    "TCD": {
+      "train": 138,
+      "test": 15
+    },
+    "KSH": {
+      "train": 110,
+      "test": 29
+    },
+    "TPS": {
+      "train": 98,
+      "test": 11
+    }
+  },
+  "years": {
+    "105": {
+      "train": 328,
+      "test": 97
+    },
+    "100": {
+      "train": 285,
+      "test": 83
+    },
+    "114": {
+      "train": 502,
+      "test": 94
+    },
+    "109": {
+      "train": 339,
+      "test": 129
+    },
+    "112": {
+      "train": 425,
+      "test": 83
+    }
+  },
+  "sha256": "4b1363b03eb8768760ecdb9d607b85b1e7d461147807a33dbbff7369ab9fc053"
+}

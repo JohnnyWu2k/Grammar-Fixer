@@ -154,3 +154,13 @@ See wikinews-revisions.txt.gz for source revisions and their author histories.
 The training process extracted plain text, converted it to Taiwan traditional
 Chinese, filtered and deduplicated sentences and generated homophone errors.
 Attribution does not imply endorsement or verification of this model.
+
+Civil judgment confidence update
+Judicial Yuan, Taiwan, official public judgments
+https://judgment.judicial.gov.tw/FJUD/default.aspx
+Taiwan Copyright Act, article 9, paragraph 1, item 1 and paragraph 2
+https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0070017&flno=9
+Taiwan civil judgments were filtered for general legal language, segmented,
+deduplicated and used to train a suggestion confidence model. Training URLs
+are listed in civil-sources.txt.gz. Neither raw judgments nor case-level
+training text is redistributed. No endorsement is implied.

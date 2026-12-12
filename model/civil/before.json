@@ -1,0 +1,20 @@
+{
+  "civil": {
+    "hits": 408,
+    "errors": 486,
+    "first": 407,
+    "extra": 5,
+    "clean": 486,
+    "flagged": 5,
+    "hash": "5dd99d791db78a0cb36962b5c771fba491d6f24d1d05d892ebf6353aa62cb8c4"
+  },
+  "previous": {
+    "hits": 17,
+    "errors": 23,
+    "first": 17,
+    "extra": 0,
+    "clean": 23,
+    "flagged": 0,
+    "hash": "8a221a39c7008021be41d0b4b259ec331869744fd4146c2a1e2ea9d6a0d58cc6"
+  }
+}
